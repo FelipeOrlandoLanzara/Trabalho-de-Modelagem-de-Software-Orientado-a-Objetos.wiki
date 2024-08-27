@@ -46,3 +46,22 @@
 44. Visualizar Valor Atual, Abertura, Fechamento Anterior, Máximo e Mínimo
 45. Receber Alerta por SMS ou E-mail de Acesso Bloqueado
 46. Visualizar Data/Hora do Último Login
+
+
+# Detalhamento Casos de Uso
+
+
+
+| Identificação       | UC01 - Cadastro do Usuário                             |
+|---------------------|--------------------------------------------------------|
+| Função              | Permitir que um novo usuário se cadastre no sistema.   |
+| Atores              | Usuário                                                |
+| Pré-condição        | O usuário não deve ter cadastro no sistema.            |
+| Pós-condição        | O usuário é cadastrado e pode realizar login.          |
+| Fluxo Principal     | 1. O usuário acessa a página de cadastro.              |
+|                     | 2. O usuário preenche os dados necessários.            |
+|                     | 3. O sistema valida as informações.                   |
+|                     | 4. O sistema cadastra o usuário.                       |
+|                     | 5. O sistema exibe mensagem de sucesso.                |
+| Fluxo Alternativo   | 3a. Se as informações estiverem incompletas ou inválidas, o sistema exibe uma mensagem de erro e solicita correção. |
+| Fluxo de Exceção    | 3b. Se o cadastro já existir, o sistema exibe uma mensagem de usuário já cadastrado. |
