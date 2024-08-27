@@ -64,7 +64,8 @@
 |                     | 4. O sistema cadastra o usuário.                       |
 |                     | 5. O sistema exibe mensagem de sucesso.                |
 | Fluxo Alternativo   | 3a. Se as informações estiverem incompletas ou inválidas, o sistema exibe uma mensagem de erro e solicita correção. |
-| Fluxo de Exceção    | 3b. Se o cadastro já existir, o sistema exibe uma mensagem de usuário já cadastrado. |
+|                     | 3b. Se as informações estiverem incompletas ou inválidas, o sistema exibe uma mensagem de erro e solicita correção. |
+| Fluxo de Exceção    | 3c. Se o cadastro já existir, o sistema exibe uma mensagem de usuário já cadastrado. |
 
 
 | Identificação       | UC02 - Login no Sistema                                |
