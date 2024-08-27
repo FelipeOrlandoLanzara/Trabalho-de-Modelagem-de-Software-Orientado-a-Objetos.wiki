@@ -65,3 +65,18 @@
 |                     | 5. O sistema exibe mensagem de sucesso.                |
 | Fluxo Alternativo   | 3a. Se as informações estiverem incompletas ou inválidas, o sistema exibe uma mensagem de erro e solicita correção. |
 | Fluxo de Exceção    | 3b. Se o cadastro já existir, o sistema exibe uma mensagem de usuário já cadastrado. |
+
+
+| Identificação       | UC02 - Login no Sistema                                |
+|---------------------|--------------------------------------------------------|
+| Função              | Permitir que um usuário autenticado acesse o sistema.  |
+| Atores              | Usuário                                                |
+| Pré-condição        | O usuário deve estar cadastrado no sistema.            |
+| Pós-condição        | O usuário está autenticado no sistema.                 |
+| Fluxo Principal     | 1. O usuário acessa a página de login.                 |
+|                     | 2. O usuário insere seu nome de usuário e senha.       |
+|                     | 3. O sistema valida as credenciais.                    |
+|                     | 4. O sistema autentica o usuário.                      |
+|                     | 5. O sistema redireciona o usuário para a página inicial.|
+| Fluxo Alternativo   | 3a. Se as credenciais estiverem incorretas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 3b. Se o usuário exceder o número de tentativas, o sistema bloqueia o acesso. |
