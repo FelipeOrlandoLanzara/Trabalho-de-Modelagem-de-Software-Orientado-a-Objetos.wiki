@@ -243,3 +243,86 @@
 |                     | 3. O usuário insere a quantidade de ações.               |
 |                     | 4. O sistema valida as informações.                      |
 |                     | 5. O sistema envia a ordem
+
+| Identificação       | UC15 - Visualizar Ordem de Compra (OC) Relacionada a Ação Selecionada |
+|---------------------|------------------------------------------------------------------------|
+| Função              | Permitir que o usuário visualize ordens de compra relacionadas a uma ação específica. |
+| Atores              | Usuário                                                                 |
+| Pré-condição        | O usuário deve estar autenticado no sistema.                           |
+| Pós-condição        | O usuário visualiza as ordens de compra relacionadas à ação selecionada. |
+| Fluxo Principal     | 1. O usuário acessa a página de ordens de compra.                      |
+|                     | 2. O usuário seleciona uma ação específica.                            |
+|                     | 3. O sistema exibe todas as ordens de compra relacionadas à ação.      |
+| Fluxo Alternativo   | N/A                                                                     |
+| Fluxo de Exceção    | 3a. Se não houver ordens relacionadas à ação, o sistema exibe uma mensagem informativa. |
+
+| Identificação       | UC16 - Enviar Ordem de Compra (OC) com Gatilho             |
+|---------------------|------------------------------------------------------------|
+| Função              | Permitir que o usuário envie uma ordem de compra com um gatilho (trigger). |
+| Atores              | Usuário                                                     |
+| Pré-condição        | O usuário deve estar autenticado no sistema.               |
+| Pós-condição        | A ordem de compra com gatilho é enviada com sucesso.       |
+| Fluxo Principal     | 1. O usuário acessa a página de envio de ordem de compra.  |
+|                     | 2. O usuário insere os detalhes da ordem e define o gatilho. |
+|                     | 3. O sistema valida as informações e o gatilho.            |
+|                     | 4. O sistema envia a ordem de compra.                      |
+|                     | 5. O sistema exibe uma mensagem de confirmação.            |
+| Fluxo Alternativo   | 3a. Se o gatilho for inválido, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 4a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC17 - Enviar Ordem de Venda (OV)                           |
+|---------------------|-------------------------------------------------------------|
+| Função              | Permitir que o usuário envie uma ordem de venda de ações.   |
+| Atores              | Usuário                                                      |
+| Pré-condição        | O usuário deve estar autenticado no sistema.                |
+| Pós-condição        | A ordem de venda é enviada com sucesso.                     |
+| Fluxo Principal     | 1. O usuário acessa a página de envio de ordem de venda.    |
+|                     | 2. O usuário insere os detalhes da ordem (ações, quantidade, preço, etc.). |
+|                     | 3. O sistema valida as informações da ordem.                |
+|                     | 4. O sistema envia a ordem de venda.                        |
+|                     | 5. O sistema exibe uma mensagem de confirmação.             |
+| Fluxo Alternativo   | 3a. Se as informações forem inválidas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 4a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC18 - Cancelar Ordem de Venda (OV)                         |
+|---------------------|-------------------------------------------------------------|
+| Função              | Permitir que o usuário cancele uma ordem de venda de ações. |
+| Atores              | Usuário                                                      |
+| Pré-condição        | O usuário deve ter uma ordem de venda pendente.             |
+| Pós-condição        | A ordem de venda é cancelada com sucesso.                   |
+| Fluxo Principal     | 1. O usuário acessa a lista de ordens de venda pendentes.   |
+|                     | 2. O usuário seleciona a ordem de venda que deseja cancelar. |
+|                     | 3. O sistema verifica o status da ordem.                    |
+|                     | 4. O sistema cancela a ordem de venda.                      |
+|                     | 5. O sistema exibe uma mensagem de confirmação.             |
+| Fluxo Alternativo   | 3a. Se a ordem já tiver sido executada, o sistema notifica o usuário que o cancelamento não é possível. |
+| Fluxo de Exceção    | 4a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC19 - Modificar Ordem de Venda (OV)                        |
+|---------------------|-------------------------------------------------------------|
+| Função              | Permitir que o usuário modifique uma ordem de venda pendente. |
+| Atores              | Usuário                                                      |
+| Pré-condição        | O usuário deve ter uma ordem de venda pendente.             |
+| Pós-condição        | A ordem de venda é modificada com sucesso.                  |
+| Fluxo Principal     | 1. O usuário acessa a lista de ordens de venda pendentes.   |
+|                     | 2. O usuário seleciona a ordem de venda que deseja modificar. |
+|                     | 3. O usuário modifica os detalhes da ordem.                 |
+|                     | 4. O sistema valida as novas informações.                   |
+|                     | 5. O sistema salva as modificações.                         |
+|                     | 6. O sistema exibe uma mensagem de confirmação.             |
+| Fluxo Alternativo   | 4a. Se as novas informações forem inválidas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 5a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC20 - Consultar Status da Ordem de Venda (OV)              |
+|---------------------|-------------------------------------------------------------|
+| Função              | Permitir que o usuário consulte o status de suas ordens de venda. |
+| Atores              | Usuário                                                      |
+| Pré-condição        | O usuário deve estar autenticado no sistema.                |
+| Pós-condição        | O usuário visualiza o status atual de suas ordens de venda. |
+| Fluxo Principal     | 1. O usuário acessa a página de consulta de ordens de venda.|
+|                     | 2. O usuário seleciona a ordem de venda que deseja consultar. |
+|                     | 3. O sistema exibe o status atual da ordem de venda.        |
+|                     | 4. O sistema exibe detalhes adicionais, se necessário.      |
+| Fluxo Alternativo   | N/A                                                          |
+| Fluxo de Exceção    | 3a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro. |
+
