@@ -133,4 +133,73 @@
 | Fluxo Alternativo   | 2a. Se as senhas não coincidirem, o sistema exibe uma mensagem de erro. |
 | Fluxo de Exceção    | 2b. Se o suporte alterar a senha, o sistema envia uma notificação ao usuário. |
 
+| Identificação       | UC07 - Modificação de Cadastro                           |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário modifique seus dados de cadastro. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve estar autenticado no sistema.             |
+| Pós-condição        | As informações de cadastro do usuário são atualizadas.   |
+| Fluxo Principal     | 1. O usuário acessa a página de modificação de cadastro. |
+|                     | 2. O usuário modifica os dados desejados.                |
+|                     | 3. O sistema valida as novas informações.                |
+|                     | 4. O sistema salva as modificações.                      |
+|                     | 5. O sistema exibe uma mensagem de sucesso.              |
+| Fluxo Alternativo   | 3a. Se as novas informações forem inválidas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | N/A                                                       |
+
+| Identificação       | UC08 - Enviar Ordem de Compra (OC)                        |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário envie uma ordem de compra de ações. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve estar autenticado no sistema.             |
+| Pós-condição        | A ordem de compra é enviada com sucesso.                 |
+| Fluxo Principal     | 1. O usuário acessa a página de envio de ordem de compra.|
+|                     | 2. O usuário insere os detalhes da ordem (ações, quantidade, preço, etc.). |
+|                     | 3. O sistema valida as informações da ordem.             |
+|                     | 4. O sistema envia a ordem de compra.                    |
+|                     | 5. O sistema exibe uma mensagem de confirmação.          |
+| Fluxo Alternativo   | 3a. Se as informações forem inválidas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 4a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC09 - Cancelar Ordem de Compra (OC)                      |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário cancele uma ordem de compra de ações. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve ter uma ordem de compra pendente.         |
+| Pós-condição        | A ordem de compra é cancelada com sucesso.               |
+| Fluxo Principal     | 1. O usuário acessa a lista de ordens de compra pendentes.|
+|                     | 2. O usuário seleciona a ordem de compra que deseja cancelar. |
+|                     | 3. O sistema verifica o status da ordem.                 |
+|                     | 4. O sistema cancela a ordem de compra.                  |
+|                     | 5. O sistema exibe uma mensagem de confirmação.          |
+| Fluxo Alternativo   | 3a. Se a ordem já tiver sido executada, o sistema notifica o usuário que o cancelamento não é possível. |
+| Fluxo de Exceção    | 4a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC10 - Modificar Ordem de Compra (OC)                     |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário modifique uma ordem de compra pendente. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve ter uma ordem de compra pendente.         |
+| Pós-condição        | A ordem de compra é modificada com sucesso.              |
+| Fluxo Principal     | 1. O usuário acessa a lista de ordens de compra pendentes.|
+|                     | 2. O usuário seleciona a ordem de compra que deseja modificar. |
+|                     | 3. O usuário modifica os detalhes da ordem.              |
+|                     | 4. O sistema valida as novas informações.                |
+|                     | 5. O sistema salva as modificações.                      |
+|                     | 6. O sistema exibe uma mensagem de confirmação.          |
+| Fluxo Alternativo   | 4a. Se as novas informações forem inválidas, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 5a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC11 - Consultar Status da Ordem de Compra (OC)           |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário consulte o status de suas ordens de compra. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve estar autenticado no sistema.             |
+| Pós-condição        | O usuário visualiza o status atual de suas ordens de compra. |
+| Fluxo Principal     | 1. O usuário acessa a página de consulta de ordens de compra. |
+|                     | 2. O usuário seleciona a ordem de compra que deseja consultar. |
+|                     | 3. O sistema exibe o status atual da ordem de compra.    |
+|                     | 4. O sistema exibe detalhes adicionais, se necessário.   |
+| Fluxo Alternativo   | N/A                                                       |
+| Fluxo de Exceção    | 3a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro. |
 
