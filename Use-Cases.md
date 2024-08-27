@@ -80,3 +80,57 @@
 |                     | 5. O sistema redireciona o usuário para a página inicial.|
 | Fluxo Alternativo   | 3a. Se as credenciais estiverem incorretas, o sistema exibe uma mensagem de erro. |
 | Fluxo de Exceção    | 3b. Se o usuário exceder o número de tentativas, o sistema bloqueia o acesso. |
+
+| Identificação       | UC03 - Bloquear Acesso do Usuário                       |
+|---------------------|---------------------------------------------------------|
+| Função              | Bloquear o acesso do usuário após várias tentativas de login sem sucesso. |
+| Atores              | Usuário                                                 |
+| Pré-condição        | O usuário deve ter inserido credenciais incorretas várias vezes. |
+| Pós-condição        | O usuário não pode acessar o sistema até que o bloqueio seja removido. |
+| Fluxo Principal     | 1. O usuário insere credenciais incorretas várias vezes.|
+|                     | 2. O sistema conta as tentativas de login.              |
+|                     | 3. Após exceder o limite, o sistema bloqueia o acesso do usuário. |
+| Fluxo Alternativo   | N/A                                                     |
+| Fluxo de Exceção    | 3a. O sistema envia uma notificação ao usuário sobre o bloqueio. |
+
+| Identificação       | UC04 - Liberação de Cadastro                             |
+|---------------------|----------------------------------------------------------|
+| Função              | Validar e liberar o cadastro do usuário após conferência de documentação. |
+| Atores              | Usuário, Administrador                                    |
+| Pré-condição        | O usuário deve ter enviado os documentos necessários para validação. |
+| Pós-condição        | O cadastro do usuário é liberado e ele pode acessar o sistema. |
+| Fluxo Principal     | 1. O usuário envia a documentação.                       |
+|                     | 2. O administrador revisa os documentos.                 |
+|                     | 3. O administrador libera o cadastro.                    |
+|                     | 4. O sistema notifica o usuário sobre a liberação.       |
+| Fluxo Alternativo   | 2a. Se os documentos estiverem incompletos, o sistema notifica o usuário para reenvio. |
+| Fluxo de Exceção    | 3a. Se os documentos forem inválidos, o sistema rejeita o cadastro. |
+
+| Identificação       | UC05 - Recuperar Senha por E-mail                        |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário recupere sua senha através de um link enviado por e-mail. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve ter um e-mail registrado no sistema.       |
+| Pós-condição        | O usuário redefine sua senha com sucesso.                 |
+| Fluxo Principal     | 1. O usuário solicita a recuperação de senha.             |
+|                     | 2. O sistema envia um link para o e-mail do usuário.      |
+|                     | 3. O usuário clica no link e acessa a página de redefinição de senha. |
+|                     | 4. O usuário insere uma nova senha.                       |
+|                     | 5. O sistema salva a nova senha.                          |
+| Fluxo Alternativo   | 2a. Se o e-mail não for encontrado, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 4a. Se o link expirar, o sistema notifica o usuário e solicita um novo pedido de recuperação. |
+
+| Identificação       | UC06 - Alterar Senha do Usuário                           |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário ou suporte altere a senha do usuário. |
+| Atores              | Usuário, Suporte                                          |
+| Pré-condição        | O usuário deve estar autenticado ou o suporte deve ter permissão para alterar a senha. |
+| Pós-condição        | A senha do usuário é alterada com sucesso.                |
+| Fluxo Principal     | 1. O usuário ou suporte acessa a opção de alteração de senha. |
+|                     | 2. O usuário insere a nova senha e confirma.             |
+|                     | 3. O sistema salva a nova senha.                          |
+|                     | 4. O sistema notifica o usuário sobre a alteração.        |
+| Fluxo Alternativo   | 2a. Se as senhas não coincidirem, o sistema exibe uma mensagem de erro. |
+| Fluxo de Exceção    | 2b. Se o suporte alterar a senha, o sistema envia uma notificação ao usuário. |
+
+
