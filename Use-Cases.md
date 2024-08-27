@@ -74,10 +74,10 @@
 | Pré-condição        | O usuário deve estar cadastrado no sistema.            |
 | Pós-condição        | O usuário está autenticado no sistema.                 |
 | Fluxo Principal     | 1. O usuário acessa a página de login.                 |
-|                     | 2. O usuário insere seu nome de usuário e senha.       |
-|                     | 3. O sistema valida as credenciais.                    |
-|                     | 4. O sistema autentica o usuário.                      |
-|                     | 5. O sistema redireciona o usuário para a página inicial.|
+                      | 2. O usuário insere seu nome de usuário e senha.       |
+                      | 3. O sistema valida as credenciais.                    |
+                      | 4. O sistema autentica o usuário.                      |
+                      | 5. O sistema redireciona o usuário para a página inicial.|
 | Fluxo Alternativo   | 3a. Se as credenciais estiverem incorretas, o sistema exibe uma mensagem de erro. |
 |                     | 3b. Retorno ao UC02 - Login no Sistema. |
 | Fluxo de Exceção    | 3c. Se o usuário exceder o número de tentativas, o sistema bloqueia o acesso. |
