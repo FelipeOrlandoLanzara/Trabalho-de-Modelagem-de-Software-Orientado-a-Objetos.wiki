@@ -1,7 +1,8 @@
 ## Diagrama de Casos de Uso
 
 ## Tabela de Rastreabilidade de Requisitos x Casos de Uso
-| Numeração  | Requisitos |
+| Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| R01  | Cadastro do usuário |
+| R01 | UC-01: Cadastrar-se |
+|   |   |
 
