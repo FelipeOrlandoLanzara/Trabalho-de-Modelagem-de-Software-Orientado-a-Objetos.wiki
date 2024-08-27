@@ -204,3 +204,42 @@
 | Fluxo Alternativo   | N/A                                                       |
 | Fluxo de Exceção    | 3a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro. |
 
+| Identificação       | UC12 - Enviar Ordem de Compra (OC) por Quantidade de Ações ou Valor Financeiro |
+|---------------------|----------------------------------------------------------------------------------------------------|
+| Função              | Permitir que o usuário envie uma ordem de compra baseada em quantidade de ações ou valor financeiro. |
+| Atores              | Usuário                                                                                             |
+| Pré-condição        | O usuário deve estar autenticado no sistema.                                                       |
+| Pós-condição        | A ordem de compra é enviada com sucesso.                                                           |
+| Fluxo Principal     | 1. O usuário acessa a página de envio de ordem de compra.                                          |
+|                     | 2. O usuário escolhe entre quantidade de ações ou valor financeiro.                                |
+|                     | 3. O usuário insere os detalhes da ordem.                                                          |
+|                     | 4. O sistema valida as informações.                                                                |
+|                     | 5. O sistema envia a ordem de compra.                                                              |
+|                     | 6. O sistema exibe uma mensagem de confirmação.                                                    |
+| Fluxo Alternativo   | 4a. Se as informações forem inválidas, o sistema exibe uma mensagem de erro.                        |
+| Fluxo de Exceção    | 5a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro e solicita nova tentativa. |
+
+| Identificação       | UC13 - Consultar Histórico de Ordem de Compra (OC)        |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário consulte o histórico de suas ordens de compra. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve estar autenticado no sistema.             |
+| Pós-condição        | O usuário visualiza o histórico de suas ordens de compra. |
+| Fluxo Principal     | 1. O usuário acessa a página de histórico de ordens de compra. |
+|                     | 2. O usuário seleciona o período desejado para consulta.  |
+|                     | 3. O sistema exibe o histórico de ordens de compra.       |
+|                     | 4. O usuário pode visualizar detalhes de ordens específicas. |
+| Fluxo Alternativo   | N/A                                                       |
+| Fluxo de Exceção    | 3a. Se houver falha na comunicação com a B3, o sistema notifica o usuário sobre o erro. |
+
+| Identificação       | UC14 - Enviar Ordem de Compra (OC) a Mercado              |
+|---------------------|----------------------------------------------------------|
+| Função              | Permitir que o usuário envie uma ordem de compra ao preço de mercado. |
+| Atores              | Usuário                                                   |
+| Pré-condição        | O usuário deve estar autenticado no sistema.             |
+| Pós-condição        | A ordem de compra é enviada com sucesso.                 |
+| Fluxo Principal     | 1. O usuário acessa a página de envio de ordem de compra.|
+|                     | 2. O usuário seleciona a opção de "Ordem a Mercado".      |
+|                     | 3. O usuário insere a quantidade de ações.               |
+|                     | 4. O sistema valida as informações.                      |
+|                     | 5. O sistema envia a ordem
