@@ -1,6 +1,5 @@
 ### UC-01 Cadastrar-se
 | Identificação | UC-01 Cadastrar-se |
-|--|--|
 | Função | Criar um cadastro do cliente na loja |
 | Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
 | Pré-condição | Estar na página de login |
@@ -10,8 +9,7 @@
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro.<br>5- Retorna ao passo 2 do fluxo principal. |
 
 ### UC-02 Login no Sistema
-| Identificação | UC-02 Cadastrar-se |
-|--|--|
+| Identificação | UC-02 Login|
 | Função | Criar um cadastro do cliente na loja |
 | Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
 | Pré-condição | Estar na página de login |
