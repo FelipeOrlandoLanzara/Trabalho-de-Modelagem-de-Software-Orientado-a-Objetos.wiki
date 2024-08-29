@@ -52,3 +52,15 @@
 | Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha.<br> 2- O sistema redireciona o usuário a uma página que pede ao mesmo digitar o e-mail cadastrado no sistema e envia um link (com a duração de 24 horas) para o e-mail do usuário.<br> 3- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha.<br> 4- O usuário insere uma nova senha, a partir das necessidades que a mesma precisa ter escrito na paǵina.<br> 5- O sistema salva a nova senha do usuário.|
 | Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "e-mail inserido não encontrado".|
 | Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha.|
+
+### UC-06 Alterar senha do usuário pelo suporte
+| Identificação | UC-06 Alterar senha do usuário pelo suporte|
+|--|--|
+| Função |Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo|
+| Atores |Usuário e suporte|
+| Pré-condição |O usuário deve ter seus dados cadastrados e verificados.|
+| Pós-condição |A senha do usuário foi alterada com sucesso pelo suporte.|
+| Fluxo Principal |1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos.<br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome,cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema.<br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha.<br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta.|
+| Fluxo Alternativo |-|
+| Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato cm o usuário.|
+
