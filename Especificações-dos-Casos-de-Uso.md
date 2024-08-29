@@ -64,3 +64,17 @@
 | Fluxo Alternativo |-|
 | Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário.|
 
+### UC-07 Modificação de Cadastro
+| Identificação | UC-07 Modificar cadastro|
+|--|--|
+| Função |Permitir que o usuário modifique os dados cadastrados no sistema.|
+| Atores |Usuário, validador|
+| Pré-condição |O usuário deve estar logado no sistema.|
+| Pós-condição |Dados de cadastro atualizados.|
+| Fluxo Principal |1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas.|
+| Fluxo Alternativo |5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro.|
+| Fluxo de Exceção |N/A|
+
+### Ao invés de fazer um monte de casos de uso para OC, podemos fazer apenas um indicando tudo relacionada a compra
+
+### Idem para venda
