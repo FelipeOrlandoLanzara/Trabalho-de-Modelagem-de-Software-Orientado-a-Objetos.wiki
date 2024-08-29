@@ -62,5 +62,5 @@
 | Pós-condição |A senha do usuário foi alterada com sucesso pelo suporte.|
 | Fluxo Principal |1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos.<br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome,cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema.<br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha.<br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta.|
 | Fluxo Alternativo |-|
-| Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato cm o usuário.|
+| Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário.|
 
