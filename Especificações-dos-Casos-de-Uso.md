@@ -86,22 +86,22 @@
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
 
-### UC-0
-|  |  |
+### UC-09: Consultar histórico de ordem de compra (OC)
+| Identificação | UC-09: Consultar histórico de ordem de compra (OC) |
 |--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
+| Função | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada. |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
+| Pós-condição | - |
 | Fluxo Principal | |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
 
-### UC-0
-|  |  |
+### UC-10: Envio de ordem de venda (OV)
+| Identificação | UC-10: Envio de ordem de venda (OV) |
 |--|--|
-| Função | |
-| Atores | |
+| Função | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário. |
+| Atores | Usuário |
 | Pré-condição | |
 | Pós-condição | |
 | Fluxo Principal | |
