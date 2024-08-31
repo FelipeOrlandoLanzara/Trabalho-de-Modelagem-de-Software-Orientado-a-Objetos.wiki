@@ -124,7 +124,7 @@
 | -- | -- |
 | Função | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada. |
 | Atores | Usuário |
-| Pré-condição | Estar logado e ter realizado uma ordem de venda (OV) |
+| Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV) |
 | Pós-condição | - |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -135,7 +135,7 @@
 | -- | -- |
 | Função | Permitir que o usuário visualize todas as suas ações já compradas em sua carteira de ações |
 | Atores | Usuário |
-| Pré-condição | Estar logado |
+| Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -146,7 +146,7 @@
 | -- | -- |
 | Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
 | Atores | Usuário |
-| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -157,7 +157,7 @@
 | -- | -- |
 | Função | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações |
 | Atores | Usuário |
-| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -168,7 +168,7 @@
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
-| Pré-condição | Estar logado |
+| Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber uma ordem de compra (OC) |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -179,25 +179,102 @@
 | -- | -- |
 | Função | Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
 | Atores | Usuário |
-| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de venda (OV) |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-0
+### UC-18
 | Identificação | UC-18: Histórico do extrato das ações por tempos determinados pelo cliente |
 | -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
+| Função | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
+| Pós-condição | Visualização do extrato de acordo com o período selecionado |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-19
+| Identificação | UC-19: Visualização e personalização da cotação das ações em carteira |
+| -- | -- |
+| Função | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
+| Pós-condição | - |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-20
+| Identificação | UC-20: Negociação de maneira rápida a partir de um botão |
+| -- | -- |
+| Função | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
+| Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-21
+| Identificação | UC-21: Exibição de maiores baixas e altas do mercado com botão para negócio rápido |
+| -- | -- |
+| Função | Possibilitar o usuário de ver as ações que estão em maior alta ou maior baixa, além de possibilita-lo a comprar ou vender essas ações a partir de um botão de 'negócio rápido' |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema |
+| Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-22
+| Identificação | UC-22: Sugestões de compra e venda personalizada |
+| -- | -- |
+| Função | Ajudar um possível cliente inexperiente a comprar e vender ações, oferecendo sugestões personalizadas para tal |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema |
+| Pós-condição | Página contendo todas as sugestões dadas pelo sistema |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-23
+| Identificação | UC-23: Configuração de alertas de cotação por e-mail ou SMS |
+| -- | -- |
+| Função | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e ter configurado o sistema |
+| Pós-condição | Receber e-mail ou SMS |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-24
+| Identificação | UC-24: Guia de iniciante para novos usuários |
+| -- | -- |
+| Função | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema |
+| Pós-condição | - |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-25
+| Identificação | UC-25: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
+| -- | -- |
+| Função | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema |
 | Pós-condição |  |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-0
-|  |  |
+### UC-26
+| Identificação |  |
 | -- | -- |
 | Função |  |
 | Atores |  |
@@ -206,139 +283,3 @@
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### Ao invés de fazer um monte de casos de uso para OC, podemos fazer apenas um indicando tudo relacionada a compra
-
-### Idem para venda
