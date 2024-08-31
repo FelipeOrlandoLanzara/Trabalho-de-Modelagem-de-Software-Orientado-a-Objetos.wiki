@@ -21,7 +21,7 @@
 | Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.|
 
 ### UC-03: Liberação de cadastro
-| Identificação | UC-04: Liberação de cadastro|
+| Identificação | UC-03: Liberação de cadastro|
 |--|--|
 | Função |Validação e liberação do cadastro do usuário, após checagem de documentação.|
 | Atores |Usuário e validador|
