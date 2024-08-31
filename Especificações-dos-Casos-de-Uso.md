@@ -1,6 +1,6 @@
 ### UC-01 Cadastro do usuário
 | Identificação | UC-01 Cadastrar-se |
-|--|--|
+| -- | -- |
 | Função | Criar um cadastro do cliente na loja |
 | Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
 | Pré-condição | Estar na página de login |
@@ -11,69 +11,69 @@
 
 ### UC-02 Login no Sistema
 | Identificação | UC-02 Login|
-|--|--|
-| Função | Permitir que um usuário cadastrado acesse o sistema|
-| Atores | Usuário|
+| -- | -- |
+| Função | Permitir que um usuário cadastrado acesse o sistema |
+| Atores | Usuário |
 | Pré-condição | Usuário ter realizado o cadastro anteriormente |
 | Pós-condição | O usuário acessa o sistema |
-| Fluxo Principal | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O usuário preenche seus dados cadastrados anteriormente.<br> 3- O sistema valida as credenciais preenchidas e autentica o usuário se estiverem conforme as informações cadastradas.<br> 4- O sistema redireciona o usuário para a página inicial.|
-| Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema.|
+| Fluxo Principal | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O usuário preenche seus dados cadastrados anteriormente.<br> 3- O sistema valida as credenciais preenchidas e autentica o usuário se estiverem conforme as informações cadastradas.<br> 4- O sistema redireciona o usuário para a página inicial. |
+| Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema. |
 | Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.<br> 3d- O sistema envia um alerta por SMS ou e-mail quando o acesso for bloqueado. |
 
 ### UC-03: Liberação de cadastro
-| Identificação | UC-03: Liberação de cadastro|
-|--|--|
-| Função |Validação e liberação do cadastro do usuário, após checagem de documentação.|
-| Atores |Usuário e validador|
-| Pré-condição |Após o usuário ter preenchido todos os dados pessoais e ter clicado na opção de cadastrar o sistema enviará um e-mail (a partir do preenchido pelo usuário) informando a necessidade de enviar a foto de um documento pessoal para a validação de seu cadastro.|
-| Pós-condição |Cadastro liberado e possibilidade de acesso ao sistema.|
-| Fluxo Principal |1- O usuário envia a documentação.<br> 2- O validador revisa os documentos enviados e aprova o cadastro.<br> 3- O sistema notifica no e-mail do usuário que seu cadastro foi liberado.|
-| Fluxo Alternativo | 2a- O validador verifica que os documentos estão incompletos e o sistema notifica ao usuário a necessidade de reenvio dos documentos.|
-| Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro.|
+| Identificação | UC-03: Liberação de cadastro |
+| -- | -- |
+| Função | Validação e liberação do cadastro do usuário, após checagem de documentação. |
+| Atores | Usuário e validador |
+| Pré-condição | Após o usuário ter preenchido todos os dados pessoais e ter clicado na opção de cadastrar o sistema enviará um e-mail (a partir do preenchido pelo usuário) informando a necessidade de enviar a foto de um documento pessoal para a validação de seu cadastro. |
+| Pós-condição | Cadastro liberado e possibilidade de acesso ao sistema. |
+| Fluxo Principal | 1- O usuário envia a documentação.<br> 2- O validador revisa os documentos enviados e aprova o cadastro.<br> 3- O sistema notifica no e-mail do usuário que seu cadastro foi liberado.|
+| Fluxo Alternativo | 2a- O validador verifica que os documentos estão incompletos e o sistema notifica ao usuário a necessidade de reenvio dos documentos. |
+| Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro. |
 
 ### UC04 - Recuperar Senha por E-mail
-| Identificação | UC04 - Recuperar Senha|
-|--|--|
-| Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail.|
+| Identificação | UC04 - Recuperar Senha |
+| -- | -- |
+| Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail. |
 | Atores | Usuário |
-| Pré-condição | O usuário necessita ter um cadastro e o e-mail cadastrado no sistema.|
-| Pós-condição | O usuário consegue redefinir a senha.|
-| Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha.<br> 2- O sistema redireciona o usuário a uma página que pede ao mesmo digitar o e-mail cadastrado no sistema e envia um link (com a duração de 24 horas) para o e-mail do usuário.<br> 3- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha.<br> 4- O usuário insere uma nova senha, a partir das necessidades que a mesma precisa ter escrito na paǵina.<br> 5- O sistema salva a nova senha do usuário.|
-| Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "e-mail inserido não encontrado".|
-| Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha.|
+| Pré-condição | O usuário necessita ter um cadastro e o e-mail cadastrado no sistema. |
+| Pós-condição | O usuário consegue redefinir a senha. |
+| Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha.<br> 2- O sistema redireciona o usuário a uma página que pede ao mesmo digitar o e-mail cadastrado no sistema e envia um link (com a duração de 24 horas) para o e-mail do usuário.<br> 3- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha.<br> 4- O usuário insere uma nova senha, a partir das necessidades que a mesma precisa ter escrito na paǵina.<br> 5- O sistema salva a nova senha do usuário. |
+| Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "e-mail inserido não encontrado". |
+| Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
 
 ### UC-05 Alterar senha do usuário pelo suporte
 | Identificação | UC-05 Alterar senha do usuário pelo suporte|
-|--|--|
-| Função |Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo|
-| Atores |Usuário e suporte|
-| Pré-condição |O usuário deve ter seus dados cadastrados e verificados.|
-| Pós-condição |A senha do usuário foi alterada com sucesso pelo suporte.|
-| Fluxo Principal |1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos.<br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome,cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema.<br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha.<br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta.|
-| Fluxo Alternativo |-|
-| Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário.|
+| -- | -- |
+| Função | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
+| Atores | Usuário e suporte |
+| Pré-condição | O usuário deve ter seus dados cadastrados e verificados. |
+| Pós-condição | A senha do usuário foi alterada com sucesso pelo suporte. |
+| Fluxo Principal | 1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos.<br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome,cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema.<br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha.<br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta. |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | 2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário. |
 
 ### UC-06 Modificação de Cadastro
 | Identificação | UC-06 Modificar cadastro|
-|--|--|
-| Função |Permitir que o usuário modifique os dados cadastrados no sistema.|
-| Atores |Usuário, validador|
-| Pré-condição |O usuário deve estar logado no sistema.|
-| Pós-condição |Dados de cadastro atualizados.|
-| Fluxo Principal |1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas.|
-| Fluxo Alternativo |5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro.|
+| -- | -- |
+| Função | Permitir que o usuário modifique os dados cadastrados no sistema. |
+| Atores | Usuário, validador |
+| Pré-condição | O usuário deve estar logado no sistema. |
+| Pós-condição | Dados de cadastro atualizados. |
+| Fluxo Principal | 1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
+| Fluxo Alternativo | 5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro. |
 | Fluxo de Exceção | - |
 
 ### UC-07
-| Identificação | UC-07 Envio de ordem de compra |
-|--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Identificação | UC-07 Envio de ordem de compra (OC) |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### UC-0
 |  |  |
