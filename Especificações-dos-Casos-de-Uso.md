@@ -268,18 +268,18 @@
 | Função | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
-| Pós-condição |  |
+| Pós-condição | Apresentação de todos os gráficos |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
 ### UC-26
-| Identificação |  |
+| Identificação | UC-26: Exibir data e hora do último login |
 | -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
+| Função | Exibir ao usuário a data e horário de seu último login dentro do sistema |
+| Atores | Usuário |
+| Pré-condição | Ter uma conta cadastrada no sistema |
+| Pós-condição | - |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
