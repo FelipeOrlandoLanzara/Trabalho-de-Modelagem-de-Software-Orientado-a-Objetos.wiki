@@ -64,24 +64,24 @@
 | Fluxo Alternativo | 5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro. |
 | Fluxo de Exceção | - |
 
-### UC-07
+### UC-07 Envio de ordem de compra (OC)
 | Identificação | UC-07 Envio de ordem de compra (OC) |
 | -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
+| Função | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho.  |
+| Atores |  Usuário |
+| Pré-condição | Estar logado no sistema. |
+| Pós-condição | Receber uma ordem de compra (OC). |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-0
-|  |  |
+### UC-08 Edição da ordem de compra (OC)
+| Identificação | UC-08 Edição da ordem de compra (OC) |
 |--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
+| Função | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário. |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
+| Pós-condição | Ter a ordem de compra removida ao modificada. |
 | Fluxo Principal | |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
