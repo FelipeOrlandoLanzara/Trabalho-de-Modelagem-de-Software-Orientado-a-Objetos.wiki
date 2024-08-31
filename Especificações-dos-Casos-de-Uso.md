@@ -102,7 +102,7 @@
 | -- | -- |
 | Função | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
 | Atores | Usuário |
-| Pré-condição | Estar logado no sistema. |
+| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
@@ -144,49 +144,49 @@
 ### UC-14
 | Identificação | UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente |
 | -- | -- |
-| Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de sua carteira de ações |
+| Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
+| Atores | Usuário |
+| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-15
+| Identificação | UC-15: Agrupar e criar grupos de ações |
+| -- | -- |
+| Função | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações |
+| Atores | Usuário |
+| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-16
+| Identificação | UC-16: Comprar ação fracionada/lote automaticamente |
+| -- | -- |
+| Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
 | Pré-condição | Estar logado |
-| Pós-condição |  |
+| Pós-condição | Receber uma ordem de compra (OC) |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-0
-|  |  |
+### UC-17
+| Identificação | UC-17: Vender ação fracionada/lote automaticamente |
 | -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
+| Função | Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
+| Atores | Usuário |
+| Pré-condição | Estar logado e ter pelo menos uma ação em sua carteira de ações |
+| Pós-condição | Receber uma ordem de venda (OV) |
 | Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
 ### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
-| -- | -- |
-| Função |  |
-| Atores |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-0
-|  |  |
+| Identificação | UC-18: Histórico do extrato das ações por tempos determinados pelo cliente |
 | -- | -- |
 | Função |  |
 | Atores |  |
