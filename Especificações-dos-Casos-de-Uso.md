@@ -18,7 +18,7 @@
 | Pós-condição | O usuário acessa o sistema |
 | Fluxo Principal | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O usuário preenche seus dados cadastrados anteriormente.<br> 3- O sistema valida as credenciais preenchidas e autentica o usuário se estiverem conforme as informações cadastradas.<br> 4- O sistema redireciona o usuário para a página inicial.|
 | Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema.|
-| Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.|
+| Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.<br> 3d- O sistema envia um alerta por SMS ou e-mail quando o acesso for bloqueado |
 
 ### UC-03: Liberação de cadastro
 | Identificação | UC-03: Liberação de cadastro|
@@ -65,7 +65,7 @@
 | Fluxo de Exceção |N/A|
 
 ### UC-07
-|  |  |
+| Identificação | UC-07 Envio de ordem de compra |
 |--|--|
 | Função | |
 | Atores | |
