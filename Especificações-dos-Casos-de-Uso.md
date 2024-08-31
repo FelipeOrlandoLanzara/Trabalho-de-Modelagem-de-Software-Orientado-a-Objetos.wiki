@@ -20,7 +20,7 @@
 | Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema.|
 | Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.|
 
-### UC-04: Liberação de cadastro (acredito que pode juntar com o UC01)
+### UC-03: Liberação de cadastro
 | Identificação | UC-04: Liberação de cadastro|
 |--|--|
 | Função |Validação e liberação do cadastro do usuário, após checagem de documentação.|
@@ -31,7 +31,7 @@
 | Fluxo Alternativo | 2a- O validador verifica que os documentos estão incompletos e o sistema notifica ao usuário a necessidade de reenvio dos documentos.|
 | Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro.|
 
-### UC05 - Recuperar Senha por E-mail
+### UC04 - Recuperar Senha por E-mail
 | Identificação | UC05 - Recuperar Senha|
 |--|--|
 | Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail.|
@@ -42,7 +42,7 @@
 | Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "e-mail inserido não encontrado".|
 | Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha.|
 
-### UC-06 Alterar senha do usuário pelo suporte
+### UC-05 Alterar senha do usuário pelo suporte
 | Identificação | UC-06 Alterar senha do usuário pelo suporte|
 |--|--|
 | Função |Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo|
@@ -53,7 +53,7 @@
 | Fluxo Alternativo |-|
 | Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário.|
 
-### UC-07 Modificação de Cadastro
+### UC-06 Modificação de Cadastro
 | Identificação | UC-07 Modificar cadastro|
 |--|--|
 | Função |Permitir que o usuário modifique os dados cadastrados no sistema.|
@@ -64,7 +64,7 @@
 | Fluxo Alternativo |5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro.|
 | Fluxo de Exceção |N/A|
 
-### UC-0
+### UC-07
 |  |  |
 |--|--|
 | Função | |
