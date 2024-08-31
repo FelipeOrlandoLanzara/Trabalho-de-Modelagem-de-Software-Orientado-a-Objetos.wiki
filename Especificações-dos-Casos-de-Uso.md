@@ -77,7 +77,7 @@
 
 ### UC-08 Edição da ordem de compra (OC)
 | Identificação | UC-08 Edição da ordem de compra (OC) |
-|--|--|
+| -- | -- |
 | Função | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário. |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
@@ -88,58 +88,256 @@
 
 ### UC-09: Consultar histórico de ordem de compra (OC)
 | Identificação | UC-09: Consultar histórico de ordem de compra (OC) |
-|--|--|
+| -- | -- |
 | Função | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada. |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### UC-10: Envio de ordem de venda (OV)
 | Identificação | UC-10: Envio de ordem de venda (OV) |
-|--|--|
+| -- | -- |
+| Função | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema. |
+| Pós-condição | Receber uma ordem de venda (OV). |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-11
+| Identificação | UC-11: Edição de ordem de venda (OV) |
+| -- | -- |
 | Função | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário. |
 | Atores | Usuário |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
+| Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-12
+| Identificação | UC-12: Consultar histórico de ordem de venda (OV) |
+| -- | -- |
+| Função | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada. |
+| Atores | Usuário |
+| Pré-condição | Estar logado e ter realizado uma ordem de venda (OV) |
+| Pós-condição | - |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-13
+| Identificação | UC-13: Visualizar carteira de ações |
+| -- | -- |
+| Função | Permitir que o usuário visualize todas as suas ações já compradas em sua carteira de ações |
+| Atores | Usuário |
+| Pré-condição | Estar logado |
+| Pós-condição | - |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-14
+| Identificação | UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente |
+| -- | -- |
+| Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de sua carteira de ações |
+| Atores | Usuário |
+| Pré-condição | Estar logado |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### UC-0
 |  |  |
-|--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### UC-0
 |  |  |
-|--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### UC-0
 |  |  |
-|--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
+
+### UC-0
+|  |  |
+| -- | -- |
+| Função |  |
+| Atores |  |
+| Pré-condição |  |
+| Pós-condição |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção |  |
 
 ### Ao invés de fazer um monte de casos de uso para OC, podemos fazer apenas um indicando tudo relacionada a compra
 
