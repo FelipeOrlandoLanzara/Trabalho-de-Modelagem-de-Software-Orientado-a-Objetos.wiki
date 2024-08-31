@@ -32,7 +32,7 @@
 | Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro.|
 
 ### UC04 - Recuperar Senha por E-mail
-| Identificação | UC05 - Recuperar Senha|
+| Identificação | UC04 - Recuperar Senha|
 |--|--|
 | Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail.|
 | Atores | Usuário |
@@ -43,7 +43,7 @@
 | Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha.|
 
 ### UC-05 Alterar senha do usuário pelo suporte
-| Identificação | UC-06 Alterar senha do usuário pelo suporte|
+| Identificação | UC-05 Alterar senha do usuário pelo suporte|
 |--|--|
 | Função |Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo|
 | Atores |Usuário e suporte|
@@ -54,7 +54,7 @@
 | Fluxo de Exceção |2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário.|
 
 ### UC-06 Modificação de Cadastro
-| Identificação | UC-07 Modificar cadastro|
+| Identificação | UC-06 Modificar cadastro|
 |--|--|
 | Função |Permitir que o usuário modifique os dados cadastrados no sistema.|
 | Atores |Usuário, validador|
