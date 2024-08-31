@@ -20,17 +20,6 @@
 | Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema.|
 | Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.|
 
-### UC-0
-|  |  |
-|--|--|
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
-
 ### UC-04: Liberação de cadastro (acredito que pode juntar com o UC01)
 | Identificação | UC-04: Liberação de cadastro|
 |--|--|
