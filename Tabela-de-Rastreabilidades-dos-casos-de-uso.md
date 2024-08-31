@@ -10,20 +10,20 @@
 | RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) |
 | RF09 e RF10 | UC-08: Edição da ordem de compra (OC) |
 | RF11, RF13 e RF15 | UC-09: Consultar histórico de ordem de compra (OC) |
-| RF17, RF21, RF23 e RF25 | UC-09: Envio de ordem de venda (OV) |
-| RF18 e RF19 | UC-10: Edição de ordem de venda (OV) |
-| RF20, RF22, RF24 | UC-11: Consultar histórico de ordem de venda (OV) |
-| RF26 | UC-12: Visualizar carteira de ações |
-| RF27 | UC-13: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente |
-| RF28 e RF29 | UC-14: Agrupar e criar grupos de ações |
-| RF30 e RF32 | UC-15: Comprar ação fracionada/lote automaticamente |
-| RF31 e RF32 | UC-16: Vender ação fracionada/lote automaticamente |
-| RF33 | UC-17: Histórico do extrato das ações por tempos determinados pelo cliente |
-| RF34 e RF35 | UC-18: Visualização e personalização da cotação das ações em carteira |
-| RF36 | UC-19: Negociação de maneira rápida a partir de um botão |
-| RF37 e RF38 | UC-20: Exibição de maiores baixas e altas do mercado com botão para negócio rápido |
-| RF39 | UC-21: Sugestões de compra e venda personalizada |
-| RF40 | UC-22: Configuração de alertas de cotação por e-mail ou SMS |
-| RF41 e RF42 | UC-23: Guia de iniciante para novos usuários |
-| RF43 e RF44 | UC-24: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
-| RF46 | UC-25: Exibir data e hora do último login |
+| RF17, RF21, RF23 e RF25 | UC-10: Envio de ordem de venda (OV) |
+| RF18 e RF19 | UC-11: Edição de ordem de venda (OV) |
+| RF20, RF22, RF24 | UC-12: Consultar histórico de ordem de venda (OV) |
+| RF26 | UC-13: Visualizar carteira de ações |
+| RF27 | UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente |
+| RF28 e RF29 | UC-15: Agrupar e criar grupos de ações |
+| RF30 e RF32 | UC-16: Comprar ação fracionada/lote automaticamente |
+| RF31 e RF32 | UC-17: Vender ação fracionada/lote automaticamente |
+| RF33 | UC-18: Histórico do extrato das ações por tempos determinados pelo cliente |
+| RF34 e RF35 | UC-19: Visualização e personalização da cotação das ações em carteira |
+| RF36 | UC-20: Negociação de maneira rápida a partir de um botão |
+| RF37 e RF38 | UC-21: Exibição de maiores baixas e altas do mercado com botão para negócio rápido |
+| RF39 | UC-22: Sugestões de compra e venda personalizada |
+| RF40 | UC-23: Configuração de alertas de cotação por e-mail ou SMS |
+| RF41 e RF42 | UC-24: Guia de iniciante para novos usuários |
+| RF43 e RF44 | UC-25: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
+| RF46 | UC-26: Exibir data e hora do último login |
