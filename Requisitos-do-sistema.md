@@ -2,7 +2,6 @@
 | ------------- | ------------- |
 | R01  | Cadastro do usuário |
 | R02  | Login no sistema  |
-| R03 | Bloquear acesso do usuário após n tentativas de acesso sem sucesso |
 | R04 | Liberação de cadastro após conferência do documentação |
 | R05 | Permitir usuário recuperar senha por e-mail após identificação |
 | R06 | Alterar Senha de usuário pelo próprio ou pela área de suporte |
