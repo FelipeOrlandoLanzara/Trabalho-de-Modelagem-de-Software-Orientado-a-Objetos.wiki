@@ -20,8 +20,8 @@
 | Fluxo Alternativo | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado.<br> 3b- Retorno ao UC02- Login no sistema.|
 | Fluxo de Exceção | 3c- Ao exceder o número de tentativas, o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.|
 
-### UC-03 Bloquear Acesso do usuário (acredito que pode juntar com o UC02)
-| Identificação | UC-03 Bloquear acesso|
+### UC-0
+|  |  |
 |--|--|
 | Função | |
 | Atores | |
@@ -74,6 +74,83 @@
 | Fluxo Principal |1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas.|
 | Fluxo Alternativo |5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro.|
 | Fluxo de Exceção |N/A|
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
+
+### UC-0
+|  |  |
+|--|--|
+| Função | |
+| Atores | |
+| Pré-condição | |
+| Pós-condição | |
+| Fluxo Principal | |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | |
 
 ### Ao invés de fazer um monte de casos de uso para OC, podemos fazer apenas um indicando tudo relacionada a compra
 
