@@ -1,5 +1,5 @@
 ### UC-01 Cadastro do usuário
-| Identificação | UC-01 Cadastrar-se |
+| Identificação | UC-01 Cadastro do usuário |
 | -- | -- |
 | Função | Criar um cadastro do cliente na loja |
 | Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
@@ -10,7 +10,7 @@
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro.<br>5- Retorna ao passo 2 do fluxo principal. |
 
 ### UC-02 Login no Sistema
-| Identificação | UC-02 Login|
+| Identificação | UC-02 Login no Sistema |
 | -- | -- |
 | Função | Permitir que um usuário cadastrado acesse o sistema |
 | Atores | Usuário |
@@ -32,7 +32,7 @@
 | Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro. |
 
 ### UC04 - Recuperar Senha por E-mail
-| Identificação | UC04 - Recuperar Senha |
+| Identificação | UC04 - Recuperar Senha por E-mail |
 | -- | -- |
 | Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail. |
 | Atores | Usuário |
@@ -43,7 +43,7 @@
 | Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
 
 ### UC-05 Alterar senha do usuário pelo suporte
-| Identificação | UC-05 Alterar senha do usuário pelo suporte|
+| Identificação | UC-05 Alterar senha do usuário pelo suporte |
 | -- | -- |
 | Função | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
 | Atores | Usuário e suporte |
@@ -54,7 +54,7 @@
 | Fluxo de Exceção | 2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário. |
 
 ### UC-06 Modificação de Cadastro
-| Identificação | UC-06 Modificar cadastro|
+| Identificação | UC-06 Modificação de Cadastro |
 | -- | -- |
 | Função | Permitir que o usuário modifique os dados cadastrados no sistema. |
 | Atores | Usuário, validador |
@@ -108,7 +108,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-11
+### UC-11: Edição de ordem de venda (OV)
 | Identificação | UC-11: Edição de ordem de venda (OV) |
 | -- | -- |
 | Função | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário. |
@@ -119,7 +119,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-12
+### UC-12: Consultar histórico de ordem de venda (OV)
 | Identificação | UC-12: Consultar histórico de ordem de venda (OV) |
 | -- | -- |
 | Função | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada. |
@@ -130,7 +130,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-13
+### UC-13: Visualizar carteira de ações
 | Identificação | UC-13: Visualizar carteira de ações |
 | -- | -- |
 | Função | Permitir que o usuário visualize todas as suas ações já compradas em sua carteira de ações |
@@ -141,7 +141,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-14
+### UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente
 | Identificação | UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) pela carteira do cliente |
 | -- | -- |
 | Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
@@ -152,7 +152,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-15
+### UC-15: Agrupar e criar grupos de ações
 | Identificação | UC-15: Agrupar e criar grupos de ações |
 | -- | -- |
 | Função | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações |
@@ -163,7 +163,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-16
+### UC-16: Comprar ação fracionada/lote automaticamente
 | Identificação | UC-16: Comprar ação fracionada/lote automaticamente |
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
@@ -174,7 +174,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-17
+### UC-17: Vender ação fracionada/lote automaticamente
 | Identificação | UC-17: Vender ação fracionada/lote automaticamente |
 | -- | -- |
 | Função | Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
@@ -185,7 +185,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-18
+### UC-18: Histórico do extrato das ações por tempos determinados pelo cliente
 | Identificação | UC-18: Histórico do extrato das ações por tempos determinados pelo cliente |
 | -- | -- |
 | Função | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
@@ -196,7 +196,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-19
+### UC-19: Visualização e personalização da cotação das ações em carteira
 | Identificação | UC-19: Visualização e personalização da cotação das ações em carteira |
 | -- | -- |
 | Função | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc |
@@ -207,7 +207,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-20
+### UC-20: Negociação de maneira rápida a partir de um botão
 | Identificação | UC-20: Negociação de maneira rápida a partir de um botão |
 | -- | -- |
 | Função | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo |
@@ -218,7 +218,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-21
+### UC-21: Exibição de maiores baixas e altas do mercado com botão para negócio rápido
 | Identificação | UC-21: Exibição de maiores baixas e altas do mercado com botão para negócio rápido |
 | -- | -- |
 | Função | Possibilitar o usuário de ver as ações que estão em maior alta ou maior baixa, além de possibilita-lo a comprar ou vender essas ações a partir de um botão de 'negócio rápido' |
@@ -229,7 +229,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-22
+### UC-22: Sugestões de compra e venda personalizada
 | Identificação | UC-22: Sugestões de compra e venda personalizada |
 | -- | -- |
 | Função | Ajudar um possível cliente inexperiente a comprar e vender ações, oferecendo sugestões personalizadas para tal |
@@ -240,7 +240,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-23
+### UC-23: Configuração de alertas de cotação por e-mail ou SMS
 | Identificação | UC-23: Configuração de alertas de cotação por e-mail ou SMS |
 | -- | -- |
 | Função | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
@@ -251,7 +251,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-24
+### UC-24: Guia de iniciante para novos usuários
 | Identificação | UC-24: Guia de iniciante para novos usuários |
 | -- | -- |
 | Função | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
@@ -262,7 +262,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-25
+### UC-25: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo
 | Identificação | UC-25: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
 | -- | -- |
 | Função | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
@@ -273,7 +273,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-26
+### UC-26: Exibir data e hora do último login
 | Identificação | UC-26: Exibir data e hora do último login |
 | -- | -- |
 | Função | Exibir ao usuário a data e horário de seu último login dentro do sistema |
