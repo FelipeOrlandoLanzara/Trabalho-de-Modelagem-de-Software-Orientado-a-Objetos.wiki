@@ -1,4 +1,4 @@
-### UC-01 Cadastrar-se
+### UC-01 Cadastro do usuário
 | Identificação | UC-01 Cadastrar-se |
 |--|--|
 | Função | Criar um cadastro do cliente na loja |
