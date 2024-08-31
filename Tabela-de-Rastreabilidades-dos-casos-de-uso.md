@@ -2,7 +2,7 @@
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
 | RF01 | UC-01: Cadastrar-se |
-| RF02 e RF03 | UC-02: Logar-se |
+| RF02, RF03 e RF45 | UC-02: Logar-se |
 | RF04 | UC-03: Liberação de cadastro |
 | RF05 | UC-04: Recuperar senha por e-mail |
 | RF06 | UC-05: Alterar senha do usuário |
@@ -22,7 +22,8 @@
 | RF34 e RF35 | UC-18: Visualização e personalização da cotação das ações em carteira |
 | RF36 | UC-19: Negociação de maneira rápida a partir de um botão |
 | RF37 e RF38 | UC-20: Exibição de maiores baixas e altas do mercado com botão para negócio rápido |
-| RF | UC-21:  |
-| RF | UC-22:  |
-| RF | UC-22:  |
-
+| RF39 | UC-21: Sugestões de compra e venda personalizada |
+| RF40 | UC-22: Configuração de alertas de cotação por e-mail ou SMS |
+| RF41 e RF42 | UC-23: Guia de iniciante para novos usuários |
+| RF43 e RF44 | UC-24: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
+| RF46 | UC-25: Exibir data e hora do último login |
