@@ -62,7 +62,7 @@
 | Pós-condição |Dados de cadastro atualizados.|
 | Fluxo Principal |1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas.|
 | Fluxo Alternativo |5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro.|
-| Fluxo de Exceção |N/A|
+| Fluxo de Exceção | - |
 
 ### UC-07
 | Identificação | UC-07 Envio de ordem de compra |
