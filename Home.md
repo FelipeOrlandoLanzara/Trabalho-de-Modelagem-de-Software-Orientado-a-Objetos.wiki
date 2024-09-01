@@ -1,3 +1,7 @@
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Cobre%20Empresa.png)
+
+
+
 Welcome to the Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos wiki!
 
 
