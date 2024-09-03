@@ -6,7 +6,7 @@
 | RF04 | UC-03: Liberação de cadastro |
 | RF05 | UC-04: Recuperação de senha |
 | RF06 | UC-05: Alteração de senha |
-| RF07 | UC-06: Modificação de Cadastro |
+| RF07 | UC-06: Modificação de cadastro |
 | RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) |
 | RF09 e RF10 | UC-08: Edição da ordem de compra (OC) |
 | RF11, RF13 e RF15 | UC-09: Consulta do histórico de ordem de compra (OC) |
