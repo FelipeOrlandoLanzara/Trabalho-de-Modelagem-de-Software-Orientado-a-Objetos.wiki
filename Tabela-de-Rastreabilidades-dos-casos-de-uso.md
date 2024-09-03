@@ -12,14 +12,14 @@
 | RF11, RF13 e RF15 | UC-09: Consulta do histórico de ordem de compra (OC) |
 | RF17, RF21, RF23 e RF25 | UC-10: Envio de ordem de venda (OV) |
 | RF18 e RF19 | UC-11: Edição de ordem de venda (OV) |
-| RF20, RF22, RF24 | UC-12: Consultar histórico de ordem de venda (OV) |
-| RF26 | UC-13: Visualizar carteira de ações |
-| RF27 | UC-14: Realizar ordem de compra (OC) ou ordem de venda (OV) |
-| RF28 e RF29 | UC-15: Agrupar e criar grupos de ações |
+| RF20, RF22, RF24 | UC-12: Consulta do histórico de ordem de venda (OV) |
+| RF26 | UC-13: Visualização da carteira de ações |
+| RF27 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) |
+| RF28 e RF29 | UC-15: Agrupamento e criação de grupos de ações |
 | RF30 e RF32 | UC-16: Compra de ação fracionada/lote |
 | RF31 e RF32 | UC-17: Venda de ação fracionada/lote |
-| RF33 | UC-18: Histórico do extrato das ações |
-| RF34 e RF35 | UC-19: Visualização e personalização da cotação das ações |
+| RF33 | UC-18: Histórico do extrato de ações |
+| RF34 e RF35 | UC-19: Visualização e personalização da cotação de ações |
 | RF36 | UC-20: Negociação de ações de maneira rápida |
 | RF37 e RF38 | UC-21: Exibição de maiores baixas e altas do mercado |
 | RF39 | UC-22: Sugestões de compra e venda personalizada |
