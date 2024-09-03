@@ -192,7 +192,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
-| Fluxo Principal | 1. O usuário acessa a opção "Visualização de Cotações".<br>2. O sistema consulta as cotações na base de dados.<br>3. O sistema exibe as cotações ao usuário. <br> 4 - O usuário seleciona o filtro desejado. <br> 5 - O sistema mostra apenas as ações que batem com o filtro escolhido  |
+| Fluxo Principal | 1. O usuário acessa a opção "Visualização de Cotações".<br>2. O sistema consulta as cotações na base de dados.<br>3. O sistema exibe o extrato ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -203,7 +203,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O usuário acessa a opção "Acompanhamento de Cotações".<br>2 - O sistema consulta os índices de mercado na base de dados.<br>3 - O sistema exibe os índices ao usuário. <br> 4 - O usuário escolhe a ordem que quer colocar as cotações ou agrupa-las.  |
+| Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
