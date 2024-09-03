@@ -81,7 +81,7 @@
 | Função | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário. |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
-| Pós-condição | Ter a ordem de compra removida ao modificada. |
+| Pós-condição | Ter a ordem de compra removida ou modificada. |
 | Fluxo Principal | 1- Cliente acessa a página com suas ordens de compra. <br> 2-Cliente seleciona a ordem de compra que deseja ver seu status. <br> 3 - sistema mostra a interface daquela ordem de compra para o usuário <br> 4- Cliente faz as alterações desejadas na ordem de compra. |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
@@ -192,7 +192,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
-| Fluxo Principal |  |
+| Fluxo Principal | 1. O usuário acessa a opção "Visualização de Cotações".<br>2. O sistema consulta as cotações na base de dados.<br>3. O sistema exibe as cotações ao usuário. <br> 4 - O usuário seleciona o filtro desejado. <br> 5 - O sistema mostra apenas as ações que batem com o filtro escolhido  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -203,7 +203,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1. O usuário acessa a opção "Acompanhamento de Cotações".<br>2. O sistema consulta os índices de mercado na base de dados.<br>3. O sistema exibe os índices ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -214,7 +214,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal |  |
+| Fluxo Principal | 1. O usuário acessa a opção "Configuração de Alertas".<br>2. O sistema exibe as opções de alertas disponíveis.<br>3. O usuário seleciona e configura os alertas desejados.<br>4. O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
