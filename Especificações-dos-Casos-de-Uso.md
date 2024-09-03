@@ -93,7 +93,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
-| Fluxo Principal | 1- O cliente acessa a página com suas ordens de compra. <br> 2- O sistema mostra todas as suas ordens de compra. <br> |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe todas as ordens de compra. <br> |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -203,7 +203,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal | 1. O usuário acessa a opção "Acompanhamento de Cotações".<br>2. O sistema consulta os índices de mercado na base de dados.<br>3. O sistema exibe os índices ao usuário.  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Acompanhamento de Cotações".<br>2 - O sistema consulta os índices de mercado na base de dados.<br>3 - O sistema exibe os índices ao usuário. <br> 4 - O usuário escolhe a ordem que quer colocar as cotações ou agrupa-las.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -214,7 +214,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal | 1. O usuário acessa a opção "Configuração de Alertas".<br>2. O sistema exibe as opções de alertas disponíveis.<br>3. O usuário seleciona e configura os alertas desejados.<br>4. O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário. |
+| Fluxo Principal |  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -247,7 +247,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter configurado o sistema |
 | Pós-condição | Receber e-mail ou SMS |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Configuração de Alertas".<br>2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
