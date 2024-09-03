@@ -104,7 +104,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1 - O usuário acessa a opção "Histórico de Transações".<br>2 - O sistema consulta o histórico de transações na base de dados.<br>3 - O sistema exibe o histórico ao usuário.  |
+| Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O cliente confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
