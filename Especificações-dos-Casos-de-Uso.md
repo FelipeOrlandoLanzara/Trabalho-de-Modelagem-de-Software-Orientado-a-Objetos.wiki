@@ -71,9 +71,9 @@
 | Atores |  Usuário |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Principal | 1- O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2- o sistema verifica se o usuario possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4- O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
+| Fluxo Alternativo |   |
+| Fluxo de Exceção | 2.1 -  O sistema informa que não houve éxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
 
 ### UC-08 Edição da ordem de compra (OC)
 | Identificação | UC-08 Edição da ordem de compra (OC) |
@@ -82,7 +82,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ao modificada. |
-| Fluxo Principal | |
+| Fluxo Principal | 1- Cliente acessa a página com suas ordens de compra. <br> 2-Cliente seleciona a ordem de compra que deseja ver seu status. <br> 3 - sistema mostra a interface daquela ordem de compra para o usuário <br> 4- Cliente faz as alterações desejadas na ordem de compra. |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
 
