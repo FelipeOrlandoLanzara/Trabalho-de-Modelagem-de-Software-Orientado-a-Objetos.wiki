@@ -9,7 +9,7 @@
 | RF07 | UC-06: Modificação de Cadastro |
 | RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) |
 | RF09 e RF10 | UC-08: Edição da ordem de compra (OC) |
-| RF11, RF13 e RF15 | UC-09: Consultar histórico de ordem de compra (OC) |
+| RF11, RF13 e RF15 | UC-09: Consulta do histórico de ordem de compra (OC) |
 | RF17, RF21, RF23 e RF25 | UC-10: Envio de ordem de venda (OV) |
 | RF18 e RF19 | UC-11: Edição de ordem de venda (OV) |
 | RF20, RF22, RF24 | UC-12: Consultar histórico de ordem de venda (OV) |
