@@ -192,7 +192,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
-| Fluxo Principal | 1. O usuário acessa a opção "Visualização de Cotações".<br>2. O sistema consulta as cotações na base de dados.<br>3. O sistema exibe o extrato ao usuário. |
+| Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br>2 - O sistema consulta as cotações na base de dados.<br>3 - O sistema exibe o extrato ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
