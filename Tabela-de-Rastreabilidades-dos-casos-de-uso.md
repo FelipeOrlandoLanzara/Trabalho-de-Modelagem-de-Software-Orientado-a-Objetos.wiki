@@ -1,8 +1,8 @@
 ## Tabela de Rastreabilidade de Requisitos x Casos de Uso
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| RF01 | UC-01: Cadastrar-se |
-| RF02, RF03 e RF45 | UC-02: Logar-se |
+| RF01 | UC-01: Cadastro |
+| RF02, RF03 e RF45 | UC-02: Login |
 | RF04 | UC-03: Liberação de cadastro |
 | RF05 | UC-04: Recuperação de senha |
 | RF06 | UC-05: Alteração de senha |
