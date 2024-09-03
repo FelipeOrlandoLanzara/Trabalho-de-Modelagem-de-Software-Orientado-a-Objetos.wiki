@@ -71,7 +71,7 @@
 | Atores |  Usuário |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal | 1- O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2- o sistema verifica se o usuario possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4- O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
+| Fluxo Principal | 1 - O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2 - O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4 - O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
 | Fluxo Alternativo |   |
 | Fluxo de Exceção | 2.1 -  O sistema informa que não houve éxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
 
@@ -82,7 +82,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1- Cliente acessa a página com suas ordens de compra. <br> 2-Cliente seleciona a ordem de compra que deseja ver seu status. <br> 3 - sistema mostra a interface daquela ordem de compra para o usuário <br> 4- Cliente faz as alterações desejadas na ordem de compra. |
+| Fluxo Principal | 1- O cliente acessa a página com suas ordens de compra. <br> 2- O cliente seleciona a ordem de compra que deseja ver seu status. <br> 3 - O sistema mostra a interface daquela ordem de compra para o usuário <br> 4-  O cliente faz as alterações desejadas na ordem de compra. |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | |
 
@@ -93,7 +93,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
-| Fluxo Principal | 1. O usuário acessa a opção "Verificar Saldo".<br>2. O sistema consulta o saldo na base de dados.<br>3. O sistema exibe o saldo disponível ao usuário. |
+| Fluxo Principal | 1- O cliente acessa a página com suas ordens de compra. <br> 2- O sistema mostra todas as suas ordens de compra. <br> |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -181,7 +181,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de venda (OV) |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Vender em lote/fração".<br>2. O sistema exibe as opções de preferências disponíveis.<br>3. O usuário seleciona e confirma as preferências desejadas.<br>4. O sistema atualiza as preferências no banco de dados e exibe uma mensagem de confirmação ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
