@@ -34,9 +34,9 @@
 | UC-01: Cadastro | - |
 | UC-02: Login | No login (RF02), errar a senha várias vezes pode bloquear a conta (RF03), gerando um fluxo de exceção. O RF45 também prevê que, ao bloquear a conta, um e-mail seja enviado ao usuário, configurando-se omo outro fluxo de exceção. |
 | UC-03: Liberação de cadastro |  |
-| UC-04: Recuperação de senha |  |
-| UC-05: Alteração de senha |  |
-| UC-06: Modificação de Cadastro |  |
+| UC-04: Recuperação de senha | - |
+| UC-05: Alteração de senha | - |
+| UC-06: Modificação de Cadastro | - |
 | UC-07: Envio de ordem de compra (OC) |  |
 | UC-08: Edição da ordem de compra (OC) |  |
 | UC-09: Consulta do histórico de ordem de compra (OC) |  |
