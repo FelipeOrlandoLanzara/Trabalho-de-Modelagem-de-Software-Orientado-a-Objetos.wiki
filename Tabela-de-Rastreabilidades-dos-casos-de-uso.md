@@ -31,7 +31,7 @@
 ## Explicação do porquê das junções de requisitos funcionais em cada caso de uso
 | Caso(s) de Uso  | Explicação |
 | ------------- | ------------- |
-| UC-01: Cadastro |  |
+| UC-01: Cadastro | - |
 | UC-02: Login |  |
 | UC-03: Liberação de cadastro |  |
 | UC-04: Recuperação de senha |  |
