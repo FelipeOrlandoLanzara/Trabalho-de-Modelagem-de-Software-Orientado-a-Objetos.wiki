@@ -14,7 +14,7 @@
 | RF18 e RF19 | UC-11: Edição de ordem de venda (OV) |
 | RF20, RF22, RF24 | UC-12: Consulta do histórico de ordem de venda (OV) |
 | RF26 | UC-13: Visualização da carteira de ações |
-| RF27 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) |
+| RF27 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira |
 | RF28 e RF29 | UC-15: Agrupamento e criação de grupos de ações |
 | RF30 e RF32 | UC-16: Compra de ação fracionada/lote |
 | RF31 e RF32 | UC-17: Venda de ação fracionada/lote |
