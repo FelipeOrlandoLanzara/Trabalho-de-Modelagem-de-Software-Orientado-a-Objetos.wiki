@@ -1,7 +1,7 @@
 ## Tabela de Rastreabilidade de Requisitos x Casos de Uso
-| Requisito(s)  | Caso(s) de Uso | a |
+| Requisito(s)  | Caso(s) de Uso | Explicação do(s) Caso(s) de Uso |
 | ------------- | ------------- | ------------- |
-| RF01 | UC-01: Cadastro | a |
+| RF01 | UC-01: Cadastro | Criar um cadastro do cliente na loja |
 | RF02, RF03 e RF45 | UC-02: Login |
 | RF04 | UC-03: Liberação de cadastro |
 | RF05 | UC-04: Recuperação de senha |
