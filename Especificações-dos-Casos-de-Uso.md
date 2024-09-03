@@ -93,7 +93,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1. O usuário acessa a opção "Verificar Saldo".<br>2. O sistema consulta o saldo na base de dados.<br>3. O sistema exibe o saldo disponível ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -104,7 +104,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Histórico de Transações".<br>2 - O sistema consulta o histórico de transações na base de dados.<br>3 - O sistema exibe o histórico ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
