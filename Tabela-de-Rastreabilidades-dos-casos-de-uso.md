@@ -27,3 +27,14 @@
 | RF41 e RF42 | UC-24: Guia de iniciante para novos usuários |
 | RF43 e RF44 | UC-25: Apresentar gráfico intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo |
 | RF46 | UC-26: Exibir data e hora do último login |
+
+## Explicação do porquê das junções de requisitos funcionais em cada caso de uso
+| Caso(s) de Uso  | Explicação |
+| ------------- | ------------- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
