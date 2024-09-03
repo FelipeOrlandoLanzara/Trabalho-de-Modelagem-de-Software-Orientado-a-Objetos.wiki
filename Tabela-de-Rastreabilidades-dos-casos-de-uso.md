@@ -4,7 +4,7 @@
 | RF01 | UC-01: Cadastrar-se |
 | RF02, RF03 e RF45 | UC-02: Logar-se |
 | RF04 | UC-03: Liberação de cadastro |
-| RF05 | UC-04: Recuperar senha por e-mail |
+| RF05 | UC-04: Recuperação |
 | RF06 | UC-05: Alterar senha do usuário |
 | RF07 | UC-06: Modificação de Cadastro |
 | RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) |
