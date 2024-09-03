@@ -43,17 +43,17 @@
 | UC-10: Envio de ordem de venda (OV) |  |
 | UC-11: Edição de ordem de venda (OV) |  |
 | UC-12: Consulta do histórico de ordem de venda (OV) |  |
-| UC-13: Visualização da carteira de ações |  |
-| UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira |  |
+| UC-13: Visualização da carteira de ações | - |
+| UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | - |
 | UC-15: Agrupamento e criação de grupos de ações |  |
 | UC-16: Compra de ação fracionada/lote |  |
 | UC-17: Venda de ação fracionada/lote |  |
-| UC-18: Histórico do extrato de ações |  |
+| UC-18: Histórico do extrato de ações | - |
 | UC-19: Visualização e personalização da cotação de ações |  |
-| UC-20: Negociação de ações de maneira rápida |  |
+| UC-20: Negociação de ações de maneira rápida | - |
 | UC-21: Exibição de maiores baixas e altas do mercado |  |
-| UC-22: Sugestões de compra e venda personalizada |  |
-| UC-23: Configuração de alertas de cotação |  |
+| UC-22: Sugestões de compra e venda personalizada | - |
+| UC-23: Configuração de alertas de cotação | - |
 | UC-24: Guia para iniciantes |  |
 | UC-25: Apresentação de gráficos |  |
-| UC-26: Exibição de data e hora |  |
+| UC-26: Exibição de data e hora | - |
