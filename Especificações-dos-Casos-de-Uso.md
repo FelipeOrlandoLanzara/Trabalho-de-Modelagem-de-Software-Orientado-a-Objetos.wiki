@@ -115,7 +115,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a lista de ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -126,7 +126,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV) |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Histórico de Ordens de Venda".<br> 2 - O sistema exibe a lista de todas as ordens de venda (OV) realizadas pelo usuário. <br>3 - O usuário seleciona uma ordem de venda (OV) específica para ver detalhes. <br> 4 - O sistema exibe os detalhes da ordem, incluindo status (aprovada, pendente, cancelada). <br>5 - O usuário pode filtrar as ordens por ação, data ou status. <br> 6 - O sistema aplica os filtros e exibe o histórico filtrado.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -137,7 +137,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Minha Carteira de Ações". <br> 2 - O sistema exibe todas as ações atualmente compradas pelo usuário na sua carteira. <br>3 - O usuário visualiza os detalhes de cada ação, como quantidade, valor atual, e variação. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -148,7 +148,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa sua carteira de ações.<br> 2 - O sistema exibe as ações disponíveis na carteira. <br>3 - O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou venda (OV). <br> 4 - O sistema exibe as opções para realizar uma ordem de compra ou venda. <br> 5 - O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC 010 dependendo do selecionado |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
