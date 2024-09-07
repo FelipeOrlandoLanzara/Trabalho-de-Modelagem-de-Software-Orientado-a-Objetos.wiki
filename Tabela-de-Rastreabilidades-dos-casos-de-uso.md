@@ -37,23 +37,23 @@
 | UC-04: Recuperação de senha | - |
 | UC-05: Alteração de senha | - |
 | UC-06: Modificação de Cadastro | - |
-| UC-07: Envio de ordem de compra (OC) | Todos os requisitos agrupados neste caso de uso (RF08, RF12, RF14 e RF16) tratam sobre o envio de uma ordem de compra (OC), o que muda é a forma pela qual o usuário realiza essa ordem de compra (OC), dessa forma, cabendo apenas ao usuário decidir de qual forma ele realizará essa ordem. |
+| UC-07: Envio de ordem de compra (OC) | Todos os requisitos agrupados neste caso de uso (RF08, RF12, RF14 e RF16) tratam sobre o envio de uma ordem de compra (OC), o que muda é a forma pela qual o usuário realiza essa compra, dessa forma, cabendo apenas ao usuário decidir de qual forma ele realizará essa ordem. |
 | UC-08: Edição da ordem de compra (OC) | Ambos os requisitos (RF08 e RF09) tratam sobre modificações feitas na ordem de compra (OC), onde ele vai escolher se quer cancelar ou editar algo da compra |
-| UC-09: Consulta do histórico de ordem de compra (OC) | Todos os requisitos (RF11, RF13 e RF15) tratam sobre consultas que podem ser feitas nas ordens de compra (OC), onde novamente só cabe ao cliente escolher quais das consultas ele deseja realizar |
-| UC-10: Envio de ordem de venda (OV) |  |
-| UC-11: Edição de ordem de venda (OV) |  |
-| UC-12: Consulta do histórico de ordem de venda (OV) |  |
+| UC-09: Consulta do histórico de ordem de compra (OC) | Todos os requisitos (RF11, RF13 e RF15) tratam sobre consultas que podem ser feitas nas ordens de compra (OC), onde novamente só cabe ao cliente escolher quais das consultas que ele deseja realizar |
+| UC-10: Envio de ordem de venda (OV) | Todos os requisitos agrupados neste caso de uso (RF17, RF21, RF23 e RF25) tratam sobre o envio de uma ordem de venda (OV), o que muda é a forma pela qual o usuário realiza essa venda, dessa forma, cabendo apenas ao usuário decidir de qual forma ele realizará essa ordem. |
+| UC-11: Edição de ordem de venda (OV) | Ambos os requisitos (RF18 e RF19) tratam sobre modificações feitas na ordem de venda (OV), onde ele vai escolher se quer cancelar ou editar algo da venda |
+| UC-12: Consulta do histórico de ordem de venda (OV) | Todos os requisitos (RF20, RF22 e RF24) tratam sobre consultas que podem ser feitas nas ordens de venda (OV), onde novamente só cabe ao cliente escolher quais das consultas que ele deseja realizar |
 | UC-13: Visualização da carteira de ações | - |
 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | - |
-| UC-15: Agrupamento e criação de grupos de ações |  |
-| UC-16: Compra de ação fracionada/lote |  |
-| UC-17: Venda de ação fracionada/lote |  |
+| UC-15: Agrupamento e criação de grupos de ações | Ambos os requisitos (RF28 e RF29) falam sobre modificações que podem ser feitas na carteira para melhor visualização e organização das ações |
+| UC-16: Compra de ação fracionada/lote | O requisito RF32 entra como um complemento do RF30, pois emitirá um aviso ao cliente informado-o que se trata de uma compra de ação fracionada/lote |
+| UC-17: Venda de ação fracionada/lote | O requisito RF32 entra como um complemento do RF31, pois emitirá um aviso ao cliente informado-o que se trata de uma venda de ação fracionada/lote |
 | UC-18: Histórico do extrato de ações | - |
-| UC-19: Visualização e personalização da cotação de ações |  |
+| UC-19: Visualização e personalização da cotação de ações | Os dois requisitos (RF34 e RF35) abordam as cotações das ações na carteira, sendo o RF35 apenas uma adição ao RF34, pois permite a personalização dessas cotações para melhor visualização |
 | UC-20: Negociação de ações de maneira rápida | - |
-| UC-21: Exibição de maiores baixas e altas do mercado |  |
+| UC-21: Exibição de maiores baixas e altas do mercado | Ambos os requisitos (RF37 e RF38) falam sobre as maiores altas e baixas de ações do mercado, sendo o RF37 a exibição dessas e o RF38 uma adição ao permitir que o usuário realize uma compra ou venda de maneira rápida a partir de um botão |
 | UC-22: Sugestões de compra e venda personalizada | - |
 | UC-23: Configuração de alertas de cotação | - |
-| UC-24: Guia para iniciantes |  |
+| UC-24: Guia para iniciantes | Os dois requisitos (RF41 e RF42) tem o mesmo intuito, que seria ajudar um suposto novo usuário a usar o sistema por um todo, por tanto, um complementa o outro |
 | UC-25: Apresentação de gráficos |  |
 | UC-26: Exibição de data e hora | - |
