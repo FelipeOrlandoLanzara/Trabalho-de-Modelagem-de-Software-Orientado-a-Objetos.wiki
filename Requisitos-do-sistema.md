@@ -33,7 +33,7 @@
 | RF31 | Permitir Venda de ação fracionado/lote automaticamente |
 | RF32 | Emitir aviso caso cliente esteja negociando no mercado fracionário |
 | RF33 | Visualizar "Extrato" das ações com todas os negócios realizados com ela em um determinado período |
-| RF34 | Cotação da ações em carteira |
+| RF34 | Cotação das ações em carteira |
 | RF35 | Permitir personalização da visualização de cotações |
 | RF36 | Incluir botão de "negócio rápido" para ações em carteira |
 | RF37 | Exibir maiores altas e maiores baixas |
