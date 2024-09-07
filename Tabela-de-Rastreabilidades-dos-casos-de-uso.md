@@ -39,7 +39,7 @@
 | UC-06: Modificação de Cadastro | - |
 | UC-07: Envio de ordem de compra (OC) | Todos os requisitos agrupados neste caso de uso (RF08, RF12, RF14 e RF16) tratam sobre o envio de uma ordem de compra (OC), o que muda é a forma pela qual o usuário realiza essa ordem de compra (OC), dessa forma, cabendo apenas ao usuário decidir de qual forma ele realizará essa ordem. |
 | UC-08: Edição da ordem de compra (OC) | Ambos os requisitos (RF08 e RF09) tratam sobre modificações feitas na ordem de compra (OC), onde ele vai escolher se quer cancelar ou editar algo da compra |
-| UC-09: Consulta do histórico de ordem de compra (OC) |  |
+| UC-09: Consulta do histórico de ordem de compra (OC) | Todos os requisitos (RF11, RF13 e RF15) tratam sobre consultas que podem ser feitas nas ordens de compra (OC), onde novamente só cabe ao cliente escolher quais das consultas ele deseja realizar |
 | UC-10: Envio de ordem de venda (OV) |  |
 | UC-11: Edição de ordem de venda (OV) |  |
 | UC-12: Consulta do histórico de ordem de venda (OV) |  |
