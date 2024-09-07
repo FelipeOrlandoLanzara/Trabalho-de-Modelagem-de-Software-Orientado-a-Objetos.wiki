@@ -55,5 +55,5 @@
 | UC-22: Sugestões de compra e venda personalizada | - |
 | UC-23: Configuração de alertas de cotação | - |
 | UC-24: Guia para iniciantes | Os dois requisitos (RF41 e RF42) tem o mesmo intuito, que seria ajudar um suposto novo usuário a usar o sistema por um todo, por tanto, um complementa o outro |
-| UC-25: Apresentação de gráficos |  |
+| UC-25: Apresentação de gráficos | Ambos os requisitos (RF44 e RF45) abordam sobre a apresentação de gráficos e informações sobre as ações no final do dia, desta forma, um complementa o outro |
 | UC-26: Exibição de data e hora | - |
