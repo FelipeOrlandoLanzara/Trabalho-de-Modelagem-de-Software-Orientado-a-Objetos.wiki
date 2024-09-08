@@ -148,7 +148,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
-| Fluxo Principal | 1 - O usuário acessa sua carteira de ações.<br> 2 - O sistema exibe as ações disponíveis na carteira. <br>3 - O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou venda (OV). <br> 4 - O sistema exibe as opções para realizar uma ordem de compra ou venda. <br> 5 - O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC 010 dependendo do selecionado |
+| Fluxo Principal | 1 - O usuário acessa sua carteira de ações.<br> 2 - O sistema exibe as ações disponíveis na carteira. <br> 3 - O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou venda (OV). <br> 4 - O sistema exibe as opções para realizar uma ordem de compra ou venda. <br> 5 - O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC 010 dependendo do selecionado |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -204,7 +204,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal |  |
+| Fluxo Principal |  1 - O usuário acessa a sua carteira de ações. <br> 2 - O sistema exibe as ações disponíveis com a opção de "Negócio Rápido".<br> 3 -  O sistema exibe as opções para compra ou venda rápida (UC14).
+O usuário confirma a ordem de compra ou venda.
+O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -215,7 +217,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Maiores Altas e Baixas do Mercado". <br>  2 - O sistema exibe uma lista das ações em maior alta e maior baixa para o usuário. <br> 3 - O usuário visualiza as informações das ações (variação percentual e valor atual). <br> 3 - O sistema oferece a ação de "Negócio Rápido" para compra ou venda ao lado de cada ação listada. <br> 4 - O usuário acessa a opção de "Negócio Rápido" e realiza o caso de uso UC014.
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -248,7 +250,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Guia para Iniciantes".<br> 2 - O sistema apresenta uma introdução sobre o uso do aplicativo. <br>3 - O aplicativo mostra um guia mostrando e explicando as funcionalidades do aplicativo. <br> 4 - O sistema conclui o guia com informações de suporte e recursos adicionais para o usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -259,7 +261,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Apresentação de todos os gráficos |
-| Fluxo Principal |  |
+| Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações.<br> 3 -  usuário seleciona uma ação para visualizar . <br> 4 - sistema apresenta gráficos intraday, históricos, e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos.<br> 5 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
@@ -270,6 +272,7 @@
 | Atores | Usuário |
 | Pré-condição | Ter uma conta cadastrada no sistema |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O sistema autentica o usuário e acessa o escreve no histórico de logins.<br> 2 - O sistema exibe a data e hora do último login na seção de perfil chamada "Logins".<br> 3 - O usuário seleciona a opção "Logins". <br> 4 - O sitema exibe todos os logins realizados até o momento.
+O usuário visualiza a informação da data e hora do último acesso. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
