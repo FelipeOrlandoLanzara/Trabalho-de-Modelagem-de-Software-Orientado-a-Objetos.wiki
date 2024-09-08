@@ -159,34 +159,24 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
-| Fluxo Principal |  |
+| Fluxo Principal |  1- O usuário acessa a opção de agrupamento de ações. <br> 2 - O sistema exibe a lista de ações do usuário. <br> 3 - O usuário seleciona as ações que deseja agrupar, e em seguida escolhe se quer adicionar um novo grupo ou a um grupo existente as ações. <br>4 - O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-16: Compra de ação fracionada/lote
+### UC-16: Compra e Venda de ação fracionada/lote
 | Identificação | UC-16: Compra de ação fracionada/lote |
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
-| Pós-condição | Receber uma ordem de compra (OC) |
-| Fluxo Principal |  |
+| Pós-condição |  |
+| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br>4 -O sistema valida o tipo de compra e as condições do mercado.<br> 5 - O sistema realiza a compra/ venda e notifica o usuário sobre o tipo da transação. <br> 6 - O sistema atualiza a carteira de ações do usuário com a nova compra. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-17: Venda de ação fracionada/lote
-| Identificação | UC-17: Venda de ação fracionada/lote |
-| -- | -- |
-| Função | Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
-| Atores | Usuário |
-| Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
-| Pós-condição | Receber uma ordem de venda (OV) |
-| Fluxo Principal | 1 - O usuário acessa a opção "Vender em lote/fração".<br>2. O sistema exibe as opções de preferências disponíveis.<br>3. O usuário seleciona e confirma as preferências desejadas.<br>4. O sistema atualiza as preferências no banco de dados e exibe uma mensagem de confirmação ao usuário. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
 
-### UC-18: Histórico do extrato de ações
-| Identificação | UC-18: Histórico do extrato de ações |
+### UC-17: Histórico do extrato de ações
+| Identificação | UC-17: Histórico do extrato de ações |
 | -- | -- |
 | Função | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
 | Atores | Usuário |
@@ -196,19 +186,19 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-19: Visualização e personalização da cotação de ações
-| Identificação | UC-19: Visualização e personalização da cotação de ações |
+### UC-18: Visualização e personalização da cotação de ações
+| Identificação | UC-18: Visualização e personalização da cotação de ações |
 | -- | -- |
 | Função | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal |  |
+| Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br> 2 - O sistema exibe as cotações das ações na carteira do usuário. <br> 3 - O usuário seleciona as preferências de personalização.<br> 4 - O sistema aplica as personalizações e atualiza a exibição das cotações conforme a personalização escolhida. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-20: Negociação de ações de maneira rápida
-| Identificação | UC-20: Negociação de ações de maneira rápida |
+### UC-19: Negociação de ações de maneira rápida
+| Identificação | UC-19: Negociação de ações de maneira rápida |
 | -- | -- |
 | Função | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo |
 | Atores | Usuário |
