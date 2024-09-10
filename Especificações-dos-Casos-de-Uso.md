@@ -73,7 +73,7 @@
 | Pós-condição | Receber uma ordem de compra (OC). |
 | Fluxo Principal | 1 - O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2 - O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4 - O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
 | Fluxo Alternativo |   |
-| Fluxo de Exceção | 2.1 -  O sistema informa que não houve éxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
+| Fluxo de Exceção | 2a -  O sistema informa que não houve éxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
 
 ### UC-08: Edição da ordem de compra (OC)
 | Identificação | UC-08: Edição da ordem de compra (OC) |
@@ -82,9 +82,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1- O cliente acessa a página com suas ordens de compra. <br> 2- O cliente seleciona a ordem de compra que deseja ver seu status. <br> 3 - O sistema mostra a interface daquela ordem de compra para o usuário <br> 4-  O cliente faz as alterações desejadas na ordem de compra. |
+| Fluxo Principal | 1- O usuário acessa a página com suas ordens de compra. <br> 2- O usuário seleciona a ordem de compra que deseja ver seu status. <br> 3 - O sistema mostra a interface daquela ordem de compra para o usuário <br> 4-  O usuário faz as alterações desejadas na ordem de compra. |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção |2a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
 | Identificação | UC-09: Consulta do histórico de ordem de compra (OC) |
