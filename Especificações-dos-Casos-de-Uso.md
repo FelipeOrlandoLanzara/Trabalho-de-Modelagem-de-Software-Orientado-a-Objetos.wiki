@@ -164,7 +164,7 @@
 | Fluxo de Exceção |  |
 
 ### UC-16: Compra e Venda de ação fracionada/lote
-| Identificação | UC-16: Compra de ação fracionada/lote |
+| Identificação | UC-16: Compra e Venda de ação fracionada/lote |
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
@@ -210,8 +210,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-21: Exibição de maiores baixas e altas do mercado
-| Identificação | UC-21: Exibição de maiores baixas e altas do mercado |
+### UC-20: Exibição de maiores baixas e altas do mercado
+| Identificação | UC-20: Exibição de maiores baixas e altas do mercado |
 | -- | -- |
 | Função | Possibilitar o usuário de ver as ações que estão em maior alta ou maior baixa, além de possibilita-lo a comprar ou vender essas ações a partir de um botão de 'negócio rápido' |
 | Atores | Usuário |
@@ -221,8 +221,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-22: Sugestões de compra e venda personalizada
-| Identificação | UC-22: Sugestões de compra e venda personalizada |
+### UC-21: Sugestões de compra e venda personalizada
+| Identificação | UC-21: Sugestões de compra e venda personalizada |
 | -- | -- |
 | Função | Ajudar um possível cliente inexperiente a comprar e vender ações, oferecendo sugestões personalizadas para tal |
 | Atores | Usuário |
@@ -232,8 +232,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-23: Configuração de alertas de cotação
-| Identificação | UC-23: Configuração de alertas de cotação |
+### UC-22: Configuração de alertas de cotação
+| Identificação | UC-22: Configuração de alertas de cotação |
 | -- | -- |
 | Função | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
 | Atores | Usuário |
@@ -243,8 +243,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-24: Guia para iniciantes
-| Identificação | UC-24: Guia para iniciantes |
+### UC-23: Guia para iniciantes
+| Identificação | UC-23: Guia para iniciantes |
 | -- | -- |
 | Função | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
 | Atores | Usuário |
@@ -254,8 +254,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-25: Apresentação de gráficos
-| Identificação | UC-25: Apresentação de gráficos |
+### UC-24: Apresentação de gráficos
+| Identificação | UC-24: Apresentação de gráficos |
 | -- | -- |
 | Função | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
 | Atores | Usuário |
@@ -265,8 +265,8 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
-### UC-26: Exibição de data e hora
-| Identificação | UC-26: Exibição de data e hora |
+### UC-25: Exibição de data e hora
+| Identificação | UC-25: Exibição de data e hora |
 | -- | -- |
 | Função | Exibir ao usuário a data e horário de seu último login dentro do sistema |
 | Atores | Usuário |
