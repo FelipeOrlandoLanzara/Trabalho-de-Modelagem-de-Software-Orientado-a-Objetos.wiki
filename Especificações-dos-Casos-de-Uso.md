@@ -161,7 +161,7 @@
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
 | Fluxo Principal |  1- O usuário acessa a opção de agrupamento de ações. <br> 2 - O sistema exibe a lista de ações do usuário. <br> 3 - O usuário seleciona as ações que deseja agrupar, e em seguida escolhe se quer adicionar um novo grupo ou a um grupo existente as ações. <br>4 - O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção |  3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
 
 ### UC-16: Compra e Venda de ação fracionada/lote
 | Identificação | UC-16: Compra e Venda de ação fracionada/lote |
