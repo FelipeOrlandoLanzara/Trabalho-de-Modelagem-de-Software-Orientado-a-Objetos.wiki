@@ -73,7 +73,7 @@
 | Pós-condição | Receber uma ordem de compra (OC). |
 | Fluxo Principal | 1 - O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2 - O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4 - O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
 | Fluxo Alternativo |   |
-| Fluxo de Exceção | 2a -  O sistema informa que não houve éxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
+| Fluxo de Exceção | 2a -  O sistema informa que não houve êxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
 
 ### UC-08: Edição da ordem de compra (OC)
 | Identificação | UC-08: Edição da ordem de compra (OC) |
@@ -82,9 +82,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1- O usuário acessa a página com suas ordens de compra. <br> 2- O usuário seleciona a ordem de compra que deseja ver seu status. <br> 3 - O sistema mostra a interface daquela ordem de compra para o usuário <br> 4-  O usuário faz as alterações desejadas na ordem de compra. |
+| Fluxo Principal | 1 - O usuário acessa a página com suas ordens de compra (OC) no sistema.<br>2 - O sistema exibe as ordens de compra (OC) do usuário. <br> 3 - O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de compra, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de compra (OC) e confirma a modificação ao usuário.<br>   |
 | Fluxo Alternativo | |
-| Fluxo de Exceção |2a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
+| Fluxo de Exceção |5a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
 | Identificação | UC-09: Consulta do histórico de ordem de compra (OC) |
@@ -104,9 +104,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O cliente confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
+| Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O usuário confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção | |
 
 ### UC-11: Edição de ordem de venda (OV)
 | Identificação | UC-11: Edição de ordem de venda (OV) |
@@ -115,9 +115,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
-| Fluxo Principal | 1 - O usuário acessa a lista de ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
+| Fluxo Principal | 1 - O usuário acessa a página com suas ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção |  5a - O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
 
 ### UC-12: Consulta do histórico de ordem de venda (OV)
 | Identificação | UC-12: Consulta do histórico de ordem de venda (OV) |
