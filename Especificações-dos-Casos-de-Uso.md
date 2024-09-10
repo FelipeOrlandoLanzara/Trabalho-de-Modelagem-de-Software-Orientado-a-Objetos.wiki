@@ -117,7 +117,7 @@
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
 | Fluxo Principal | 1 - O usuário acessa a página com suas ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção |  5a - O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
+| Fluxo de Exceção |  5a - O usuário cancela a alteração realizada na ordem de venda e o sistema não salva as alterações. |
 
 ### UC-12: Consulta do histórico de ordem de venda (OV)
 | Identificação | UC-12: Consulta do histórico de ordem de venda (OV) |
