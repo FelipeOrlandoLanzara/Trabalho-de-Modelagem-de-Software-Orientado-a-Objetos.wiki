@@ -25,7 +25,7 @@
 | RF39 | UC-22: Sugestões de compra e venda personalizada | Ajudar um possível cliente inexperiente a comprar e vender ações, oferecendo sugestões personalizadas para tal |
 | RF40 | UC-23: Configuração de alertas de cotação | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
 | RF41 e RF42 | UC-24: Guia para iniciantes | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
-| RF43 e RF44 | UC-25: Apresentação de gráficos | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
+| RF43 e RF44 | UC-25: Apresentação de gráficos | Apresentar ao usuário gráficos intraday, semanais, mensais, semestrais e anuais, além do histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
 | RF46 | UC-26: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema |
 
 ## Explicação do porquê das junções de requisitos funcionais em cada caso de uso
