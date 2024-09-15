@@ -272,7 +272,6 @@ O sistema processa a transação e confirma a ordem ao usuário.  |
 | Atores | Usuário |
 | Pré-condição | Ter uma conta cadastrada no sistema |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O sistema autentica o usuário e acessa o escreve no histórico de logins.<br> 2 - O sistema exibe a data e hora do último login na seção de perfil chamada "Logins".<br> 3 - O usuário seleciona a opção "Logins". <br> 4 - O sitema exibe todos os logins realizados até o momento.<br>
-5 - O usuário visualiza a informação da data e hora do último acesso. |
+| Fluxo Principal | 1 - O sistema autentica o usuário e acessa o escreve no histórico de logins.<br> 2 - O sistema exibe a data e hora do último login na seção de perfil chamada "Logins".<br> 3 - O usuário seleciona a opção "Logins". <br> 4 - O sitema exibe todos os logins realizados até o momento.<br> 5 - O usuário visualiza a informação da data e hora do último acesso. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
