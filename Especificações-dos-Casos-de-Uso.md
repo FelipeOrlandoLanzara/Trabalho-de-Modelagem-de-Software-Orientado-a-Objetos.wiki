@@ -95,7 +95,7 @@
 | Pós-condição | - |
 | Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe todas as ordens de compra. <br> |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção | |
 
 ### UC-10: Envio de ordem de venda (OV)
 | Identificação | UC-10: Envio de ordem de venda (OV) |
@@ -105,7 +105,7 @@
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
 | Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O usuário confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
-| Fluxo Alternativo |  |
+| Fluxo Alternativo | 2a - Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
 | Fluxo de Exceção | |
 
 ### UC-11: Edição de ordem de venda (OV)
@@ -160,7 +160,7 @@
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
 | Fluxo Principal |  1- O usuário acessa a opção de agrupamento de ações. <br> 2 - O sistema exibe a lista de ações do usuário. <br> 3 - O usuário seleciona as ações que deseja agrupar, e em seguida escolhe se quer adicionar um novo grupo ou a um grupo existente as ações. <br>4 - O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
-| Fluxo Alternativo |  |
+| Fluxo Alternativo | 3a. Se o usuário deseja adicionar ações a um grupo existente, o sistema exibe a lista de grupos existentes para que o usuário selecione o grupo desejado. |
 | Fluxo de Exceção |  3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
 
 ### UC-16: Compra e Venda de ação fracionada/lote
