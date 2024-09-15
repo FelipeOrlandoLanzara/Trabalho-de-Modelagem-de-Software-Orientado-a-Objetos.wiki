@@ -259,7 +259,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Apresentação de todos os gráficos |
-| Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações.<br> 3 -  usuário seleciona uma ação para visualizar . <br> 4 - sistema apresenta gráficos intraday, históricos, e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos.<br> 5 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
+| Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações. <br> 3 - O usuário seleciona uma ação para visualizar. <br> 4 - O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 5 - O sistema apresenta históricos e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos. <br> 6 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |  |
 
