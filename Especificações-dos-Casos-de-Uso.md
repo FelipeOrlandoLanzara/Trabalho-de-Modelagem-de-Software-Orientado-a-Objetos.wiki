@@ -238,7 +238,7 @@
 | Pré-condição | Estar logado no sistema e ter configurado o sistema |
 | Pós-condição | Receber e-mail ou SMS |
 | Fluxo Principal | 1 - O usuário acessa a opção "Configuração de Alertas".<br>2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
-| Fluxo Alternativo |  |
+| Fluxo Alternativo | 3a - O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
 | Fluxo de Exceção |  |
 
 ### UC-23: Guia para iniciantes
@@ -260,7 +260,7 @@
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Apresentação de todos os gráficos |
 | Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações. <br> 3 - O usuário seleciona uma ação para visualizar. <br> 4 - O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 5 - O sistema apresenta históricos e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos. <br> 6 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
-| Fluxo Alternativo |  |
+| Fluxo Alternativo | 5a - Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa |
 | Fluxo de Exceção |  |
 
 ### UC-25: Exibição de data e hora
