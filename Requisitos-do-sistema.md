@@ -46,3 +46,7 @@
 | RF44 | Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo |
 | RF45 | Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas |
 | RF46 | Exibir Data/hora do último login |
+
+| Requisitos Deletados  | Motivos |
+| ------------- | ------------- |
+| Desenvolver "sugestões" de compra e venda personalizada | Essa sugestão personalizada pode ser enquadrada como uma manipulação do preço das ações, pois sugere que o usuário realize a compra/venda de X quantidades dessa ação (pois é o número que ele usualmente efetua a ação). Além de que, é mais fácil para o usuário que ele mesmo escolha a quantidade X de ações que deseja comprar/vender |
