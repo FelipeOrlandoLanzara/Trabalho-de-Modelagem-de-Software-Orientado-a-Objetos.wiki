@@ -170,7 +170,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição |  |
-| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br>4 -O sistema valida o tipo de compra e as condições do mercado.<br> 5 - O sistema realiza a compra/ venda e notifica o usuário sobre o tipo da transação. <br> 6 - O sistema atualiza a carteira de ações do usuário com a nova compra.<br> 6 - O sistema da a possibilidade de edição de compra ou venda fracionada. |
+| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado.<br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
 | Fluxo de Exceção | |
 
