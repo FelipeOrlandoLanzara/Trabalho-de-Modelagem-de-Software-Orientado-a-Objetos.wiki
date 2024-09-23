@@ -72,7 +72,7 @@
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
 | Fluxo Principal | 1 - O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2 - O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4 - O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
-| Fluxo Alternativo |   |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção | 2a -  O sistema informa que não houve êxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
 
 ### UC-08: Edição da ordem de compra (OC)
@@ -83,7 +83,7 @@
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
 | Fluxo Principal | 1 - O usuário acessa a página com suas ordens de compra (OC) no sistema.<br>2 - O sistema exibe as ordens de compra (OC) do usuário. <br> 3 - O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de compra, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de compra (OC) e confirma a modificação ao usuário.<br>   |
-| Fluxo Alternativo | |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção |5a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
@@ -94,8 +94,8 @@
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
 | Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe todas as ordens de compra. <br> |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção | |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-10: Envio de ordem de venda (OV)
 | Identificação | UC-10: Envio de ordem de venda (OV) |
@@ -106,7 +106,7 @@
 | Pós-condição | Receber uma ordem de venda (OV). |
 | Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O usuário confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
 | Fluxo Alternativo | 2a - Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
-| Fluxo de Exceção | |
+| Fluxo de Exceção | - |
 
 ### UC-11: Edição de ordem de venda (OV)
 | Identificação | UC-11: Edição de ordem de venda (OV) |
@@ -116,7 +116,7 @@
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
 | Fluxo Principal | 1 - O usuário acessa a página com suas ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
-| Fluxo Alternativo |  |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção |  5a - O usuário cancela a alteração realizada na ordem de venda e o sistema não salva as alterações. |
 
 ### UC-12: Consulta do histórico de ordem de venda (OV)
@@ -127,8 +127,8 @@
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV) |
 | Pós-condição | - |
 | Fluxo Principal | 1 - O usuário acessa a opção "Histórico de Ordens de Venda".<br> 2 - O sistema exibe a lista de todas as ordens de venda (OV) realizadas pelo usuário. <br>3 - O usuário seleciona uma ordem de venda (OV) específica para ver detalhes. <br> 4 - O sistema exibe os detalhes da ordem, incluindo status (aprovada, pendente, cancelada). <br>5 - O usuário pode filtrar as ordens por ação, data ou status. <br> 6 - O sistema aplica os filtros e exibe o histórico filtrado.  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-13: Visualização da carteira de ações
 | Identificação | UC-13: Visualização da carteira de ações |
@@ -138,8 +138,8 @@
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
 | Fluxo Principal | 1 - O usuário acessa a opção "Minha Carteira de Ações". <br> 2 - O sistema exibe todas as ações atualmente compradas pelo usuário na sua carteira. <br>3 - O usuário visualiza os detalhes de cada ação, como quantidade, valor atual, e variação. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira
 | Identificação | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira |
@@ -149,8 +149,8 @@
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
 | Fluxo Principal | 1 - O usuário acessa sua carteira de ações.<br> 2 - O sistema exibe as ações disponíveis na carteira. <br> 3 - O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou venda (OV). <br> 4 - O sistema exibe as opções para realizar uma ordem de compra ou venda. <br> 5 - O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC 010 dependendo do selecionado |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-15: Agrupamento e criação de grupos de ações
 | Identificação | UC-15: Agrupamento e criação de grupos de ações |
@@ -169,10 +169,10 @@
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
-| Pós-condição |  |
+| Pós-condição | Receber a ação em sua carteira |
 | Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
-| Fluxo de Exceção | |
+| Fluxo de Exceção | - |
 
 ### UC-17: Venda de ação fracionada/lote
 | Identificação | UC-16: Compra e Venda de ação fracionada/lote |
@@ -180,10 +180,10 @@
 | Função | Possibilitar o usuário de vendar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
-| Pós-condição |  |
+| Pós-condição | Subtração da ação na carteira |
 | Fluxo Principal | 1 - O usuário acessa a opção de venda de ações. <br> 2 - O sistema exibe as opções de venda fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da venda por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova venda. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
-| Fluxo de Exceção | |
+| Fluxo de Exceção | - |
 
 
 ### UC-17: Histórico do extrato de ações
@@ -194,8 +194,8 @@
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
 | Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br>2 - O sistema consulta as cotações na base de dados.<br>3 - O sistema exibe o extrato ao usuário. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-18: Visualização e personalização da cotação de ações
 | Identificação | UC-18: Visualização e personalização da cotação de ações |
@@ -205,8 +205,8 @@
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
 | Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br> 2 - O sistema exibe as cotações das ações na carteira do usuário. <br> 3 - O usuário seleciona as preferências de personalização.<br> 4 - O sistema aplica as personalizações e atualiza a exibição das cotações conforme a personalização escolhida. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-19: Negociação de ações de maneira rápida
 | Identificação | UC-19: Negociação de ações de maneira rápida |
@@ -216,8 +216,8 @@
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
 | Fluxo Principal |  1 - O usuário acessa a sua carteira de ações. <br> 2 - O sistema exibe as ações disponíveis com a opção de "Negócio Rápido".<br> 3 -  O sistema exibe as opções para compra ou venda rápida (UC14). <br> 4 - O usuário confirma a ordem de compra ou venda. <br> 5 - O sistema processa a transação e confirma a ordem ao usuário. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-20: Exibição de maiores baixas e altas do mercado
 | Identificação | UC-20: Exibição de maiores baixas e altas do mercado |
@@ -227,8 +227,8 @@
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
 | Fluxo Principal | 1 - O usuário acessa a opção "Maiores Altas e Baixas do Mercado". <br>  2 - O sistema exibe uma lista das ações em maior alta e maior baixa para o usuário. <br> 3 - O usuário visualiza as informações das ações (variação percentual e valor atual). <br> 3 - O sistema oferece a ação de "Negócio Rápido" para compra ou venda ao lado de cada ação listada. <br> 4 - O usuário acessa a opção de "Negócio Rápido" e realiza o caso de uso UC014.
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-21: Sugestões de compra e venda personalizada
 | Identificação | UC-21: Sugestões de compra e venda personalizada |
@@ -250,7 +250,7 @@
 | Pós-condição | Receber e-mail ou SMS |
 | Fluxo Principal | 1 - O usuário acessa a opção "Configuração de Alertas".<br>2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
 | Fluxo Alternativo | 3a - O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção | - |
 
 ### UC-23: Guia para iniciantes
 | Identificação | UC-23: Guia para iniciantes |
@@ -260,8 +260,8 @@
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
 | Fluxo Principal | 1 - O usuário acessa a opção "Guia para Iniciantes".<br> 2 - O sistema apresenta uma introdução sobre o uso do aplicativo. <br>3 - O aplicativo mostra um guia mostrando e explicando as funcionalidades do aplicativo. <br> 4 - O sistema conclui o guia com informações de suporte e recursos adicionais para o usuário. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 ### UC-24: Apresentação de gráficos
 | Identificação | UC-24: Apresentação de gráficos |
@@ -272,7 +272,7 @@
 | Pós-condição | Apresentação de todos os gráficos |
 | Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações. <br> 3 - O usuário seleciona uma ação para visualizar. <br> 4 - O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 5 - O sistema apresenta históricos e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos. <br> 6 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
 | Fluxo Alternativo | 5a - Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa |
-| Fluxo de Exceção |  |
+| Fluxo de Exceção | - |
 
 ### UC-25: Exibição de data e hora
 | Identificação | UC-25: Exibição de data e hora |
@@ -282,5 +282,5 @@
 | Pré-condição | Ter uma conta cadastrada no sistema |
 | Pós-condição | - |
 | Fluxo Principal | 1 - O sistema autentica o usuário e acessa o escreve no histórico de logins.<br> 2 - O sistema exibe a data e hora do último login na seção de perfil chamada "Logins".<br> 3 - O usuário seleciona a opção "Logins". <br> 4 - O sitema exibe todos os logins realizados até o momento.<br> 5 - O usuário visualiza a informação da data e hora do último acesso. |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
