@@ -38,14 +38,13 @@
 | RF36 | Incluir botão de "negócio rápido" para ações em carteira |
 | RF37 | Exibir maiores altas e maiores baixas |
 | RF38 | Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa |
-| RF39 | Desenvolver "sugestões" de compra e venda personalizada |
-| RF40 | Configurar Alertas de cotação por e-mail ou SMS |
-| RF41 | Criar "guia do iniciante" para novos usuários |
-| RF42 | Simular opção de negócios (compra/venda) |
-| RF43 | Apresentar gráfico intraday e histórico da ação |
-| RF44 | Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo |
-| RF45 | Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas |
-| RF46 | Exibir Data/hora do último login |
+| RF39 | Configurar Alertas de cotação por e-mail ou SMS |
+| RF40 | Criar "guia do iniciante" para novos usuários |
+| RF41 | Simular opção de negócios (compra/venda) |
+| RF42 | Apresentar gráfico intraday e histórico da ação |
+| RF43 | Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo |
+| RF44 | Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas |
+| RF45 | Exibir Data/hora do último login |
 
 | Requisitos Deletados  | Motivos |
 | ------------- | ------------- |
