@@ -163,14 +163,25 @@
 | Fluxo Alternativo | 3a. Se o usuário deseja adicionar ações a um grupo existente, o sistema exibe a lista de grupos existentes para que o usuário selecione o grupo desejado. |
 | Fluxo de Exceção |  3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
 
-### UC-16: Compra e Venda de ação fracionada/lote
-| Identificação | UC-16: Compra e Venda de ação fracionada/lote |
+### UC-16: Compra de ação fracionada/lote
+| Identificação | UC-16: Compra de ação fracionada/lote |
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição |  |
-| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado.<br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
+| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
+| Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
+| Fluxo de Exceção | |
+
+### UC-17: Venda de ação fracionada/lote
+| Identificação | UC-16: Compra e Venda de ação fracionada/lote |
+| -- | -- |
+| Função | Possibilitar o usuário de vendar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
+| Atores | Usuário |
+| Pré-condição | Estar logado no sistema |
+| Pós-condição |  |
+| Fluxo Principal | 1 - O usuário acessa a opção de venda de ações. <br> 2 - O sistema exibe as opções de venda fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da venda por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova venda. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
 | Fluxo de Exceção | |
 
