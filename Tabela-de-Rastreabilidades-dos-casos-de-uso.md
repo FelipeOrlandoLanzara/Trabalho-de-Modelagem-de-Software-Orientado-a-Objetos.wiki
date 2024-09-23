@@ -31,7 +31,7 @@
 | Caso(s) de Uso  | Explicação |
 | ------------- | ------------- |
 | UC-01: Cadastro | - |
-| UC-02: Login | No login (RF02), errar a senha várias vezes pode bloquear a conta (RF03), gerando um fluxo de exceção. O RF45 também prevê que, ao bloquear a conta, um e-mail seja enviado ao usuário, configurando-se como outro fluxo de exceção. |
+| UC-02: Login | No login (RF02), errar a senha várias vezes pode bloquear a conta (RF03), gerando um fluxo de exceção. O RF44 também prevê que, ao bloquear a conta, um e-mail seja enviado ao usuário, configurando-se como outro fluxo de exceção. |
 | UC-03: Liberação de cadastro | - |
 | UC-04: Recuperação de senha | - |
 | UC-05: Alteração de senha | - |
@@ -53,5 +53,5 @@
 | UC-21: Exibição de maiores baixas e altas do mercado | Ambos os requisitos (RF37 e RF38) falam sobre as maiores altas e baixas de ações do mercado, sendo o RF37 a exibição dessas e o RF38 uma adição ao permitir que o usuário realize uma compra ou venda de maneira rápida a partir de um botão |
 | UC-22: Configuração de alertas de cotação | - |
 | UC-23: Guia para iniciantes | Os dois requisitos (RF41 e RF42) tem o mesmo intuito, que seria ajudar um suposto novo usuário a usar o sistema por um todo, por tanto, um complementa o outro |
-| UC-24: Apresentação de gráficos | Ambos os requisitos (RF44 e RF45) abordam sobre a apresentação de gráficos e informações sobre as ações no final do dia, desta forma, um complementa o outro |
+| UC-24: Apresentação de gráficos | Ambos os requisitos (RF43 e RF44) abordam sobre a apresentação de gráficos e informações sobre as ações no final do dia, desta forma, um complementa o outro |
 | UC-25: Exibição de data e hora | - |
