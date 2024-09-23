@@ -230,19 +230,8 @@
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
-### UC-22: Sugestões de compra e venda personalizada
-| Identificação | UC-22: Sugestões de compra e venda personalizada |
-| -- | -- |
-| Função | Ajudar um possível cliente inexperiente a comprar e vender ações, oferecendo sugestões personalizadas para tal |
-| Atores | Usuário |
-| Pré-condição | Estar logado no sistema |
-| Pós-condição | Página contendo todas as sugestões dadas pelo sistema |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Exceção |  |
-
-### UC-23: Configuração de alertas de cotação
-| Identificação | UC-23: Configuração de alertas de cotação |
+### UC-22: Configuração de alertas de cotação
+| Identificação | UC-22: Configuração de alertas de cotação |
 | -- | -- |
 | Função | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
 | Atores | Usuário |
@@ -252,8 +241,8 @@
 | Fluxo Alternativo | 3a - O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
 | Fluxo de Exceção | - |
 
-### UC-24: Guia para iniciantes
-| Identificação | UC-24: Guia para iniciantes |
+### UC-23: Guia para iniciantes
+| Identificação | UC-23: Guia para iniciantes |
 | -- | -- |
 | Função | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
 | Atores | Usuário |
@@ -263,8 +252,8 @@
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
-### UC-25: Apresentação de gráficos
-| Identificação | UC-25: Apresentação de gráficos |
+### UC-24: Apresentação de gráficos
+| Identificação | UC-24: Apresentação de gráficos |
 | -- | -- |
 | Função | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação |
 | Atores | Usuário |
@@ -274,8 +263,8 @@
 | Fluxo Alternativo | 5a - Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa |
 | Fluxo de Exceção | - |
 
-### UC-26: Exibição de data e hora
-| Identificação | UC-26: Exibição de data e hora |
+### UC-25: Exibição de data e hora
+| Identificação | UC-25: Exibição de data e hora |
 | -- | -- |
 | Função | Exibir ao usuário a data e horário de seu último login dentro do sistema |
 | Atores | Usuário |
