@@ -51,8 +51,7 @@
 | UC-19: Visualização e personalização da cotação de ações | Os dois requisitos (RF34 e RF35) abordam as cotações das ações na carteira, sendo o RF35 apenas uma adição ao RF34, pois permite a personalização dessas cotações para melhor visualização |
 | UC-20: Negociação de ações de maneira rápida | - |
 | UC-21: Exibição de maiores baixas e altas do mercado | Ambos os requisitos (RF37 e RF38) falam sobre as maiores altas e baixas de ações do mercado, sendo o RF37 a exibição dessas e o RF38 uma adição ao permitir que o usuário realize uma compra ou venda de maneira rápida a partir de um botão |
-| UC-22: Sugestões de compra e venda personalizada | - |
-| UC-23: Configuração de alertas de cotação | - |
-| UC-24: Guia para iniciantes | Os dois requisitos (RF41 e RF42) tem o mesmo intuito, que seria ajudar um suposto novo usuário a usar o sistema por um todo, por tanto, um complementa o outro |
-| UC-25: Apresentação de gráficos | Ambos os requisitos (RF44 e RF45) abordam sobre a apresentação de gráficos e informações sobre as ações no final do dia, desta forma, um complementa o outro |
-| UC-26: Exibição de data e hora | - |
+| UC-22: Configuração de alertas de cotação | - |
+| UC-23: Guia para iniciantes | Os dois requisitos (RF41 e RF42) tem o mesmo intuito, que seria ajudar um suposto novo usuário a usar o sistema por um todo, por tanto, um complementa o outro |
+| UC-24: Apresentação de gráficos | Ambos os requisitos (RF44 e RF45) abordam sobre a apresentação de gráficos e informações sobre as ações no final do dia, desta forma, um complementa o outro |
+| UC-25: Exibição de data e hora | - |
