@@ -2,7 +2,7 @@
 | Requisito(s)  | Caso(s) de Uso | Explicação do(s) Caso(s) de Uso |
 | ------------- | ------------- | ------------- |
 | RF01 | UC-01: Cadastro | Criar um cadastro do cliente na loja |
-| RF02, RF03 e RF45 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema |
+| RF02, RF03 e RF44 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema |
 | RF04 | UC-03: Liberação de cadastro | Validação e liberação do cadastro do usuário, após checagem de documentação |
 | RF05 | UC-04: Recuperação de senha | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail |
 | RF06 | UC-05: Alteração de senha | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
