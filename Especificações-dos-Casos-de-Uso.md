@@ -71,7 +71,7 @@
 | Atores | Usuário, Sistema e B3 |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
+| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. <br> 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
 | Fluxo Alternativo | 2a- Se o usuário optar por comprar ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal. |
 | Fluxo de Exceção | 2b- O sistema informa que não houve êxito realizando a operação por saldo indevido. <br> 2c- Retorna ao UC-07 |
 
@@ -104,7 +104,7 @@
 | Atores | Usuário, Sistema e B3 |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br>   |
+| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. <br> 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
 | Fluxo Alternativo | 2a- Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
 | Fluxo de Exceção | 2b- O sistema verifica que que o usuário não possui a quantidade de ações em carteira pela qual deseja vender e envia uma mensagem de erro: "Você não possui essa quantidade de ações para vender!". |
 
@@ -215,7 +215,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal | 1- O usuário acessa a sua carteira de ações. <br> 2 - O sistema exibe as ações disponíveis com a opção de "Negócio Rápido".<br> 3 -  O sistema exibe as opções para compra ou venda rápida (UC14). <br> 4 - O usuário confirma a ordem de compra ou venda. <br> 5 - O sistema processa a transação e confirma a ordem ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a sua carteira de ações. <br> 2- O sistema exibe todas as ações que o usuário possui em sua carteira. <br> 3- O usuário clica na ação que deseja vender ou comprar. <br> 4- O sistema abre a página da ação e oferece um botão de "negócio rápido". <br> 5- O usuário clica no botão de "negócio rápido". <br> 6- O sistema dá a opção ao usuário de vender a ação ou comprar mais daquela ação. <br> 7- O usuário seleciona compra ou venda daquela ação. <br> 8- O sistema verifica a decisão do usuário e executa o fluxo UC07 caso ele queira comprar a ação ou executa o fluxo UC10 caso queira vender a ação. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -226,7 +226,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal | 1 - O usuário acessa a opção "Maiores Altas e Baixas do Mercado". <br>  2 - O sistema exibe uma lista das ações em maior alta e maior baixa para o usuário. <br> 3 - O usuário visualiza as informações das ações (variação percentual e valor atual). <br> 3 - O sistema oferece a ação de "Negócio Rápido" para compra ou venda ao lado de cada ação listada. <br> 4 - O usuário acessa a opção de "Negócio Rápido" e realiza o caso de uso UC014.
+| Fluxo Principal | 1- O usuário acessa a aba de ações e depois a opção "Maiores Altas e Baixas do Mercado". <br> 2- O sistema exibe uma lista das ações em maior alta e maior baixa para o usuário. <br> 3- O usuário visualiza as informações das ações (variação percentual e valor atual). <br> 4- O sistema oferece a opção de "negócio rápido" para compra ou venda ao lado de cada ação listada. <br> 5- O usuário acessa a opção de "negócio rápido" e realiza o fluxo UC20.
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
