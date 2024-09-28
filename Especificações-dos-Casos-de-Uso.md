@@ -38,9 +38,9 @@
 | Atores | Usuário |
 | Pré-condição | O usuário necessita ter um cadastro e o e-mail cadastrado no sistema. |
 | Pós-condição | O usuário consegue redefinir a senha. |
-| Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha.<br> 2- O sistema redireciona o usuário a uma página que pede ao mesmo digitar o e-mail cadastrado no sistema e envia um link (com a duração de 24 horas) para o e-mail do usuário.<br> 3- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha.<br> 4- O usuário insere uma nova senha, a partir das necessidades que a mesma precisa ter escrito na paǵina.<br> 5- O sistema salva a nova senha do usuário. |
-| Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "e-mail inserido não encontrado". |
-| Fluxo de Exceção | 3a- O link enviado expirou, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
+| Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha. <br> 2- O sistema redireciona o usuário a uma página e pede para que ele digite o e-mail cadastrado no sistema. <br> 3- O usuário digita o e-mail cadastrado no sistema. <br> 4- O sistema envia um link (com a duração de 24 horas) para o e-mail do usuário. <br> 5- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha. <br> 6- O usuário digita uma nova senha e depois reconfirma ela. <br> 7- O sistema salva a nova senha do usuário. |
+| Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "E-mail inserido não encontrado". |
+| Fluxo de Exceção | 3a- O link enviado expira, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
 
 ### UC-05: Alteração de senha
 | Identificação | UC-05: Alteração de senha |
