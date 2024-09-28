@@ -133,11 +133,11 @@
 ### UC-13: Visualização da carteira de ações
 | Identificação | UC-13: Visualização da carteira de ações |
 | -- | -- |
-| Função | Permitir que o usuário visualize todas as suas ações já compradas em sua carteira de ações |
+| Função | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações |
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O usuário acessa a opção "Minha Carteira de Ações". <br> 2 - O sistema exibe todas as ações atualmente compradas pelo usuário na sua carteira. <br>3 - O usuário visualiza os detalhes de cada ação, como quantidade, valor atual, e variação. |
+| Fluxo Principal | 1- O usuário acessa a opção "Minha Carteira de Ações". <br> 2- O sistema exibe todas as ações atualmente compradas pelo usuário na sua carteira. <br> 3- O usuário visualiza os detalhes de cada ação como quantidade, posição, preço atual, preço médio e rentabilidade. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -148,7 +148,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
-| Fluxo Principal | 1 - O usuário acessa sua carteira de ações.<br> 2 - O sistema exibe as ações disponíveis na carteira. <br> 3 - O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou venda (OV). <br> 4 - O sistema exibe as opções para realizar uma ordem de compra ou venda. <br> 5 - O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC 010 dependendo do selecionado |
+| Fluxo Principal | 1- O usuário acessa sua carteira de ações. <br> 2- O sistema exibe todas as ações atualmente compradas pelo usuário. <br> 3- O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou ordem de venda (OV). <br> 4- O sistema exibe as opções para realizar uma ordem de compra (OC) ou ordem de venda (OV). <br> 5- O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC10 dependendo do que for selecionado. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
