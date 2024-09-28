@@ -60,7 +60,7 @@
 | Atores | Usuário e validador |
 | Pré-condição | O usuário deve estar logado no sistema. |
 | Pós-condição | Dados de cadastro atualizados. |
-| Fluxo Principal | 1- O usuário acessa a página de login e realiza o login. <br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados. <br> 4- O usuário preenche seus dados atualizados. <br> 5- O validador verifica os dados preenchidos e valida as novas informações. <br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
+| Fluxo Principal | 1- O usuário acessa a página de login e realiza o login. <br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados. <br> 4- O usuário preenche os dados que pretende atualizar. <br> 5- O validador verifica os dados preenchidos e valida as novas informações. <br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
 | Fluxo Alternativo | 5a- O validador verifica que as informações modificadas não condizem com o usuário e informa uma mensagem de erro. |
 | Fluxo de Exceção | - |
 
@@ -68,10 +68,10 @@
 | Identificação | UC-07: Envio de ordem de compra (OC) |
 | -- | -- |
 | Função | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
-| Atores |  Usuário |
+| Atores | Usuário, Sistema e B3 |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
+| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
 | Fluxo Alternativo | 2a- Se o usuário optar por comprar ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal. |
 | Fluxo de Exceção | 2b- O sistema informa que não houve êxito realizando a operação por saldo indevido. <br> 2c- Retorna ao UC-07 |
 
@@ -101,10 +101,10 @@
 | Identificação | UC-10: Envio de ordem de venda (OV) |
 | -- | -- |
 | Função | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
-| Atores | Usuário |
+| Atores | Usuário, Sistema e B3 |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br>   |
+| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br>   |
 | Fluxo Alternativo | 2a- Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
 | Fluxo de Exceção | 2b- O sistema verifica que que o usuário não possui a quantidade de ações em carteira pela qual deseja vender e envia uma mensagem de erro: "Você não possui essa quantidade de ações para vender!". |
 
@@ -193,7 +193,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
-| Fluxo Principal | 1- O usuário acessa a opção "Visualização de Cotações". <br> 2 - O sistema consulta as cotações na base de dados.<br>3 - O sistema exibe o extrato ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a opção "Extrato de ações". <br> 2- O sistema exibe todos os extrato de ações, com todas as compras e vendas já realizadas desde a criação da conta. <br> 3- O usuário seleciona o período pelo qual deseja ver seu extrato de ações (1 semana, 1 mês, 6 meses e 1 ano atrás) <br> 4- O sistema exibe o extrato de ações de acordo com o período selecionado pelo usuário. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -204,7 +204,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br> 2 - O sistema exibe as cotações das ações na carteira do usuário. <br> 3 - O usuário seleciona as preferências de personalização.<br> 4 - O sistema aplica as personalizações e atualiza a exibição das cotações conforme a personalização escolhida. |
+| Fluxo Principal | 1- O usuário acessa a sua carteira de ações e depois acessa a opção "Visualização de Cotações". <br> 2- O sistema exibe as cotações das ações na carteira do usuário. <br> 3- O usuário seleciona a maneira pela qual deseja ver essas cotações (ordem crescente, decrescente, maior ou menor valorização). <br> 4- O sistema aplica a personalização escolhida pelo usuário e atualiza a exibição das cotações. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
