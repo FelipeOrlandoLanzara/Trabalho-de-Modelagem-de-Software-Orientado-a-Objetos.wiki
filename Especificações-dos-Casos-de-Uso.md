@@ -237,8 +237,8 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter configurado o sistema |
 | Pós-condição | Receber e-mail ou SMS |
-| Fluxo Principal | 1- O usuário acessa a opção "Configuração de Alertas". <br> 2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
-| Fluxo Alternativo | 3a - O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
+| Fluxo Principal | 1- O usuário acessa a aba de configurações e depois clica na opção "Configuração de Alertas". <br> 2- O sistema exibe as opções de alertas disponíveis. <br> 3- O usuário seleciona as ações e configura os alertas desejados. <br> 4- O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário. <br> 5- O sistema envia um e-mail ou SMS para o usuário quando seus alertas forem acionados. |
+| Fluxo Alternativo | 3a- O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
 | Fluxo de Exceção | - |
 
 ### UC-23: Guia para iniciantes
@@ -248,7 +248,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O usuário acessa a opção "Guia para Iniciantes".<br> 2 - O sistema apresenta uma introdução sobre o uso do aplicativo. <br>3 - O aplicativo mostra um guia mostrando e explicando as funcionalidades do aplicativo. <br> 4 - O sistema conclui o guia com informações de suporte e recursos adicionais para o usuário. |
+| Fluxo Principal | 1- O usuário acessa a opção "Guia para Iniciantes". <br> 2- O sistema apresenta uma introdução sobre o uso do aplicativo, informando e ensinando sobre cada funcionalidade do sistema. <br> 3- O sistema também ensina ao usuário como funciona para comprar e vender uma ação. <br> 4- O sistema conclui o guia com informações de suporte e recursos adicionais para o usuário. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
