@@ -170,8 +170,8 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber a ação em sua carteira |
-| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3 - O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
-| Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
+| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3- O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a compra. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de compra (OC). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova compra, quando comprada. |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 ### UC-17: Venda de ação fracionada/lote
@@ -181,8 +181,8 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Subtração da ação na carteira |
-| Fluxo Principal | 1 - O usuário acessa a opção de venda de ações. <br> 2 - O sistema exibe as opções de venda fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da venda por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova venda. <br> |
-| Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
+| Fluxo Principal | 1- O usuário acessa a opção de venda de ações. <br> 2- O sistema exibe todas as suas ações que podem ser vendidas. <br> 3- O usuário seleciona a ação que deseja vender de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a venda ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a venda. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de venda (OV). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova venda, quando vendida. |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 
@@ -193,7 +193,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
-| Fluxo Principal | 1 - O usuário acessa a opção "Visualização de Cotações".<br>2 - O sistema consulta as cotações na base de dados.<br>3 - O sistema exibe o extrato ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a opção "Visualização de Cotações". <br> 2 - O sistema consulta as cotações na base de dados.<br>3 - O sistema exibe o extrato ao usuário. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
