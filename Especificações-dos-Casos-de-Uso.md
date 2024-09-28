@@ -159,9 +159,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
-| Fluxo Principal |  1- O usuário acessa a opção de agrupamento de ações. <br> 2 - O sistema exibe a lista de ações do usuário. <br> 3 - O usuário seleciona as ações que deseja agrupar, e em seguida escolhe se quer adicionar um novo grupo ou a um grupo existente as ações. <br>4 - O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
-| Fluxo Alternativo | 3a. Se o usuário deseja adicionar ações a um grupo existente, o sistema exibe a lista de grupos existentes para que o usuário selecione o grupo desejado. |
-| Fluxo de Exceção | 3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
+| Fluxo Principal | 1- O usuário acessa a opção de agrupamento de ações. <br> 2- O sistema exibe a lista de ações do usuário. <br> 3- O usuário seleciona as ações que deseja agrupar e em seguida escolhe se quer adiciona-las a um novo grupo ou a um grupo já existente de ações. <br> 4- O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
+| Fluxo Alternativo | 3a. Se o usuário deseja adicionar ações a um grupo existente, o sistema exibe a lista de grupos existentes para que o usuário selecione o grupo desejado. <br> 3b - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema. |
+| Fluxo de Exceção | - |
 
 ### UC-16: Compra de ação fracionada/lote
 | Identificação | UC-16: Compra de ação fracionada/lote |
@@ -170,7 +170,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber a ação em sua carteira |
-| Fluxo Principal | 1 - O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
+| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
 | Fluxo de Exceção | - |
 
