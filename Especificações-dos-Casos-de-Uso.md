@@ -6,8 +6,8 @@
 | Pré-condição | Estar na página de login |
 | Pós-condição | E-mail de confirmação enviado ao cliente |
 | Fluxo Principal | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente preenche o formulário com os dados solicitados e confirma o cadastro.<br>4- O sistema recebe os dados de cadastro, exibe mensagem de confirmação e redireciona o cliente para a página de login. |
-| Fluxo Alternativo | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente, ao invés de preencher o formulário, seleciona a opção de cadastrar-se com um serviço de terceiros (Google ou Apple). <br> 4- O sistema recebe os dados de cadastro do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial (já logado). |
-| Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro.<br>5- Retorna ao passo 2 do fluxo principal. |
+| Fluxo Alternativo | 1- O cliente seleciona a opção "Crie sua conta" na página de login. <br> 2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha. <br> 3- O cliente, ao invés de preencher o formulário, seleciona a opção de cadastrar-se com um serviço de terceiros (Google ou Apple). <br> 4- O sistema recebe os dados de cadastro do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial (já logado). |
+| Fluxo de Exceção | A partir do passo 3 do fluxo principal: <br> 4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro. <br> 5- Retorna ao passo 2 do fluxo principal. |
 
 ### UC-02: Login
 | Identificação | UC-02: Login |
@@ -18,7 +18,7 @@
 | Pós-condição | O usuário acessa o sistema |
 | Fluxo Principal | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O usuário preenche seus dados cadastrados anteriormente.<br> 3- O sistema valida as credenciais preenchidas e autentica o usuário se estiverem conforme as informações cadastradas.<br> 4- O sistema redireciona o usuário para a página inicial. |
 | Fluxo Alternativo | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha. <br> 3- O cliente, ao invés de preencher o formulário, seleciona a opção de logar-se com um serviço de terceiros (Google ou Apple). <br> 4- O sistema recebe os dados de login do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial. |
-| Fluxo de Exceção | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado 3b- Ao exceder o número de tentativas (3 tentativas), o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente.<br> 3c- O sistema envia um alerta por SMS ou e-mail quando o acesso for bloqueado. |
+| Fluxo de Exceção | 3a- Se as credenciais preenchidas pelo usuário, não estiverem de acordo com as cadastradas, o sistema exibe uma mensagem de erro dizendo usuário não encontrado 3b- Ao exceder o número de tentativas (3 tentativas), o sistema bloqueia a tentativa de acesso do usuário, sendo necessário entrar em contato com o suporte para liberar o acesso novamente. <br> 3c- O sistema envia um alerta por SMS ou e-mail quando o acesso for bloqueado. |
 
 ### UC-03: Liberação de cadastro
 | Identificação | UC-03: Liberação de cadastro |
@@ -27,7 +27,7 @@
 | Atores | Usuário e validador |
 | Pré-condição | Após o usuário ter preenchido todos os dados pessoais e ter clicado na opção de cadastrar o sistema enviará um e-mail (a partir do preenchido pelo usuário) informando a necessidade de enviar a foto de um documento pessoal para a validação de seu cadastro. |
 | Pós-condição | Cadastro liberado e possibilidade de acesso ao sistema. |
-| Fluxo Principal | 1- O usuário envia a documentação.<br> 2- O validador revisa os documentos enviados e aprova o cadastro.<br> 3- O sistema notifica no e-mail do usuário que seu cadastro foi liberado.|
+| Fluxo Principal | 1- O usuário envia a documentação. <br> 2- O validador revisa os documentos enviados e aprova o cadastro. <br> 3- O sistema notifica no e-mail do usuário que seu cadastro foi liberado.|
 | Fluxo Alternativo | 2a- O validador verifica que os documentos estão incompletos e o sistema notifica ao usuário a necessidade de reenvio dos documentos. |
 | Fluxo de Exceção | 2b- O validador perceber que os documentos não batem com as informações preenchidas pelo usuário, o sistema rejeita e informa ao e-mail do usuário o motivo da rejeição do cadastro. |
 
@@ -82,9 +82,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1 - O usuário acessa a página com suas ordens de compra (OC) no sistema.<br>2 - O sistema exibe as ordens de compra (OC) do usuário. <br> 3 - O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de compra, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de compra (OC) e confirma a modificação ao usuário.<br>   |
-| Fluxo Alternativo | - |
-| Fluxo de Exceção | 5a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
+| Fluxo Principal | 1- O usuário acessa a página onde estão as suas ordens de compra (OC). <br> 2- O sistema exibe as ordens de compra (OC) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário. |
+| Fluxo Alternativo | 5a- O usuário cancela a alteração realizada na ordem de compra (OC) e o sistema não salva as alterações. |
+| Fluxo de Exceção | - |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
 | Identificação | UC-09: Consulta do histórico de ordem de compra (OC) |
