@@ -48,8 +48,8 @@
 | Função | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
 | Atores | Usuário e suporte |
 | Pré-condição | O usuário deve ter seus dados cadastrados e verificados. |
-| Pós-condição | A senha do usuário foi alterada com sucesso pelo suporte. |
-| Fluxo Principal | 1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos.<br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome,cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema.<br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha.<br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta. |
+| Pós-condição | A senha do usuário é alterada pelo suporte. |
+| Fluxo Principal | 1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos. <br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome, cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema. <br> 3- O suporte libera o acesso do usuário e o sistema salva a sua nova senha. <br> 3- O sistema notifica o e-mail do usuário sobre a alteração em sua conta. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | 2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário. |
 
@@ -57,7 +57,7 @@
 | Identificação | UC-06: Modificação de cadastro |
 | -- | -- |
 | Função | Permitir que o usuário modifique os dados cadastrados no sistema. |
-| Atores | Usuário, validador |
+| Atores | Usuário e validador |
 | Pré-condição | O usuário deve estar logado no sistema. |
 | Pós-condição | Dados de cadastro atualizados. |
 | Fluxo Principal | 1- O usuário acessa a página de login e realiza o login. <br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados. <br> 4- O usuário preenche seus dados atualizados. <br> 5- O validador verifica os dados preenchidos e valida as novas informações. <br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
@@ -170,7 +170,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber a ação em sua carteira |
-| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2 - O sistema exibe as opções de compra fracionada ou em lote. <br> 3 - O usuário seleciona a ação desejada e o tipo de compra (fracionada/lote). <br> 4- O sistema alerta o usuário sobre a escolhe da compra por lote/fracionada <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
+| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3 - O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O sistema valida o tipo de compra e as condições do mercado. <br> 6 - O sistema realiza a compra. <br> 7 - O sistema atualiza a carteira de ações do usuário com a nova compra. <br> |
 | Fluxo Alternativo | 6a - O usuário edita as ordens de compra ou venda fracionada realizadas.|
 | Fluxo de Exceção | - |
 
