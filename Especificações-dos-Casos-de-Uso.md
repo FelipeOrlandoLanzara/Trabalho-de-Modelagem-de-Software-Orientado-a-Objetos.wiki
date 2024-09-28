@@ -82,7 +82,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1- O usuário acessa a página onde estão as suas ordens de compra (OC). <br> 2- O sistema exibe as ordens de compra (OC) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe as ordens de compra (OC) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário. |
 | Fluxo Alternativo | 5a- O usuário cancela a alteração realizada na ordem de compra (OC) e o sistema não salva as alterações. |
 | Fluxo de Exceção | - |
 
@@ -115,9 +115,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
-| Fluxo Principal | 1- O usuário acessa a página onde estão as suas ordens de venda (OV). <br> 2- O sistema exibe as ordens de venda (OV) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário.  |
-| Fluxo Alternativo | - |
-| Fluxo de Exceção | 5a - O usuário cancela a alteração realizada na ordem de venda e o sistema não salva as alterações. |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Venda". <br> 2- O sistema exibe as ordens de venda (OV) do usuário. <br> 3- O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de venda (OV) e confirma a modificação ou cancelamento ao usuário. |
+| Fluxo Alternativo | 5a- O usuário cancela a alteração realizada na ordem de venda (OV) e o sistema não salva as alterações. |
+| Fluxo de Exceção | - |
 
 ### UC-12: Consulta do histórico de ordem de venda (OV)
 | Identificação | UC-12: Consulta do histórico de ordem de venda (OV) |
@@ -126,7 +126,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV) |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O usuário acessa a opção "Histórico de Ordens de Venda".<br> 2 - O sistema exibe a lista de todas as ordens de venda (OV) realizadas pelo usuário. <br>3 - O usuário seleciona uma ordem de venda (OV) específica para ver detalhes. <br> 4 - O sistema exibe os detalhes da ordem, incluindo status (aprovada, pendente, cancelada). <br>5 - O usuário pode filtrar as ordens por ação, data ou status. <br> 6 - O sistema aplica os filtros e exibe o histórico filtrado.  |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Venda". <br> 2- O sistema exibe todas as ordens de venda (OV) do usuário e também informa o status da venda (aprovada ou reprovada). <br> 3- O sistema disponibiliza uma opção ao usuário para selecionar uma ação em específico pela qual deseja saber mais sobre. <br> 4- O usuário seleciona a ação pela qual deseja saber mais. <br> 5- O sistema exibe todas as ordens de venda (OV) dessa determinada ação junto ao seus status (aprovada ou reprovada).  |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
