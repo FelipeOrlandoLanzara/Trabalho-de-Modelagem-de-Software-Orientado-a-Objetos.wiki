@@ -237,7 +237,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter configurado o sistema |
 | Pós-condição | Receber e-mail ou SMS |
-| Fluxo Principal | 1 - O usuário acessa a opção "Configuração de Alertas".<br>2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
+| Fluxo Principal | 1- O usuário acessa a opção "Configuração de Alertas". <br> 2 - O sistema exibe as opções de alertas disponíveis.<br>3 - O usuário seleciona e configura os alertas desejados.<br>4 - O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário.  |
 | Fluxo Alternativo | 3a - O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
 | Fluxo de Exceção | - |
 
