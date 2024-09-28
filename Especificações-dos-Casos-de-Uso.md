@@ -39,8 +39,8 @@
 | Pré-condição | O usuário necessita ter um cadastro e o e-mail cadastrado no sistema. |
 | Pós-condição | O usuário consegue redefinir a senha. |
 | Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha. <br> 2- O sistema redireciona o usuário a uma página e pede para que ele digite o e-mail cadastrado no sistema. <br> 3- O usuário digita o e-mail cadastrado no sistema. <br> 4- O sistema envia um link (com a duração de 24 horas) para o e-mail do usuário. <br> 5- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha. <br> 6- O usuário digita uma nova senha e depois reconfirma ela. <br> 7- O sistema salva a nova senha do usuário. |
-| Fluxo Alternativo | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "E-mail inserido não encontrado". |
-| Fluxo de Exceção | 3a- O link enviado expira, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "E-mail inserido não encontrado". <br> 3a- O link enviado expira, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
 
 ### UC-05: Alteração de senha
 | Identificação | UC-05: Alteração de senha |
@@ -71,9 +71,9 @@
 | Atores |  Usuário |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 4- O cliente confirma a ordem de compra. <br> 5- O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
-| Fluxo Alternativo | - |
-| Fluxo de Exceção | 2a-  O sistema informa que não houve êxito realizando a operação por saldo indevido. <br> 2b- Retorna ao UC-07 |
+| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
+| Fluxo Alternativo | 2a- Se o usuário optar por comprar ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal. |
+| Fluxo de Exceção | 2b- O sistema informa que não houve êxito realizando a operação por saldo indevido. <br> 2c- Retorna ao UC-07 |
 
 ### UC-08: Edição da ordem de compra (OC)
 | Identificação | UC-08: Edição da ordem de compra (OC) |
@@ -93,7 +93,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra(OC). |
 | Pós-condição | - |
-| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe todas as ordens de compra. <br> |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe todas as ordens de compra (OC) do usuário e também informa o status da compra (aprovada ou reprovada). <br> 3- O sistema disponibiliza uma opção ao usuário para selecionar uma ação em específico pela qual deseja saber mais sobre. <br> 4- O usuário seleciona a ação pela qual deseja saber mais. <br> 5- O sistema exibe todas as ordens de compra (OC) dessa determinada ação junto ao seus status (aprovada ou reprovada). |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -104,9 +104,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1 - O usuário insere as ações que deseja vender por quantidade. <br> 2 - O sistema exibe uma tela do valor que será vendido e quantidade. <br> 3 - O usuário confirma a ordem de venda. <br> 4 - O sistema envia uma ordem de venda para B3 e realiza a transação. <br>   |
-| Fluxo Alternativo | 2a - Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
-| Fluxo de Exceção | - |
+| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br>   |
+| Fluxo Alternativo | 2a- Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
+| Fluxo de Exceção | 2b- O sistema verifica que que o usuário não possui a quantidade de ações em carteira pela qual deseja vender e envia uma mensagem de erro: "Você não possui essa quantidade de ações para vender!". |
 
 ### UC-11: Edição de ordem de venda (OV)
 | Identificação | UC-11: Edição de ordem de venda (OV) |
@@ -115,9 +115,9 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
-| Fluxo Principal | 1 - O usuário acessa a página com suas ordens de venda (OV) no sistema.<br>2 - O sistema exibe as ordens de venda (OV) do usuário. <br> 3 - O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de venda, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de venda (OV) e confirma a modificação ao usuário.<br>  |
+| Fluxo Principal | 1- O usuário acessa a página onde estão as suas ordens de venda (OV). <br> 2- O sistema exibe as ordens de venda (OV) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário.  |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção |  5a - O usuário cancela a alteração realizada na ordem de venda e o sistema não salva as alterações. |
+| Fluxo de Exceção | 5a - O usuário cancela a alteração realizada na ordem de venda e o sistema não salva as alterações. |
 
 ### UC-12: Consulta do histórico de ordem de venda (OV)
 | Identificação | UC-12: Consulta do histórico de ordem de venda (OV) |
@@ -161,7 +161,7 @@
 | Pós-condição | Ter suas ações agrupadas ou ter a criação de um grupo de ações |
 | Fluxo Principal |  1- O usuário acessa a opção de agrupamento de ações. <br> 2 - O sistema exibe a lista de ações do usuário. <br> 3 - O usuário seleciona as ações que deseja agrupar, e em seguida escolhe se quer adicionar um novo grupo ou a um grupo existente as ações. <br>4 - O sistema salva o agrupamento no banco de dados e confirma a ação ao usuário. |
 | Fluxo Alternativo | 3a. Se o usuário deseja adicionar ações a um grupo existente, o sistema exibe a lista de grupos existentes para que o usuário selecione o grupo desejado. |
-| Fluxo de Exceção |  3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
+| Fluxo de Exceção | 3a - O usuário clica na opção desagrupar a ação que foi anteriormente agrupada e o sistema salva no sistema|
 
 ### UC-16: Compra de ação fracionada/lote
 | Identificação | UC-16: Compra de ação fracionada/lote |
