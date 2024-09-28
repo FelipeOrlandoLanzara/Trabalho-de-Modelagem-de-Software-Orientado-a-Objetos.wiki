@@ -215,7 +215,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou ordem de venda (OV) de acordo com o que foi efetuado |
-| Fluxo Principal |  1 - O usuário acessa a sua carteira de ações. <br> 2 - O sistema exibe as ações disponíveis com a opção de "Negócio Rápido".<br> 3 -  O sistema exibe as opções para compra ou venda rápida (UC14). <br> 4 - O usuário confirma a ordem de compra ou venda. <br> 5 - O sistema processa a transação e confirma a ordem ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a sua carteira de ações. <br> 2 - O sistema exibe as ações disponíveis com a opção de "Negócio Rápido".<br> 3 -  O sistema exibe as opções para compra ou venda rápida (UC14). <br> 4 - O usuário confirma a ordem de compra ou venda. <br> 5 - O sistema processa a transação e confirma a ordem ao usuário. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
