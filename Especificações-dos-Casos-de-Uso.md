@@ -60,20 +60,20 @@
 | Atores | Usuário, validador |
 | Pré-condição | O usuário deve estar logado no sistema. |
 | Pós-condição | Dados de cadastro atualizados. |
-| Fluxo Principal | 1- O usuário acessa a página de login e faz o login.<br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados.<br> 4- O usuário preenche seus dados atualizados.<br> 5- O validador verifica os dados preenchidos e valida as novas informações.<br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
-| Fluxo Alternativo | 5a- O validador verifica que as informações foram inválidas e informa uma mensagem de erro. |
+| Fluxo Principal | 1- O usuário acessa a página de login e realiza o login. <br> 2- O sistema redireciona o usuário para a página inicial. <br> 3- O usuário clica na opção de configurações, dados e modificar dados cadastrados. <br> 4- O usuário preenche seus dados atualizados. <br> 5- O validador verifica os dados preenchidos e valida as novas informações. <br> 6- O sistema salva as modificações, exibe uma mensagem de sucesso e envia ao usuário um e-mail dizendo que suas informações foram modificas. |
+| Fluxo Alternativo | 5a- O validador verifica que as informações modificadas não condizem com o usuário e informa uma mensagem de erro. |
 | Fluxo de Exceção | - |
 
 ### UC-07: Envio de ordem de compra (OC)
 | Identificação | UC-07: Envio de ordem de compra (OC) |
 | -- | -- |
-| Função | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho.  |
+| Função | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
 | Atores |  Usuário |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
-| Fluxo Principal | 1 - O usuário insere a quantidade de ações ou valor financeiro que deseja investir. <br> 2 - O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 3 - O cliente confirma a ordem de compra. <br> 4 - O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. <br>   |
+| Fluxo Principal | 1- O usuário após estar logado vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação. <br> 4- O cliente confirma a ordem de compra. <br> 5- O sistema envia uma ordem de compra para B3 e compra a ação para o cliente. 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | 2a -  O sistema informa que não houve êxito realizando a operação por saldo indevido.<br> 2.2 - Retorno ao UC-07  |
+| Fluxo de Exceção | 2a-  O sistema informa que não houve êxito realizando a operação por saldo indevido. <br> 2b- Retorna ao UC-07 |
 
 ### UC-08: Edição da ordem de compra (OC)
 | Identificação | UC-08: Edição da ordem de compra (OC) |
@@ -84,7 +84,7 @@
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
 | Fluxo Principal | 1 - O usuário acessa a página com suas ordens de compra (OC) no sistema.<br>2 - O sistema exibe as ordens de compra (OC) do usuário. <br> 3 - O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4 - O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5 - O usuário escolhe editar a ordem de compra, modificando a quantidade de ações. <br> 6 - O sistema atualiza a ordem de compra (OC) e confirma a modificação ao usuário.<br>   |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção |5a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
+| Fluxo de Exceção | 5a -  O usuário cancela a alteração realizada na ordem de compra e o sistema não salva as alterações. |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
 | Identificação | UC-09: Consulta do histórico de ordem de compra (OC) |
