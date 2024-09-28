@@ -259,8 +259,8 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Apresentação de todos os gráficos |
-| Fluxo Principal |  1 - O usuário acessa a opção "Gráficos". 2 - O sistema exibe uma lista de ações. <br> 3 - O usuário seleciona uma ação para visualizar. <br> 4 - O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 5 - O sistema apresenta históricos e informações adicionais como valor atual, abertura, fechamento anterior, máximos e mínimos. <br> 6 - O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
-| Fluxo Alternativo | 5a - Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa |
+| Fluxo Principal | 1- O usuário acessa a opção "Gráficos e Informações Adicionais". 2- O sistema exibe uma lista de ações. <br> 3- O usuário seleciona uma ação para visualizar e saber mais sobre. <br> 4- O sistema exibe todas as informações sobre aquele ação no dia atual. 5- O sistema oferece a opção para o usuário mudar a data. 6- O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 7- O sistema apresenta históricos e informações adicionais como o gráfico de preços daquele ação. <br> 8- O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
+| Fluxo Alternativo | 5a- Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa. |
 | Fluxo de Exceção | - |
 
 ### UC-25: Exibição de data e hora
@@ -270,6 +270,6 @@
 | Atores | Usuário |
 | Pré-condição | Ter uma conta cadastrada no sistema |
 | Pós-condição | - |
-| Fluxo Principal | 1 - O sistema autentica o usuário e acessa o escreve no histórico de logins.<br> 2 - O sistema exibe a data e hora do último login na seção de perfil chamada "Logins".<br> 3 - O usuário seleciona a opção "Logins". <br> 4 - O sitema exibe todos os logins realizados até o momento.<br> 5 - O usuário visualiza a informação da data e hora do último acesso. |
+| Fluxo Principal | 1- O sistema autentica o usuário e identifica quando ele acessar o sistema e escreve no histórico de logins. <br> 2- O sistema exibe a data e hora do último login na seção de perfil chamada "Histórico de Logins". <br> 3- O usuário seleciona a opção "Histórico de Logins". <br> 4- O sitema exibe todos os logins realizados pela o usuário até o momento com data e hora de acesso. <br> 5- O usuário visualiza a informação da data e hora do último acesso. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
