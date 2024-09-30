@@ -5,4 +5,4 @@
 # UC06 - Modificação de Cadastro
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC06.png)
 # UC07 - Envio de Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC07.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC07%20Envio%20ordem%20Compra.png)
