@@ -68,7 +68,7 @@
 | Identificação | UC-07: Envio de ordem de compra (OC) |
 | -- | -- |
 | Função | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho. |
-| Atores | Usuário, Sistema e B3 |
+| Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema. |
 | Pós-condição | Receber uma ordem de compra (OC). |
 | Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja comprar. 2- O usuário escolhe o método pelo qual deseja realizar a compra dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se o usuário possui o dinheiro para realizar a operação e verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de compra (OC). <br> 5- O sistema envia uma ordem de compra (OC) para B3 e compra a ação para o cliente. <br> 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
