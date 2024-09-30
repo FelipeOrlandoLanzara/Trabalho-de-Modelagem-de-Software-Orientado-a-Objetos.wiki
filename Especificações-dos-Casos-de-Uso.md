@@ -82,9 +82,9 @@
 | Atores | Usuário e Validador |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de compra (OC). |
 | Pós-condição | Ter a ordem de compra removida ou modificada. |
-| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe as ordens de compra (OC) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> O validador verifica se aquela ordem de compra (OC) pode ser editada (caso ainda não tenha sido efetivada) <br> 5- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 6- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 7- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário. |
-| Fluxo Alternativo | 5a- O usuário cancela a alteração realizada na ordem de compra (OC) e o sistema não salva as alterações. |
-| Fluxo de Exceção | - |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Compra". <br> 2- O sistema exibe as ordens de compra (OC) do usuário. <br> 3- O usuário seleciona a ordem de compra (OC) que deseja editar ou cancelar. <br> 4- O validador verifica se aquela ordem de compra (OC) pode ser editada (caso ainda não tenha sido efetivada) <br> 5- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 6- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 7- O sistema atualiza a ordem de compra (OC) e confirma a modificação ou cancelamento ao usuário. |
+| Fluxo Alternativo | 6a- O usuário cancela a alteração realizada na ordem de compra (OC) e o sistema não salva as alterações. |
+| Fluxo de Exceção | 4a- Caso a ação seleciona não possa ser modificada, o validador avisa o sistema que envia uma mensagem dizendo "Não é possível modificar uma ação já efetuada!" |
 
 ### UC-09: Consulta do histórico de ordem de compra (OC)
 | Identificação | UC-09: Consulta do histórico de ordem de compra (OC) |
