@@ -104,7 +104,7 @@
 | Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações. |
 | Pós-condição | Receber uma ordem de venda (OV). |
-| Fluxo Principal | 1- O usuário vai até a área de ações e seleciona a ação que deseja vender. 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. <br> 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
+| Fluxo Principal | 1- O usuário seleciona a opção de  área de ações e seleciona a ação que deseja vender.<br> 2- O usuário escolhe o método pelo qual deseja realizar a venda dessa ação (por quantidade, valor financeiro, valor a mercado ou gatilho) e depois preenche os campos necessários. <br> 3- O sistema verifica se todos os campos foram preenchidos. <br> 4- O cliente confirma a ordem de venda (OV). <br> 5- O sistema envia uma ordem de venda (OV) para B3 e vende a ação para o cliente. <br> 6- O sistema atualiza a carteira do cliente após a realização da compra. <br> |
 | Fluxo Alternativo | 2a- Se o usuário optar por vender ações por valor financeiro, o sistema solicita o valor financeiro desejado e calcula a quantidade de ações correspondentes. O fluxo continua no passo 3 do fluxo principal.
 | Fluxo de Exceção | 2b- O sistema verifica que que o usuário não possui a quantidade de ações em carteira pela qual deseja vender e envia uma mensagem de erro: "Você não possui essa quantidade de ações para vender!". |
 
