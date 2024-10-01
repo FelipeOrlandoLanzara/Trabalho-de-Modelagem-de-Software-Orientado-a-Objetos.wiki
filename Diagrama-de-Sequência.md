@@ -10,7 +10,7 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC08-Modifica%C3%A7%C3%A3oCompra.png)
 # UC10 - Envio de Ordem de Venda (OV)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC10.png)
+# UC11 - Edição da Ordem de Compra (OV)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC11-Modifica%C3%A7%C3%A3oVenda.png)
 # UC19 - Visualização e personalização da cotação de ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC19.png)
-# UC23 - Guia para Iniciantes
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC23.png)
