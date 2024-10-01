@@ -238,7 +238,7 @@
 | Pré-condição | Estar logado no sistema e ter configurado o sistema |
 | Pós-condição | Receber e-mail ou SMS |
 | Fluxo Principal | 1- O usuário acessa a aba de configurações e depois clica na opção "Configuração de Alertas". <br> 2- O sistema exibe as opções de alertas disponíveis. <br> 3- O usuário seleciona as ações e configura os alertas desejados. <br> 4- O sistema salva as configurações e exibe uma mensagem de confirmação ao usuário. <br> 5- O sistema envia um e-mail ou SMS para o usuário quando seus alertas forem acionados. |
-| Fluxo Alternativo | 3a- O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia e retorna à página anterior. |
+| Fluxo Alternativo | 3a- O usuário pode optar por não salvar as configurações de alerta ou remover o alerta escolhido, o sistema salva a preferencia,  retorna à página anterior e retorna uma mensagem ao usuário dizendo que a configuração de alerta foi cancelada. |
 | Fluxo de Exceção | - |
 
 ### UC-23: Guia para iniciantes
