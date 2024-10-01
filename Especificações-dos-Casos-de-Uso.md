@@ -204,7 +204,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação comprada |
 | Pós-condição | - |
-| Fluxo Principal | 1- O usuário acessa a sua carteira de ações e depois acessa a opção "Visualização de Cotações". <br> 2- O sistema exibe as cotações das ações na carteira do usuário. <br> 3- O usuário seleciona a maneira pela qual deseja ver essas cotações (ordem crescente, decrescente, maior ou menor valorização). <br> 4- O sistema aplica a personalização escolhida pelo usuário e atualiza a exibição das cotações. |
+| Fluxo Principal | 1- O usuário acessa a sua carteira de ações e depois acessa a opção "Visualização de Cotações". <br> 2- O sistema exibe as cotações das ações na carteira do usuário e também oferece opções de personalização de visualização de suas cotações. <br> 3- O usuário seleciona a maneira pela qual deseja ver essas cotações (ordem crescente, decrescente, maior ou menor valorização). <br> 4- O sistema aplica a personalização escolhida pelo usuário e atualiza a exibição das cotações. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
