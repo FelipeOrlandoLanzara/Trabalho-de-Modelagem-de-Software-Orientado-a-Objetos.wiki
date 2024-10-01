@@ -191,7 +191,7 @@
 | -- | -- |
 | Função | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
 | Atores | Usuário |
-| Pré-condição | Estar logado no sistema e já ter realizado pelo menos uma ação de compra ou venda |
+| Pré-condição | Estar logado no sistema |
 | Pós-condição | Visualização do extrato de acordo com o período selecionado |
 | Fluxo Principal | 1- O usuário acessa a opção "Extrato de ações". <br> 2- O sistema exibe todos os extrato de ações, com todas as compras e vendas já realizadas desde a criação da conta. <br> 3- O usuário seleciona o período pelo qual deseja ver seu extrato de ações (1 semana, 1 mês, 6 meses e 1 ano atrás) <br> 4- O sistema exibe o extrato de ações de acordo com o período selecionado pelo usuário. |
 | Fluxo Alternativo | - |
