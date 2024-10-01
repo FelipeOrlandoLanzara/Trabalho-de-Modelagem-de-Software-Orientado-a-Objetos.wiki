@@ -115,7 +115,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema e ter realizado uma ordem de venda (OV). |
 | Pós-condição | Ter sua ordem de venda (OV) cancelada ou modificada. |
-| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Venda". <br> 2- O sistema exibe as ordens de venda (OV) do usuário. <br> 3- O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 5- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 6- O sistema atualiza a ordem de venda (OV) e confirma a modificação ou cancelamento ao usuário. |
+| Fluxo Principal | 1- O usuário acessa a opção "Ordens de Venda". <br> 2- O sistema exibe as ordens de venda (OV) do usuário. <br> 3- O usuário seleciona a ordem de venda (OV) que deseja editar ou cancelar. <br> 4- O validador verifica se aquela ordem de compra (OC) pode ser editada (caso ainda não tenha sido efetivada) <br> 5- O sistema exibe as opções de edição (alteração de quantidade) ou cancelamento. <br> 6- O usuário escolhe dentre as duas opções (edição ou cancelamento) e depois clica no botão de confirmar mudanças. <br> 7- O sistema atualiza a ordem de venda (OV) e confirma a modificação ou cancelamento ao usuário. |
 | Fluxo Alternativo | 5a- O usuário cancela a alteração realizada na ordem de venda (OV) e o sistema não salva as alterações. |
 | Fluxo de Exceção | - |
 
