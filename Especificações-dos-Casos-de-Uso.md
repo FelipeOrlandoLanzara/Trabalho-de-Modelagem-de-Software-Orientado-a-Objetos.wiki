@@ -268,8 +268,8 @@
 | -- | -- |
 | Função | Exibir ao usuário a data e horário de seu último login dentro do sistema |
 | Atores | Usuário |
-| Pré-condição | Ter uma conta cadastrada no sistema |
+| Pré-condição | Estar logado no sistema |
 | Pós-condição | - |
-| Fluxo Principal | 1- O sistema autentica o usuário e identifica quando ele acessar o sistema e escreve no histórico de logins. <br> 2- O sistema exibe a data e hora do último login na seção de perfil chamada "Histórico de Logins". <br> 3- O usuário seleciona a opção "Histórico de Logins". <br> 4- O sitema exibe todos os logins realizados pela o usuário até o momento com data e hora de acesso. <br> 5- O usuário visualiza a informação da data e hora do último acesso. |
+| Fluxo Principal | 1- O usuário acessa as opções de configuração, e em seguida clica em Logs. <br> 2- O sistema exibe a data e hora do último login na seção de perfil chamada "Histórico de Logins". <br> 3- O usuário seleciona a opção "Histórico de Logins". <br> 4- O sitema exibe todos os logins realizados pela o usuário até o momento com data e hora de acesso. <br> 5- O usuário visualiza a informação da data e hora do último acesso. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
