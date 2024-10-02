@@ -35,12 +35,12 @@
 | Identificação | UC-04: Recuperação de senha |
 | -- | -- |
 | Função | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail. |
-| Atores | Usuário |
+| Atores | Usuário, Suporte e Validador |
 | Pré-condição | O usuário necessita ter um cadastro e o e-mail cadastrado no sistema. |
 | Pós-condição | O usuário consegue redefinir a senha. |
-| Fluxo Principal | 1- O usuário ao entrar na página de login clica na opção de recuperação de senha. <br> 2- O sistema redireciona o usuário a uma página e pede para que ele digite o e-mail cadastrado no sistema. <br> 3- O usuário digita o e-mail cadastrado no sistema. <br> 4- O sistema envia um link (com a duração de 24 horas) para o e-mail do usuário. <br> 5- O usuário entra no e-mail, clica no link que o redireciona para a página de redefinição de senha. <br> 6- O usuário digita uma nova senha e depois reconfirma ela. <br> 7- O sistema salva a nova senha do usuário. |
+| Fluxo Principal | 1- O usuário ao entrar na página de login clica em "Contactar Suporte" e depois na opção de "Recuperação de Senha". <br> 2- O suporte entra em contato com o usuário e pede para que ele digite seu nome, CPF e e-mail de cadastro <br> 3- O usuário digita seu nome, CPF e e-mail cadastrado no sistema. <br> 4- O suporte envia essas informações ao validador, para que ele possa validar as informações do usuário <br> 5- O validador valida essas informações e confirma isso para o suporte. <br> 6- O suporte envia um link (com a duração de 24 horas) para o e-mail do usuário. <br> 7- O usuário entra em seu e-mail, clica no link que o redireciona para a página de redefinição de senha. <br> 8- O usuário digita uma nova senha e depois reconfirma ela. <br> 9- O sistema salva a nova senha do usuário e confirma isso para o usuário. |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | 2a- O e-mail digitado pelo usuário não foi encontrado, o sistema mostra uma mensagem de erro dizendo: "E-mail inserido não encontrado". <br> 3a- O link enviado expira, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
+| Fluxo de Exceção | 4a- Caso o validador não valide as informações do usuário, uma mensagem de erro é enviada "Informações inválidas" <br> 4b- O suporte é notificado sobre a invalidação das informações e pede para que o usuário digite novamente suas informações <br> 6a- O link enviado expira, o sistema notifica o usuário pelo e-mail cadastrado e solicita um novo pedido de recuperação de senha. |
 
 ### UC-05: Alteração de senha
 | Identificação | UC-05: Alteração de senha |
