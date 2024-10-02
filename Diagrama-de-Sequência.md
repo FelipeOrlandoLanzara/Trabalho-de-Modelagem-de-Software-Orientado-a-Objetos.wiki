@@ -16,6 +16,8 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC11-Modifica%C3%A7%C3%A3oVenda.png)
 # UC12 - Consulta do histórico de ordem de venda (OV)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC12-ConsultaVenda.drawio.png)
+# UC13 - Visualização da carteira de ações
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC13-VisualizaCarteira.drawio.png)
 # UC19 - Visualização e personalização da cotação de ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC19.png)
 # UC-22: Configuração de alertas de cotação
