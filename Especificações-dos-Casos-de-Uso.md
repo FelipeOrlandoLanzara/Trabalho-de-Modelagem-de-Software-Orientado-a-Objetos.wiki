@@ -145,7 +145,7 @@
 | Identificação | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira |
 | -- | -- |
 | Função | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
-| Atores | Usuário |
+| Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema e ter pelo menos uma ação em sua carteira de ações |
 | Pós-condição | Receber uma ordem de compra (OC) ou uma ordem de venda (OV) |
 | Fluxo Principal | 1- O usuário acessa sua carteira de ações. <br> 2- O sistema exibe todas as ações atualmente compradas pelo usuário. <br> 3- O usuário seleciona a ação para a qual deseja realizar uma ordem de compra (OC) ou ordem de venda (OV). <br> 4- O sistema exibe as opções para realizar uma ordem de compra (OC) ou ordem de venda (OV). <br> 5- O usuario escolhe o que desejar e em seguida o sistema executa o fluxo UC07 ou UC10 dependendo do que for selecionado. |
@@ -167,7 +167,7 @@
 | Identificação | UC-16: Compra de ação fracionada/lote |
 | -- | -- |
 | Função | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
-| Atores | Usuário |
+| Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber a ação em sua carteira |
 | Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3- O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a compra. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de compra (OC). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova compra, quando comprada. |
@@ -178,7 +178,7 @@
 | Identificação | UC-17: Venda de ação fracionada/lote |
 | -- | -- |
 | Função | Possibilitar o usuário de vendar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
-| Atores | Usuário |
+| Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Subtração da ação na carteira |
 | Fluxo Principal | 1- O usuário acessa a opção de venda de ações. <br> 2- O sistema exibe todas as suas ações que podem ser vendidas. <br> 3- O usuário seleciona a ação que deseja vender de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a venda ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a venda. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de venda (OV). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova venda, quando vendida. |
