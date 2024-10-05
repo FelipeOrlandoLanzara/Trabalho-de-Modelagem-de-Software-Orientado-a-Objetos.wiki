@@ -2,7 +2,7 @@
 | Identificação | UC-01: Cadastro |
 | -- | -- |
 | Função | Criar um cadastro do cliente na loja |
-| Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
+| Atores | Usuário, Sistema de cadastro alternativo (Google, Apple) |
 | Pré-condição | Estar na página de login |
 | Pós-condição | E-mail de confirmação enviado ao cliente |
 | Fluxo Principal | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente preenche o formulário com os dados solicitados e confirma o cadastro.<br>4- O sistema recebe os dados de cadastro, exibe mensagem de confirmação e redireciona o cliente para a página de login. |
