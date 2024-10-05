@@ -46,12 +46,12 @@
 | Identificação | UC-05: Alteração de senha |
 | -- | -- |
 | Função | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
-| Atores | Usuário e suporte |
+| Atores | Usuário e Validador |
 | Pré-condição | O usuário deve ter seus dados cadastrados e verificados. |
 | Pós-condição | A senha do usuário é alterada pelo suporte. |
-| Fluxo Principal | 1- O usuário acessa a página inicial do sistema (antes de logar) e clica na opção de contatos. <br> 2- O usuário contata o suporte (por ligação ou por mensagem) informando nome, cpf e e-mail para verificar se o usuário realmente tem um cadastro no sistema. <br> 3- O suporte verifica o nome, cpf e e-mail do usuário. <br> 4- O suporte envia um e-mail para o usuário para que ocorra a alteração de senha. <br> 5- O usuário altera a sua senha.<br> 6- O sistema notifica o usuário por e-mail sobre a alteração de senha em sua conta. |
+| Fluxo Principal | 1- O usuário entra na parte de "Configurações" e depois "Alteração de Senha" <br> 2- O sistema pede ao usuário para confirmar a decisão de alteração de senha e depois para ele digitar sua senha atual <br> 3- O usuário digita sua senha atual para poder muda-la <br> 4- O sistema envia a senha atual digitada pelo usuário para o validador <br> 5- O validador valida a senha atual do usuário e retorna essa confirmação ao sistema <br> 6- O sistema envia essa confirmação ao usuário e leva o usuário para uma página de alteração de senha <br> 7- O sistema pede ao usuário para digitar sua nova senha duas vezes <br> 8- O usuário digita sua nova senha duas vezes <br> 8- O sistema salva sua nova senha e retorna uma mensagem de confirmação ao usuário. |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | 2a- O suporte verifica que não há um usuário no sistema com os dados informados e encerra o contato com o usuário. |
+| Fluxo de Exceção | 5a- Se a senha atual digitada pelo usuário estiver incorreta, o validador avisa o sistema que pede ao usuário para digitar a senha novamente. <br> 8a- Caso a nova senha digitada pelo usuário seja igual a anterior, uma mensagem é enviada para o usuário para que ele digite outra senha. |
 
 ### UC-06: Modificação de cadastro
 | Identificação | UC-06: Modificação de cadastro |
