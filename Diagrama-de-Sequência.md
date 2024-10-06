@@ -24,6 +24,8 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC13-VisualizaCarteira.drawio.png)
 # UC14 - Realização de Ordem de Compra (OC) ou de Ordem de Venda (OV) pela Carteira
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC14-CompraOuVendaCarteira.png)
+# UC16 - Compra de Ação Fracionada/Lote
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC16-CompraA%C3%A7%C3%A3oFracionada.png)
 # UC19 - Visualização e personalização da cotação de ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC19.png)
 # UC-20: Negociação de ações de maneira rápida
