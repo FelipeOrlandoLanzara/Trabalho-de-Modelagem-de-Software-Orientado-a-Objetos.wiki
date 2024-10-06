@@ -259,7 +259,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Apresentação de todos os gráficos |
-| Fluxo Principal | 1- O usuário acessa a opção "Gráficos e Informações Adicionais". 2- O sistema exibe uma lista de ações. <br> 3- O usuário seleciona uma ação para visualizar e saber mais sobre. <br> 4- O sistema exibe todas as informações sobre aquele ação no dia atual. 5- O sistema oferece a opção para o usuário mudar a data. 6- O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 7- O sistema apresenta históricos e informações adicionais como o gráfico de preços daquele ação. <br> 8- O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
+| Fluxo Principal | 1- O usuário acessa a opção "Gráficos e Informações Adicionais".<br> 2- O sistema exibe uma lista de ações. <br> 3- O usuário seleciona uma ação para visualizar e saber mais sobre. <br> 4- O sistema exibe todas as informações sobre aquele ação no dia atual. 5- O sistema oferece a opção para o usuário mudar a data. 6- O usuário seleciona a data pela qual deseja visualizar os preços da ação <br> 7- O sistema apresenta históricos e informações adicionais como o gráfico de preços daquele ação. <br> 8- O usuário pode navegar entre diferentes tipos de gráficos ou ajustar os períodos de visualização. |
 | Fluxo Alternativo | 5a- Se o usuário não selecionar nenhum filtro, o sistema exibe o gráfico padrão do Ibovespa. |
 | Fluxo de Exceção | - |
 
