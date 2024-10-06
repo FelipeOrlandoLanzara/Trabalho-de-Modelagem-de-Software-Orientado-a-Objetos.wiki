@@ -32,3 +32,5 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC-22%20Diagrama%20de%20Sequencia%20Configura%C3%A7%C3%A3o%20de%20alertas%20de%20cota%C3%A7%C3%A3o.png)
 # UC-23: Guia para Iniciantes
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC23.png)
+# UC-24: Apresenração de Gráficos
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC24%20-%20Apresenta%C3%A7%C3%A3o%20de%20Graficos.png)
