@@ -11,7 +11,7 @@
 # UC07 - Envio de Ordem de Compra (OC)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC07%20Envio%20ordem%20Compra.png)
 # UC08 - Edição da Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC08-Modifica%C3%A7%C3%A3oCompra.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC08%20-%20Edi%C3%A7%C3%A3o%20ordem%20compra(OC).png)
 # UC09 - Consulta do histórico de ordem de compra (OC)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC09-ConsultaCompra.drawio.png)
 # UC10 - Envio de Ordem de Venda (OV)
