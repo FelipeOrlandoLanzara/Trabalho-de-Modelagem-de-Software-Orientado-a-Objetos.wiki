@@ -24,10 +24,14 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC13-VisualizaCarteira.drawio.png)
 # UC14 - Realização de Ordem de Compra (OC) ou de Ordem de Venda (OV) pela Carteira
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC14-CompraOuVendaCarteira.png)
+# UC15 - Agrupamento e Criação de Grupos de Ações
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC15-AgrupamentoGruposA%C3%A7%C3%A3o.png)
 # UC16 - Compra de Ação Fracionada/Lote
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC16-CompraA%C3%A7%C3%A3oFracionada.png)
 # UC17 - Venda de Ação Fracionada/Lote
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC17-VendaA%C3%A7%C3%A3oFracionada.png)
+# UC18 - Histórico do Extrato de Ações
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC18-Hist%C3%B3ricoExtratoA%C3%A7%C3%B5es.png)
 # UC19 - Visualização e personalização da cotação de ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC19.png)
 # UC-20: Negociação de ações de maneira rápida
@@ -40,3 +44,5 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC23.png)
 # UC-24: Apresenração de Gráficos
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC24%20-%20Apresenta%C3%A7%C3%A3o%20de%20Graficos.png)
+# UC-25: Exibição de Data e Hora
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC25-Exibi%C3%A7%C3%A3oDataeHora.drawio.png)
