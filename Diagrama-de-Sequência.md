@@ -24,5 +24,7 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC13-VisualizaCarteira.drawio.png)
 # UC19 - Visualização e personalização da cotação de ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC19.png)
+# UC-20: Negociação de ações de maneira rápida
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC-20%20Negocia%C3%A7%C3%A3o%20de%20a%C3%A7%C3%B5es%20de%20maneira%20r%C3%A1pida.png)
 # UC-22: Configuração de alertas de cotação
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC-22%20Diagrama%20de%20Sequencia%20Configura%C3%A7%C3%A3o%20de%20alertas%20de%20cota%C3%A7%C3%A3o.png)
