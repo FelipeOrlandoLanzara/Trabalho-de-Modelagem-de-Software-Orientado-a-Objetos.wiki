@@ -17,7 +17,7 @@
 # UC10 - Envio de Ordem de Venda (OV)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC10.png)
 # UC11 - Edição da Ordem de Venda (OV)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC11-Edi%C3%A7%C3%A3o%20de%20ordem%20de%20Venda.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC11-Edi%C3%A7%C3%A3o%20da%20ordem%20de%20venda.png)
 # UC12 - Consulta do histórico de ordem de venda (OV)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC12-ConsultaVenda.drawio.png)
 # UC13 - Visualização da carteira de ações
