@@ -170,7 +170,7 @@
 | Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Receber a ação em sua carteira |
-| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3- O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a compra. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de compra (OC). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova compra, quando comprada. |
+| Fluxo Principal | 1- O usuário acessa a opção de compra de ações. <br> 2- O sistema exibe todas as ações para serem compradas. <br> 3- O usuário seleciona a ação que deseja comprar de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a compra ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a compra. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de compra (OC) para a B3. <br> 8- O sistema atualiza a carteira de ações do usuário com a nova compra, quando comprada. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -181,7 +181,7 @@
 | Atores | Usuário e B3 |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | Subtração da ação na carteira |
-| Fluxo Principal | 1- O usuário acessa a opção de venda de ações. <br> 2- O sistema exibe todas as suas ações que podem ser vendidas. <br> 3- O usuário seleciona a ação que deseja vender de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a venda ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a venda. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de venda (OV). <br> 8- O sistema atualiza a carteira de ações do usuário com a nova venda, quando vendida. |
+| Fluxo Principal | 1- O usuário acessa a opção de venda de ações. <br> 2- O sistema exibe todas as suas ações que podem ser vendidas. <br> 3- O usuário seleciona a ação que deseja vender de maneira fracionada/lote. <br> 4- O sistema alerta o usuário sobre a venda ser fracionada/lote. <br> 5- O usuário clica no botão para efetuar a venda. <br> 6- O sistema valida o tipo de compra e as condições do mercado. <br> 7- O sistema envia uma ordem de venda (OV) para a B3. <br> 8- O sistema atualiza a carteira de ações do usuário com a nova venda, quando vendida. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
