@@ -23,7 +23,7 @@
 ![]()
 
 # DE09 - Venda de Ação Fracionada/Lote
-![]()
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE09-Diagrama%20de%20estados%20venda%20de%20a%C3%A7%C3%A3o%20fracionada.png)
 
 # DE10 - Negociação de ações de maneira rápida
 ![]()
