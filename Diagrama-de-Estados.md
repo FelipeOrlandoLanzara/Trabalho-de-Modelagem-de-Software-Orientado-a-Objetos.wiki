@@ -1,5 +1,5 @@
 # DE01 - Cadastro
-![]()
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC-01-Diagrama%20de%20Estados%20Cadastro.png)
 
 # DE02 - Login
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC02-Login.png)
