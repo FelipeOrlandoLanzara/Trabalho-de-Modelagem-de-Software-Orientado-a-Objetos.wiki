@@ -20,7 +20,7 @@
 ![]()
 
 # DE08 - Compra de Ação Fracionada/Lote
-![]()
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE08-Compra%20de%20A%C3%A7%C3%A3o%20Fracionada_Lote.png)
 
 # DE09 - Venda de Ação Fracionada/Lote
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE09-VendaFracionada.png)
