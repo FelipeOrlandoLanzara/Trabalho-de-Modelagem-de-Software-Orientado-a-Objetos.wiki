@@ -10,6 +10,6 @@
 # DA06 - Modificação de cadastro
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt4.png)
 ---
-# DA07 - Ordem de compra e venda (OC e OV) /<br> DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações /DA09 - Exibição de gráficos e logins (data e hora) /<br> DA10 - Guia para as funcionalidades
+# DA07 - Ordem de compra e venda (OC e OV) /<br> DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações /<br>DA09 - Exibição de gráficos e logins (data e hora) /<br> DA10 - Guia para as funcionalidades
 
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt5.png)
