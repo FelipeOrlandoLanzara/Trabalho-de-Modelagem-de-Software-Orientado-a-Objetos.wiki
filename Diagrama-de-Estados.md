@@ -14,7 +14,7 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE05-EnviaVenda.png)
 
 # DE06 - Edição da Ordem de Venda (OV)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC06-EdicaoVenda.drawio.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE06-ModificaVenda.png)
 
 # DE07 - Realização de Ordem de Compra (OC) ou de Ordem de Venda (OV) pela Carteira
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE07%20-%20Envio%20Ordem%20Compra(OC)%20e%20Ordem%20de%20Venda(OV)%20pela%20carteira.png)
