@@ -1,11 +1,11 @@
 # DE01 - Cadastro
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC-01-Diagrama%20de%20Estados%20Cadastro.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE01-Cadastro.png)
 
 # DE02 - Login
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC02-Login.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE02-Login.png)
 
 # DE03 - Envio de Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC03-EnviaCompra.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE03-EnviaCompra.png)
 
 # DE04 - Edição da Ordem de Compra (OC)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE04-EdicaoCompra.png)
@@ -17,13 +17,13 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE06-ModificaVenda.png)
 
 # DE07 - Realização de Ordem de Compra (OC) ou de Ordem de Venda (OV) pela Carteira
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE07%20-%20Envio%20Ordem%20Compra(OC)%20e%20Ordem%20de%20Venda(OV)%20pela%20carteira.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE07-CompraVendaCarteira.png)
 
 # DE08 - Compra de Ação Fracionada/Lote
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE08-Compra%20de%20A%C3%A7%C3%A3o%20Fracionada_Lote.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE08-CompraA%C3%A7%C3%A3oFracionada.png)
 
 # DE09 - Venda de Ação Fracionada/Lote
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE09%20-%20Venda%20de%20A%C3%A7%C3%A3o%20Fracionada_Lote.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE09-VendaA%C3%A7%C3%A3oFracionada.png)
 
 # DE10 - Negociação de ações de maneira rápida
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE10%20-%20Negocia%C3%A7%C3%A3o%20de%20a%C3%A7%C3%B5es%20de%20maneira%20r%C3%A1pida%20e%20gatilho.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE10-Negocia%C3%A7%C3%A3oR%C3%A1pida.png)
