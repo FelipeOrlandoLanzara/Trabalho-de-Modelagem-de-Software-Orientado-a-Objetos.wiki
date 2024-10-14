@@ -5,8 +5,7 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC02-Login.png)
 
 # DE03 - Envio de Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC07-EnviaCompra.png)
-
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC03-EnviaCompra.png)
 # DE04 - Edição da Ordem de Compra (OC)
 
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DC04-EdicaoCompra.drawio.png)
