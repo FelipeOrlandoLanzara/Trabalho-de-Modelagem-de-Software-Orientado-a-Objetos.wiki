@@ -1,17 +1,17 @@
 # UC01 e UC03 - Cadastro e Liberação de Cadastro
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC01%20e%20UC03%20Cadastro%20e%20Libera%C3%A7%C3%A3o%20Cadastro.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC01eUC03-CadastroLibera%C3%A7%C3%A3oCadastro.png)
 # UC02 - Login
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC02-%20Login%20usu%C3%A1rio.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC02-Login.png)
 # UC04 - Recuperação de Senha
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC04-RecuperaSenha.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC04-RecuperaSenha.png)
 # UC05 - Alteração de Senha
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC05-AlteraSenha.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC05-AlteraSenha.png)
 # UC06 - Modificação de Cadastro
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC06.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC06-Modifica%C3%A7%C3%A3oCadastro.png)
 # UC07 - Envio de Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC07%20Envio%20ordem%20Compra.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC07-EnvioCompra.png)
 # UC08 - Edição da Ordem de Compra (OC)
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC08-Modifica%C3%A7%C3%A3oCompra.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC08-Modifica%C3%A7%C3%A3oCompra.png)
 # UC09 - Consulta do histórico de ordem de compra (OC)
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagrama-de-especifica%C3%A7%C3%B5es/UC09-ConsultaCompra.drawio.png)
 # UC10 - Envio de Ordem de Venda (OV)
