@@ -1,26 +1,26 @@
 ## Tabela de Rastreabilidade de Requisitos x Casos de Uso
-| Requisito(s)  | Caso(s) de Uso | Explicação do(s) Caso(s) de Uso |
-| ------------- | ------------- | ------------- |
-| RF01 | UC-01: Cadastro | Criar um cadastro do cliente na loja |
-| RF02, RF03 e RF44 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema |
-| RF04 | UC-03: Liberação de cadastro | Validação e liberação do cadastro do usuário, após checagem de documentação |
-| RF05 | UC-04: Recuperação de senha | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail |
-| RF06 | UC-05: Alteração de senha | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
-| RF07 | UC-06: Modificação de cadastro | Permitir que o usuário modifique os dados cadastrados no sistema |
-| RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho |
-| RF09 e RF10 | UC-08: Edição da ordem de compra (OC) | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário |
-| RF11, RF13 e RF15 | UC-09: Consulta do histórico de ordem de compra (OC) | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada |
-| RF17, RF21, RF23 e RF25 | UC-10: Envio de ordem de venda (OV) | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho |
-| RF18 e RF19 | UC-11: Edição de ordem de venda (OV) | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário |
-| RF20, RF22, RF24 | UC-12: Consulta do histórico de ordem de venda (OV) | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada |
-| RF26 | UC-13: Visualização da carteira de ações | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações |
-| RF27 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
-| RF28 e RF29 | UC-15: Agrupamento e criação de grupos de ações | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações |
-| RF30 e RF32 | UC-16: Compra de ação fracionada/lote | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
-| RF31 e RF32 | UC-17: Venda de ação fracionada/lote | Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
-| RF33 | UC-18: Histórico do extrato de ações | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
-| RF34 e RF35 | UC-19: Visualização e personalização da cotação de ações | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc |
-| RF36 | UC-20: Negociação de ações de maneira rápida | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo |
+| Requisito(s)  |Caso(s) de Uso |Diagrama de Atividades | Explicação do(s) Caso(s) de Uso |
+| ------------- | ------------- | ------------- | ------------- |
+| RF01 | UC-01: Cadastro |DA01 - Cadastro |Criar um cadastro do cliente na loja |
+| RF02, RF03 e RF44 | UC-02: Login | DA02 - Login | Permitir que um usuário cadastrado acesse o sistema |
+| RF04 | UC-03: Liberação de cadastro |DA03 - Liberação de Cadastro| Validação e liberação do cadastro do usuário, após checagem de documentação |
+| RF05 | UC-04: Recuperação de senha |DA04 - Recuperação de senha | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail |
+| RF06 | UC-05: Alteração de senha |DA05 - Alteração de senha | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo |
+| RF07 | UC-06: Modificação de cadastro |DA06 - Modificação de cadastro | Permitir que o usuário modifique os dados cadastrados no sistema |
+| RF08, RF12, RF14 e RF16 | UC-07: Envio de ordem de compra (OC) |DA07 - Ordem de compra e venda (OC e OV)| Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho |
+| RF09 e RF10 | UC-08: Edição da ordem de compra (OC) |DA07 - Ordem de compra e venda (OC e OV)| Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário |
+| RF11, RF13 e RF15 | UC-09: Consulta do histórico de ordem de compra (OC) |DA07 - Ordem de compra e venda (OC e OV)| Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada |
+| RF17, RF21, RF23 e RF25 | UC-10: Envio de ordem de venda (OV) |DA07 - Ordem de compra e venda (OC e OV)| Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho |
+| RF18 e RF19 | UC-11: Edição de ordem de venda (OV) |DA07 - Ordem de compra e venda (OC e OV)| Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário |
+| RF20, RF22, RF24 | UC-12: Consulta do histórico de ordem de venda (OV) |DA07 - Ordem de compra e venda (OC e OV)| Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada |
+| RF26 | UC-13: Visualização da carteira de ações |DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações |
+| RF27 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira |DA07 - Ordem de compra e venda (OC e OV)|  Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações |
+| RF28 e RF29 | UC-15: Agrupamento e criação de grupos de ações |DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações |
+| RF30 e RF32 | UC-16: Compra de ação fracionada/lote |DA07 - Ordem de compra e venda (OC e OV)|  Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada |
+| RF31 e RF32 | UC-17: Venda de ação fracionada/lote |DA07 - Ordem de compra e venda (OC e OV)|  Possibilitar o usuário de vender uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada |
+| RF33 | UC-18: Histórico do extrato de ações |DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas |
+| RF34 e RF35 | UC-19: Visualização e personalização da cotação de ações |DA08 - Visualização, agrupamento , negociação e aletas da carteira de ações | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc |
+| RF36 | UC-20: Negociação de ações de maneira rápida | Ordem de compra e venda (OC e OV) Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo |
 | RF37 e RF38 | UC-21: Exibição de maiores baixas e altas do mercado | Possibilitar o usuário de ver as ações que estão em maior alta ou maior baixa, além de possibilita-lo a comprar ou vender essas ações a partir de um botão de 'negócio rápido' |
 | RF39 | UC-22: Configuração de alertas de cotação | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações |
 | RF40 e RF41 | UC-23: Guia para iniciantes | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento |
