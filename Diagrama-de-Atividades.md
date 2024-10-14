@@ -1,15 +1,15 @@
-# DA01 - Cadastro, Login e Liberação de cadastro
+# DA01 - Cadastro <br> DA02 - Login <br> DA03 - Liberação de cadastro
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt1.png)
 ---
-# DA02 - Recuperação de senha
+# DA04 - Recuperação de senha
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt2.png)
 ---
-# DA03 - Alteração de senha
+# DA05 - Alteração de senha
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt3.png)
 ---
-# DA04 - Modificação de cadastro
+# DA06 - Modificação de cadastro
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt4.png)
 ---
-# DA05 - Ordem de compra e venda (OC e OV), Visualização, agrupamento, negociação e aletas da carteira de ações, Exibição de gráficos e logins (data e hora) e Guia para as funcionalidades
+# DA07 - Ordem de compra e venda (OC e OV) <br> DA08 - Visualização, agrupamento, negociação e aletas da carteira de ações <br> DA09 - Exibição de gráficos e logins (data e hora) <br> DA10 - Guia para as funcionalidades
 
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/diagramaestados/Estadospt5.png)
