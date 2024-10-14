@@ -27,4 +27,4 @@
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE09%20-%20Venda%20de%20A%C3%A7%C3%A3o%20Fracionada_Lote.png)
 
 # DE10 - Negociação de ações de maneira rápida
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE10%20-%20Negocia%C3%A7%C3%A3o%20de%20a%C3%A7%C3%B5es%20de%20maneira%20r%C3%A1pida.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Estados/DE10%20-%20Negocia%C3%A7%C3%A3o%20de%20a%C3%A7%C3%B5es%20de%20maneira%20r%C3%A1pida%20e%20gatilho.png)
