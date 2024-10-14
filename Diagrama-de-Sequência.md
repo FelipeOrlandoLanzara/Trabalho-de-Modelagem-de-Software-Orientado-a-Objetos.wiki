@@ -29,7 +29,7 @@
 # UC16 - Compra de Ação Fracionada/Lote
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC16-CompraA%C3%A7%C3%A3oLote.png)
 # UC17 - Venda de Ação Fracionada/Lote
-![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC17-VendaA%C3%A7%C3%A3oLote.png)
+![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC17-VendaA%C3%A7%C3%A3oFracionada.png)
 # UC18 - Histórico do Extrato de Ações
 ![](https://github.com/FelipeOrlandoLanzara/Trabalho-de-Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20Sequ%C3%AAncia/UC18-Hist%C3%B3ricoExtratoA%C3%A7%C3%B5es.png)
 # UC19 - Visualização e personalização da cotação de ações
