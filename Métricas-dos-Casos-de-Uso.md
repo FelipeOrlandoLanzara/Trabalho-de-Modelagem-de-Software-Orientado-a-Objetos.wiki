@@ -26,6 +26,7 @@
 | UC-23: Guia para iniciantes | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento | 1 | 1 | 4 | 4 | 4 |
 | UC-24: Apresentação de gráficos | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação | 1 | 2 | 10 | 20 | 20 |
 | UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 | 1 | 2 | 2 | 2 |
+| Total de Horas |  |  |  |  |  | 870 |
 
 ### Descrição
 | Peso | Descrição orientada aos atores |
