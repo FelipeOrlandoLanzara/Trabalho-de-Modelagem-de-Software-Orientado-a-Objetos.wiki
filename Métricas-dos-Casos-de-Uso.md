@@ -1,17 +1,17 @@
 ### Métricas
-| Identificação | Descrição | Peso | Complexidade | Fator |
-| -- | -- | -- | -- | -- |
-| UC-01: Cadastro | Criar um cadastro do cliente na loja | 2 | 10 | 20 |
-| UC-02: Login | Permitir que um usuário cadastrado acesse o sistema | 2 | 10 | 20 |
-| UC-03: Liberação de cadastro | Validação e liberação do cadastro do usuário, após checagem de documentação | 2 | 6 | 12 |
-| UC-04: Recuperação de senha | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail | 2 | 6 | 12 |
-| UC-05: Alteração de senha | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo | 2 | 6 | 12 |
-| UC-06: Modificação de cadastro | Permitir que o usuário modifique os dados cadastrados no sistema | 2 | 2 | 4 |
-| UC-07: Envio de ordem de compra (OC) | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho | 3 | 10 | 30 |
-| UC-08: Edição da ordem de compra (OC) | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário | 3 | 8 | 24 |
-| UC-09: Consulta do histórico de ordem de compra (OC) | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada | 1 | 6 | 6 |
-| UC-10: Envio de ordem de venda (OV) | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho | 3 | 10 | 30 |
-| UC-11: Edição de ordem de venda (OV) | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário | 3 | 8 | 24 |
+| Identificação | Descrição | Peso Ator | Peso Função | Complexidade | Fator | Horas |
+| -- | -- | -- | -- | -- | -- | -- |
+| UC-01: Cadastro | Criar um cadastro do cliente na loja | 2 | 3 | 10 | 20 |
+| UC-02: Login | Permitir que um usuário cadastrado acesse o sistema | 2 | 3 | 10 | 20 |
+| UC-03: Liberação de cadastro | Validação e liberação do cadastro do usuário, após checagem de documentação | 2 | 3 | 6 | 12 |
+| UC-04: Recuperação de senha | Permitir a recuperação da senha do usuário através de um link enviado ao seu e-mail | 2 | 3 | 6 | 12 |
+| UC-05: Alteração de senha | Permitir que o suporte a partir de um contato feito pelo usuário altere a senha do mesmo | 2 | 3 | 6 | 12 |
+| UC-06: Modificação de cadastro | Permitir que o usuário modifique os dados cadastrados no sistema | 2 | 3 | 2 | 4 |
+| UC-07: Envio de ordem de compra (OC) | Permitir o envio de ordens de compra (OC) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho | 3 | 3 | 10 | 30 |
+| UC-08: Edição da ordem de compra (OC) | Realizar o cancelamento de uma ordem de compra (OC) e permitir a modificação da ordem de compra (OC), alterando a quantidade de ações a serem compradas pelo usuário | 3 | 3 | 8 | 24 |
+| UC-09: Consulta do histórico de ordem de compra (OC) | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada | 1 | 3 | 6 | 6 |
+| UC-10: Envio de ordem de venda (OV) | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho | 3 | 3 | 10 | 30 |
+| UC-11: Edição de ordem de venda (OV) | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário | 3 | 3 | 8 | 24 |
 | UC-12: Consulta do histórico de ordem de venda (OV) | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada | 1 | 6 | 6 |
 | UC-13: Visualização da carteira de ações | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações | 1 | 8 | 8 |
 | UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações | 3 | 9 | 27 |
