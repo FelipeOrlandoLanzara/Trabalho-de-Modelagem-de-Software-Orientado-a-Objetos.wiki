@@ -1,5 +1,5 @@
 ### Métricas
-| Identificação | Descrição | Peso | Complexibilidade | Fator |
+| Identificação | Descrição | Peso | Complexidade | Fator |
 | -- | -- | -- | -- | -- |
 | UC-01: Cadastro | Criar um cadastro do cliente na loja | 2 |  |  |
 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema | 2 |  |  |
@@ -28,4 +28,7 @@
 | UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 |  |  |
 
 ### Métricas
-| Peso | 1- Envolve apenas o usuário <br> 2- Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) <br> 3- Envolve o usuário, a B3 e/ou qualquer outro
+| Métrica | Explicação |
+| -- | -- |
+| Peso | 1- Envolve apenas o usuário <br> 2- Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) <br> 3- Envolve o usuário, a B3 e/ou qualquer outro |
+| Complexidade | Vai de 1-10, onde 1 é menos complexo e 10 mais complexo
