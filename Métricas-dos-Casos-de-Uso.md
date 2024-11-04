@@ -27,8 +27,12 @@
 | UC-24: Apresentação de gráficos | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação | 1 | 10 | 10 |
 | UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 | 2 | 2 |
 
-### Métricas
-| Métrica | Explicação |
+### Descrição
+| Peso| Descrição orientada à função |
 | -- | -- |
-| Peso | 1- Envolve apenas o usuário <br> 2- Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) <br> 3- Envolve o usuário, a B3 e/ou qualquer outro |
-| Complexidade | Vai de 1-10, onde 1 é menos complexo e 10 mais complexo |
+| 1 | Envolve apenas o usuário |
+| 2 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
+| 3 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
+
+| Peso | Descrição da complexidade |
+| 0-10 | Vai de 1-10, onde 1 é menos complexo e 10 mais complexo |
