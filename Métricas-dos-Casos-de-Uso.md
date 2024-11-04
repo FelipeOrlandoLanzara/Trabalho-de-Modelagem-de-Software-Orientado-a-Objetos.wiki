@@ -35,4 +35,5 @@
 | 3 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
 
 | Peso | Descrição da complexidade |
-| 0-10 | Vai de 1-10, onde 1 é menos complexo e 10 mais complexo |
+| -- | -- |
+| 1-10 | 1 é menos complexo e 10 mais complexo |
