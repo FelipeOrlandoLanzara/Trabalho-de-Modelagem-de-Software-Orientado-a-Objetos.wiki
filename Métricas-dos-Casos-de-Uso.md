@@ -28,11 +28,17 @@
 | UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 | 2 | 2 |
 
 ### Descrição
-| Peso| Descrição orientada à função |
+| Peso | Descrição orientada aos atores |
 | -- | -- |
 | 1 | Envolve apenas o usuário |
 | 2 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
 | 3 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
+
+| Peso | Descrição orientada à função |
+| -- | -- |
+| 1 | Cuida de elementos que não tem muita importância para o usuário. São fatores mais visuais que não atrapalham no uso do sistema por parte do usuário. |
+| 2 | Lida com elementos que são importantes para o usuário. Cuida principalmente da leitura tanto dos dados da conta do usuário, para acessar sua carteira por exemplo, quanto dos dados das ações para a exibição de maiores altas e baixas do mercado. |
+| 3 | Lida com elementos cruciais para o funcionamento do sistema. Inclui as transações financeiras na hora de compra e venda de ações, além de cuidar da parte de identificação do usuário e mudança de seus registros. |
 
 | Peso | Descrição da complexidade |
 | -- | -- |
