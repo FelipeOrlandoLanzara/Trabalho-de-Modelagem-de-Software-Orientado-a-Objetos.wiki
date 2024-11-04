@@ -31,7 +31,7 @@
 | Peso | Descrição orientada aos atores |
 | -- | -- |
 | 1 | Envolve apenas o usuário |
-| 2 | Envolve o usuário e/ou o validador, o suporte, sistema alternativo (Google, Apple) |
+| 2 | Envolve o usuário e/ou validador, suporte, sistema alternativo (Google, Apple) |
 | 3 | Envolve o usuário, a B3 e/ou qualquer outro ator |
 
 | Peso | Descrição orientada à função |
