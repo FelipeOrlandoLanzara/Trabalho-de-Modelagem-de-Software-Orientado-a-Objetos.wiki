@@ -13,7 +13,7 @@
 | Identificação | UC-02: Login |
 | -- | -- |
 | Função | Permitir que um usuário cadastrado acesse o sistema |
-| Atores | Usuário |
+| Atores | Usuário e  Sistema de login alternativo (Google, Apple) |
 | Pré-condição | Usuário ter realizado o cadastro anteriormente |
 | Pós-condição | O usuário acessa o sistema |
 | Fluxo Principal | 1- O usuário seleciona a opção "Logar" na página de login. <br> 2- O usuário preenche seus dados cadastrados anteriormente.<br> 3- O sistema valida as credenciais preenchidas e autentica o usuário se estiverem conforme as informações cadastradas.<br> 4- O sistema redireciona o usuário para a página inicial. |
