@@ -12,20 +12,20 @@
 | UC-09: Consulta do histórico de ordem de compra (OC) | Permitir que o usuário saiba se a sua ordem de compra (OC) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de compras de acordo com a ação selecionada | 1 | 3 | 6 | 6 |
 | UC-10: Envio de ordem de venda (OV) | Permitir o envio de ordens de venda (OV) por quantidade de ações, valor financeiro, valor a mercado ou por gatilho | 3 | 3 | 10 | 30 |
 | UC-11: Edição de ordem de venda (OV) | Realizar o cancelamento de uma ordem de venda (OV) e permitir a modificação da ordem de venda (OV), alterando a quantidade de ações a serem compradas pelo usuário | 3 | 3 | 8 | 24 |
-| UC-12: Consulta do histórico de ordem de venda (OV) | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada | 1 | 6 | 6 |
-| UC-13: Visualização da carteira de ações | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações | 1 | 8 | 8 |
-| UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações | 3 | 9 | 27 |
-| UC-15: Agrupamento e criação de grupos de ações | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações | 1 | 4 | 4 |
-| UC-16: Compra de ação fracionada/lote | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada | 3 | 7 | 21 |
-| UC-17: Venda de ação fracionada/lote | Possibilitar o usuário de vendar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada | 3 | 7 | 21 |
-| UC-18: Histórico do extrato de ações | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas | 1 | 5 | 5 |
-| UC-19: Visualização e personalização da cotação de ações | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc | 1 | 7 | 7 |
-| UC-20: Negociação de ações de maneira rápida | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo | 3 | 9 | 27 |
+| UC-12: Consulta do histórico de ordem de venda (OV) | Permitir que o usuário saiba se a sua ordem de venda (OV) foi aprovada ou não, a partir do seu histórico, além de poder visualizar suas ordens de vendas de acordo com a ação selecionada | 1 | 2 | 6 | 6 |
+| UC-13: Visualização da carteira de ações | Permitir que o usuário visualize todas as suas ações compradas em sua carteira de ações | 1 | 3 | 2 | 8 | 8 |
+| UC-14: Realização de ordem de compra (OC) ou de ordem de venda (OV) pela carteira | Permitir que o cliente possa realizar uma ordem de venda (OV) ou uma ordem de compra (OC) atráves de suas ações que estão na carteira de ações | 3 | 3 | 9 | 27 |
+| UC-15: Agrupamento e criação de grupos de ações | Permitir que o usuário agrupe suas ações de acordo com sua preferência, além de ter a possibilidade de criar grupos de ações | 1 | 1 | 4 | 4 |
+| UC-16: Compra de ação fracionada/lote | Possibilitar o usuário de comprar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da compra que está sendo realizada | 3 | 3 | 7 | 21 |
+| UC-17: Venda de ação fracionada/lote | Possibilitar o usuário de vendar uma ação de sua preferência de maneira fracionada/lote automaticamente, além de ser alertado sobre o tipo da venda que está sendo realizada | 3 | 3 | 7 | 21 |
+| UC-18: Histórico do extrato de ações | Possibilitar o usuário de pesquisar de acordo com o período que deseja o seu extrato de ações com todas as compras e vendas já realizadas | 1 | 2 | 5 | 5 |
+| UC-19: Visualização e personalização da cotação de ações | Possibilitar o usuário de ver a cotação de suas ações já compradas em sua carteira de ações, além de permiti-lo a personalizar a visualização dessas cotações, sendo por ordem crescente ou decrescente quanto ao valor da cota, maior e menor valorização etc | 1 | 2 | 7 | 7 |
+| UC-20: Negociação de ações de maneira rápida | Possibilitar o usuário de vender ou comprar suas ações a partir de um botão de 'negócio rápido' em sua carteira de ações, facilitando o processo | 3 | 3 | 9 | 27 |
 | UC-21: Exibição de maiores baixas e altas do mercado | Possibilitar o usuário de ver as ações que estão em maior alta ou maior baixa, além de possibilita-lo a comprar ou vender essas ações a partir de um botão de 'negócio rápido' | 1 | 9 | 9 |
-| UC-22: Configuração de alertas de cotação | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações | 1 | 8 | 8 |
+| UC-22: Configuração de alertas de cotação | Permitir com que o usuário configure o programa para que lhe envie alertas via e-mail ou SMS sobre as cotações das ações | 1 | 2 | 8 | 8 |
 | UC-23: Guia para iniciantes | Ajudar e ensinar novos usuários a usar o aplicativo com um guia de iniciante intuitivo que conterá todas as informações de como usar o aplicativo, além de conter simulações de compra e venda caso o usuário não tenha conhecimento | 1 | 4 | 4 |
-| UC-24: Apresentação de gráficos | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação | 1 | 10 | 10 |
-| UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 | 2 | 2 |
+| UC-24: Apresentação de gráficos | Apresentar ao usuário todos os dias gráficos intraday, histórico de ação, valor atual, abertura, fechamento anterior, máximo e mínimo de cada ação | 1 | 1 | 10 | 10 |
+| UC-25: Exibição de data e hora | Exibir ao usuário a data e horário de seu último login dentro do sistema | 1 | 1 | 2 | 2 |
 
 ### Descrição
 | Peso | Descrição orientada aos atores |
