@@ -1,5 +1,5 @@
 ### Métricas
-| Identificação | Descrição | Peso Ator | Peso Função | Dificuldade | Fator | Horas |
+| Identificação | Descrição | Peso Ator | Peso Caso de Uso | Dificuldade | Fator | Horas |
 | -- | -- | -- | -- | -- | -- | -- |
 | UC-01: Cadastro | Criar um cadastro do cliente na loja | 2 | 3 | 5 | 30 | 60 |
 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema | 2 | 3 | 5 | 30 | 60 |
@@ -29,13 +29,13 @@
 | Total de Horas |  |  |  |  |  | 946 |
 
 ### Descrição
-| Peso | Descrição orientada aos atores |
+| Peso | Classificando um Ator |
 | -- | -- |
 | 1 | Envolve apenas o usuário |
 | 2 | Envolve o usuário e/ou validador, suporte, sistema alternativo (Google, Apple) |
 | 3 | Envolve o usuário, a B3 e/ou qualquer outro ator |
 
-| Peso | Descrição orientada à função |
+| Peso | Classificando um Caso de Uso |
 | -- | -- |
 | 1 | Cuida de elementos que não tem muita importância para o usuário. São fatores mais visuais que não atrapalham no uso do sistema por parte do usuário. |
 | 2 | Lida com elementos que são importantes para o usuário. Cuida principalmente da leitura tanto dos dados da conta do usuário, para acessar sua carteira por exemplo, quanto dos dados das ações para a exibição de maiores altas e baixas do mercado. |
