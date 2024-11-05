@@ -1,5 +1,5 @@
 ### Métricas
-| Identificação | Descrição | Peso Ator | Peso Caso de Uso | Dificuldade | Fator | Horas |
+| Identificação | Descrição | Peso Ator | Peso Use Case | Complexidade | Fator | Horas |
 | -- | -- | -- | -- | -- | -- | -- |
 | UC-01: Cadastro | Criar um cadastro do cliente na loja | 2 | 3 | 5 | 30 | 60 |
 | UC-02: Login | Permitir que um usuário cadastrado acesse o sistema | 2 | 3 | 5 | 30 | 60 |
@@ -41,6 +41,6 @@
 | 2 | Lida com elementos que são importantes para o usuário. Cuida principalmente da leitura tanto dos dados da conta do usuário, para acessar sua carteira por exemplo, quanto dos dados das ações para a exibição de maiores altas e baixas do mercado. |
 | 3 | Lida com elementos cruciais para o funcionamento do sistema. Inclui as transações financeiras na hora de compra e venda de ações, além de cuidar da parte de identificação do usuário e mudança de seus registros. |
 
-| Peso | Descrição da dificuldade |
+| Peso | Descrição da complexidade |
 | -- | -- |
 | 1-5 | 1 é menos complexo e 5 mais complexo |
