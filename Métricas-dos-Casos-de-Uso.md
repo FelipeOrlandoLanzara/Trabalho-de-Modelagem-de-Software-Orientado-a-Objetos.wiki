@@ -44,3 +44,11 @@
 | Peso | Descrição da Complexidade |
 | -- | -- |
 | 1-5 | 1 é menos complexo e 5 mais complexo |
+
+| Resultado | Descrição do Fator |
+| -- | -- |
+| 1-45 | É a multiplicação de 3 variáveis -> Peso Ator, Peso Use Case e Complexidade |
+
+| Resultado | Horas |
+| -- | -- |
+| 1-90 | A quantidade de horas para desenvolver cada parte do sistema é calculado pegando o Fator e multiplicando por dois |
