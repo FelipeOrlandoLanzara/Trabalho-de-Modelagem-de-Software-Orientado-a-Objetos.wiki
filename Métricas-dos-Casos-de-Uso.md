@@ -41,6 +41,6 @@
 | 2 | Lida com elementos que são importantes para o usuário. Cuida principalmente da leitura tanto dos dados da conta do usuário, para acessar sua carteira por exemplo, quanto dos dados das ações para a exibição de maiores altas e baixas do mercado. |
 | 3 | Lida com elementos cruciais para o funcionamento do sistema. Inclui as transações financeiras na hora de compra e venda de ações, além de cuidar da parte de identificação do usuário e mudança de seus registros. |
 
-| Peso | Descrição da complexidade |
+| Peso | Descrição da Complexidade |
 | -- | -- |
 | 1-5 | 1 é menos complexo e 5 mais complexo |
