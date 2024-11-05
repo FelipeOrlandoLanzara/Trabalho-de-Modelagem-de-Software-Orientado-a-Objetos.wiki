@@ -51,4 +51,4 @@
 
 | Resultado | Horas |
 | -- | -- |
-| 1-90 | A quantidade de horas para desenvolver cada parte do sistema é calculado pegando o Fator e multiplicando por dois |
+| 2-90 | A quantidade de horas para desenvolver cada parte do sistema é calculado pegando o Fator e multiplicando por dois |
